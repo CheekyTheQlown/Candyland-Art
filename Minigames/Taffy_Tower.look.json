@@ -1,0 +1,23 @@
+{
+  "model": "Taffy_Tower",
+  "parts": {
+    "Tower_Deck": {
+      "color": "#FFC2DA",
+      "material": "Marshmallow_Pink",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Tower_Pink": {
+      "color": "#FF8FC1",
+      "material": "Taffy_Pink",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Tower_White": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}
