@@ -1,0 +1,17 @@
+{
+  "model": "Sky_Lollipop",
+  "parts": {
+    "Sky_Lollipop_Tint": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Sky_Lollipop_White": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}

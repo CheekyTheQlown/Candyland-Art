@@ -1,0 +1,11 @@
+{
+  "model": "Sky_CottonCloud",
+  "parts": {
+    "Sky_CottonCloud_Tint": {
+      "color": "#FFF8F2",
+      "material": "Marshmallow_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}

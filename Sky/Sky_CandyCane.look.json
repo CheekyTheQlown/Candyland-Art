@@ -1,0 +1,17 @@
+{
+  "model": "Sky_CandyCane",
+  "parts": {
+    "Sky_CandyCane_Red": {
+      "color": "#FF3B5C",
+      "material": "Candy_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Sky_CandyCane_White": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}
