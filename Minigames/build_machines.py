@@ -16,7 +16,7 @@ for n in SPOTS:
     old = bpy.data.objects.get(n)
     if old:
         for o in list(old.children_recursive) + [old]: bpy.data.objects.remove(o, do_unlink=True)
-need = ["Metal_Lilac", "Candy_PinkHot", "Candy_Pink", "Icing_Pink", "Icing_White", "Licorice_Black", "Candy_Orange",
+need = ["Candy_Gold", "Metal_Lilac", "Candy_PinkHot", "Candy_Pink", "Icing_Pink", "Icing_White", "Licorice_Black", "Candy_Orange",
         "Candy_Butter", "Dough", "Candy_Mint", "Candy_Yellow", "Marshmallow_White"]
 with bpy.data.libraries.load(palette, link=False) as (src, dst):
     dst.materials = [n for n in need if n not in bpy.data.materials]
@@ -28,7 +28,7 @@ def neon(name, base, transp=0.0):
     m["roblox_material"] = "Neon"
     if transp: m["roblox_transparency"] = transp
     M[name] = m
-neon("Oven_Glow", "Candy_Orange"); neon("Fryer_Oil", "Candy_Butter"); neon("Glaze_Fall", "Icing_Pink", 0.2)
+neon("Oven_Glow", "Candy_Orange"); neon("Fryer_Oil", "Candy_Gold"); neon("Glaze_Fall", "Icing_Pink", 0.2)
 
 def applied(o):
     bpy.ops.object.select_all(action="DESELECT"); o.select_set(True); bpy.context.view_layer.objects.active = o
