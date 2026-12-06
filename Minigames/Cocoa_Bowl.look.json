@@ -1,0 +1,47 @@
+{
+  "model": "Cocoa_Bowl",
+  "parts": {
+    "Bowl_Band": {
+      "color": "#FF9CC8",
+      "material": "Icing_Pink",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Bowl_Cream": {
+      "color": "#FFF8F2",
+      "material": "Marshmallow_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Bowl_Drips": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Bowl_Glass": {
+      "color": "#FF7EB6",
+      "material": "Candy_Pink",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Bowl_SprinkleBlue": {
+      "color": "#3FA9FF",
+      "material": "Sprinkle_Blue",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Bowl_SprinkleGreen": {
+      "color": "#3DDC6B",
+      "material": "Sprinkle_Green",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Bowl_SprinkleYellow": {
+      "color": "#FFD23F",
+      "material": "Sprinkle_Yellow",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}

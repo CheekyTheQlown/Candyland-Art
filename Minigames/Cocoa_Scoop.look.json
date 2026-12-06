@@ -1,0 +1,11 @@
+{
+  "model": "Cocoa_Scoop",
+  "parts": {
+    "Scoop_Player": {
+      "color": "#8A4F2C",
+      "material": "Choc_Milk",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}

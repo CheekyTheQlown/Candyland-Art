@@ -1,0 +1,17 @@
+{
+  "model": "Cocoa_ChocBall",
+  "parts": {
+    "ChocBall_Body": {
+      "color": "#8A4F2C",
+      "material": "Choc_Milk",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "ChocBall_Drizzle": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}

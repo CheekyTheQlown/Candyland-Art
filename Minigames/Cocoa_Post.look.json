@@ -1,0 +1,17 @@
+{
+  "model": "Cocoa_Post",
+  "parts": {
+    "Post_Red": {
+      "color": "#E8323C",
+      "material": "Candy_Cane_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Post_White": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}

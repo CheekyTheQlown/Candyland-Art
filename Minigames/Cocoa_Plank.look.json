@@ -1,0 +1,11 @@
+{
+  "model": "Cocoa_Plank",
+  "parts": {
+    "Plank_Wafer": {
+      "color": "#E8B46A",
+      "material": "Wafer",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}

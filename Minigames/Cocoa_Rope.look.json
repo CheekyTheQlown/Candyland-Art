@@ -1,0 +1,11 @@
+{
+  "model": "Cocoa_Rope",
+  "parts": {
+    "Rope_Licorice": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}
