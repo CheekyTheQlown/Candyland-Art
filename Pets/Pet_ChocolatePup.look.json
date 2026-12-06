@@ -1,0 +1,47 @@
+{
+  "model": "Pet_ChocolatePup",
+  "parts": {
+    "ChocolatePup_Body": {
+      "color": "#8A4F2C",
+      "material": "Choc_Milk",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "ChocolatePup_Ears": {
+      "color": "#4A2412",
+      "material": "Choc_Melt",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "ChocolatePup_Eyes": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "ChocolatePup_Nose": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "ChocolatePup_Sprinkle_Blue": {
+      "color": "#3FA9FF",
+      "material": "Sprinkle_Blue",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "ChocolatePup_Sprinkle_Pink": {
+      "color": "#FF4FA3",
+      "material": "Sprinkle_Pink",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "ChocolatePup_Sprinkle_Yellow": {
+      "color": "#FFD23F",
+      "material": "Sprinkle_Yellow",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}
