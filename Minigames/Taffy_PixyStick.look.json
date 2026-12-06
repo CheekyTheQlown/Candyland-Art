@@ -1,0 +1,29 @@
+{
+  "model": "Taffy_PixyStick",
+  "parts": {
+    "PixyStick_Blue": {
+      "color": "#3FA9FF",
+      "material": "Candy_Blue",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "PixyStick_Glow": {
+      "color": "#FFF6F0",
+      "material": "Pixy_Glow",
+      "roblox": "Neon",
+      "transparency": 0.0
+    },
+    "PixyStick_PinkHot": {
+      "color": "#FF4FA3",
+      "material": "Candy_PinkHot",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "PixyStick_Yellow": {
+      "color": "#FFD23F",
+      "material": "Candy_Yellow",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}

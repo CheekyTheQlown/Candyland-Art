@@ -1,0 +1,35 @@
+{
+  "model": "Taffy_LicoriceCloud",
+  "parts": {
+    "LicoriceCloud_Brows": {
+      "color": "#D7263D",
+      "material": "Licorice_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "LicoriceCloud_Dark": {
+      "color": "#2A1638",
+      "material": "Goo_Licorice",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "LicoriceCloud_Eyes": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "LicoriceCloud_Pupils": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "LicoriceCloud_Rope": {
+      "color": "#D7263D",
+      "material": "Licorice_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}

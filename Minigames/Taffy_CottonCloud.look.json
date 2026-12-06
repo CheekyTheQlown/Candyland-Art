@@ -1,0 +1,17 @@
+{
+  "model": "Taffy_CottonCloud",
+  "parts": {
+    "CottonCloud_Light": {
+      "color": "#FFC2DA",
+      "material": "Marshmallow_Pink",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "CottonCloud_Pink": {
+      "color": "#FF9CC8",
+      "material": "Icing_Pink",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}
