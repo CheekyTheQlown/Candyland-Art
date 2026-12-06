@@ -1,0 +1,23 @@
+{
+  "model": "Pet_GummyBear",
+  "parts": {
+    "GummyBear_Body": {
+      "color": "#FF2E4D",
+      "material": "Gummy_Red",
+      "roblox": "Glass",
+      "transparency": 0.25
+    },
+    "GummyBear_Eyes": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "GummyBear_Nose": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}

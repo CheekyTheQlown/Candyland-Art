@@ -1,0 +1,29 @@
+{
+  "model": "Pet_MarshmallowBunny",
+  "parts": {
+    "MarshmallowBunny_Body": {
+      "color": "#FFF8F2",
+      "material": "Marshmallow_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "MarshmallowBunny_Eyes": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "MarshmallowBunny_Pink": {
+      "color": "#FFC2DA",
+      "material": "Marshmallow_Pink",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "MarshmallowBunny_Tail": {
+      "color": "#FFF8F2",
+      "material": "Marshmallow_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}

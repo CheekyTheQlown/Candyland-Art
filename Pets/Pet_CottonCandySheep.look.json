@@ -1,0 +1,29 @@
+{
+  "model": "Pet_CottonCandySheep",
+  "parts": {
+    "CottonCandySheep_Blue": {
+      "color": "#80CCFF",
+      "material": "RockCandy_Blue",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "CottonCandySheep_Dark": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "CottonCandySheep_Eyes": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "CottonCandySheep_Pink": {
+      "color": "#FF9CC8",
+      "material": "Icing_Pink",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}
