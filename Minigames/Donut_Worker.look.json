@@ -1,0 +1,77 @@
+{
+  "model": "Donut_Worker",
+  "parts": {
+    "Worker_Box": {
+      "color": "#FF7EB6",
+      "material": "Candy_Pink",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Worker_BoxDonut": {
+      "color": "#E6A157",
+      "material": "Dough",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Worker_BoxIcing": {
+      "color": "#FF8FC1",
+      "material": "Taffy_Pink",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Worker_BoxStripe": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Worker_Cheeks": {
+      "color": "#FF7EB6",
+      "material": "Candy_Pink",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Worker_Face": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Worker_Lid": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Worker_Pants": {
+      "color": "#8A4F2C",
+      "material": "Choc_Milk",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Worker_Shirt_Tint": {
+      "color": "#FFF8F2",
+      "material": "Marshmallow_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Worker_Shoes": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Worker_Skin": {
+      "color": "#F2D2A0",
+      "material": "Cookie_Tan",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Worker_White": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}
