@@ -1,0 +1,29 @@
+{
+  "model": "Donut_Jelly",
+  "parts": {
+    "Jelly_Dough": {
+      "color": "#E6A157",
+      "material": "Dough",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Jelly_Jam": {
+      "color": "#FF3B5C",
+      "material": "Candy_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Jelly_Powder": {
+      "color": "#FFF8F2",
+      "material": "Marshmallow_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Jelly_Sugar": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}

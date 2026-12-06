@@ -1,0 +1,35 @@
+{
+  "model": "Donut_Glazed",
+  "parts": {
+    "Glazed_Blue": {
+      "color": "#3FA9FF",
+      "material": "Sprinkle_Blue",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Glazed_Dough": {
+      "color": "#E6A157",
+      "material": "Dough",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Glazed_Glaze": {
+      "color": "#FF9CC8",
+      "material": "Icing_Pink",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Glazed_Green": {
+      "color": "#3DDC6B",
+      "material": "Sprinkle_Green",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Glazed_Yellow": {
+      "color": "#FFD23F",
+      "material": "Sprinkle_Yellow",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}
