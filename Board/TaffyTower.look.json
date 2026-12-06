@@ -1,0 +1,77 @@
+{
+  "model": "TaffyTower",
+  "parts": {
+    "Taffy_Black": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Taffy_Choc": {
+      "color": "#8A4F2C",
+      "material": "Choc_Milk",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Taffy_Cloud": {
+      "color": "#FF9CC8",
+      "material": "Icing_Pink",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Taffy_CloudLight": {
+      "color": "#FFC2DA",
+      "material": "Marshmallow_Pink",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Taffy_Fish": {
+      "color": "#FF2E4D",
+      "material": "Gummy_Red",
+      "roblox": "Glass",
+      "transparency": 0.25
+    },
+    "Taffy_Gold": {
+      "color": "#FFC21A",
+      "material": "Candy_Gold",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Taffy_Lilac": {
+      "color": "#CDB8FF",
+      "material": "Candy_Lilac",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Taffy_Mint": {
+      "color": "#5BE7C4",
+      "material": "Candy_Mint",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Taffy_Pink": {
+      "color": "#FF8FC1",
+      "material": "Taffy_Pink",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Taffy_SlingshotFrame": {
+      "color": "#FF4FA3",
+      "material": "Candy_PinkHot",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Taffy_White": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Taffy_Yellow": {
+      "color": "#FFE27A",
+      "material": "Taffy_Yellow",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}

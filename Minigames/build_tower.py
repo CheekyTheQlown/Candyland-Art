@@ -143,20 +143,20 @@ frame.append(blob((1.75, 1.75, 1.5), S + Vector((0, 0, FORK - 0.25)), seg=12, ri
 # a white ribbon wound round the stem and arms
 ribbon = []
 for k, pts in enumerate(ribbon_paths):
-    r = 0.82 if k == 0 else 0.62
+    r = 0.9 if k == 0 else 0.7
     out, prev_a = [], None
     total = 0.0; lens = [0.0]
     for i in range(1, len(pts)): total += (pts[i] - pts[i - 1]).length; lens.append(total)
     dense = []
     for i in range(len(pts) - 1):
-        for j in range(2): dense.append((pts[i].lerp(pts[i + 1], j / 2), lens[i] + (lens[i + 1] - lens[i]) * j / 2))
+        for j in range(3): dense.append((pts[i].lerp(pts[i + 1], j / 3), lens[i] + (lens[i + 1] - lens[i]) * j / 3))
     dense.append((pts[-1], total))
     for i, (p, L) in enumerate(dense):
         t = (dense[min(i + 1, len(dense) - 1)][0] - dense[max(i - 1, 0)][0]).normalized()
         a = (t.cross(Vector((0, 1, 0))) if prev_a is None else prev_a - t * prev_a.dot(t)).normalized(); prev_a = a
         b = t.cross(a); th = L / 1.3 * 2 * math.pi
         out.append(p + r * (math.cos(th) * a + math.sin(th) * b))
-    ribbon.append(tube(out, 0.16, 5))
+    ribbon.append(tube(out, 0.14, 5))
 # a round taffy foot so it stands on the deck
 bpy.ops.mesh.primitive_cylinder_add(vertices=16, radius=1.6, depth=0.5, location=S + Vector((0, 0, 0.25)))
 foot = bpy.context.active_object
