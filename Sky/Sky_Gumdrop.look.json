@@ -1,0 +1,17 @@
+{
+  "model": "Sky_Gumdrop",
+  "parts": {
+    "Sky_Gumdrop_Sugar": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Sky_Gumdrop_Tint": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}
