@@ -1,0 +1,41 @@
+{
+  "model": "Donut_Oven",
+  "parts": {
+    "Oven_Body": {
+      "color": "#C9C6E6",
+      "material": "Metal_Lilac",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Oven_Dials": {
+      "color": "#5BE7C4",
+      "material": "Candy_Mint",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Oven_Handle": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Oven_Icing": {
+      "color": "#FF9CC8",
+      "material": "Icing_Pink",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Oven_Trim": {
+      "color": "#FF4FA3",
+      "material": "Candy_PinkHot",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Oven_Window": {
+      "color": "#FF8A1F",
+      "material": "Oven_Glow",
+      "roblox": "Neon",
+      "transparency": 0.0
+    }
+  }
+}

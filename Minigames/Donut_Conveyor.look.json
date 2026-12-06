@@ -1,0 +1,47 @@
+{
+  "model": "Donut_Conveyor",
+  "parts": {
+    "Conveyor_Bands": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Conveyor_Belt": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Conveyor_Dough": {
+      "color": "#E6A157",
+      "material": "Dough",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Conveyor_Glaze": {
+      "color": "#FF9CC8",
+      "material": "Icing_Pink",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Conveyor_GlazeFall": {
+      "color": "#FF9CC8",
+      "material": "Glaze_Fall",
+      "roblox": "Neon",
+      "transparency": 0.2
+    },
+    "Conveyor_Metal": {
+      "color": "#C9C6E6",
+      "material": "Metal_Lilac",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Conveyor_Tank": {
+      "color": "#FF4FA3",
+      "material": "Candy_PinkHot",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}

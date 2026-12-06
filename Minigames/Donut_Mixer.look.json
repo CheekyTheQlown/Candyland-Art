@@ -1,0 +1,41 @@
+{
+  "model": "Donut_Mixer",
+  "parts": {
+    "Mixer_Batter": {
+      "color": "#FFEFC9",
+      "material": "Candy_Butter",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Mixer_Bowl": {
+      "color": "#C9C6E6",
+      "material": "Metal_Lilac",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Mixer_Dial": {
+      "color": "#5BE7C4",
+      "material": "Candy_Mint",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Mixer_Icing": {
+      "color": "#FF9CC8",
+      "material": "Icing_Pink",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Mixer_Rim": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Mixer_Stand": {
+      "color": "#FF4FA3",
+      "material": "Candy_PinkHot",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}
