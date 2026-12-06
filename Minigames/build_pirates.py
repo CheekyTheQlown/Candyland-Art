@@ -200,6 +200,7 @@ def sail_sheet(y0, y1, z0, belly=0.8, rows=8, cols=8):
     for i in range(rows):
         rowfaces.append([(i * (cols + 1) + j, i * (cols + 1) + j + 1, (i + 1) * (cols + 1) + j + 1, (i + 1) * (cols + 1) + j) for j in range(cols)])
     return vs, rowfaces
+PIRATE_X, PIRATE_DZ = 1.3, 0.1
 def pirate(bandana_key):
     Z = 6.3; base = DECK
     body = blob((1.5, 1.3, 1.9), R(0, base + 0.95, Z), seg=12, rings=6)
@@ -214,6 +215,9 @@ def pirate(bandana_key):
     eyes = [blob((0.16, 0.1, 0.2), R(sx * 0.24, base + 2.5, Z - 0.62), seg=8, rings=5) for sx in (-1, 1)]
     smile = tube([R(-0.2, base + 2.2, Z - 0.6), R(0, base + 2.12, Z - 0.63), R(0.2, base + 2.2, Z - 0.6)], 0.04, segs=5)
     arms = [blob((0.4, 0.4, 0.9), R(sx * 0.82, base + 1.2, Z - 0.1), seg=8, rings=5) for sx in (-1, 1)]
+    shift = R(PIRATE_X, 0, PIRATE_DZ) - R(0, 0, 0)          # stand beside the mast, not against it
+    for o in [body, head, cap, smile] + stripes + knot + eyes + arms:
+        for v in o.data.vertices: v.co += shift
     return {"PirateShirt": ("Icing_White", [body]), "PirateStripes": ("Candy_Cane_Red", stripes),
             "PirateSkin": ("Candy_Peach", [head] + arms), "PirateBandana": (bandana_key, [cap] + knot),
             "PirateFace": ("Licorice_Black", eyes + [smile])}
