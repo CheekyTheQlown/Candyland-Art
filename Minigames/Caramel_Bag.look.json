@@ -1,0 +1,17 @@
+{
+  "model": "Caramel_Bag",
+  "parts": {
+    "Bag_Sack": {
+      "color": "#F2D2A0",
+      "material": "Cookie_Tan",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Bag_Tie": {
+      "color": "#FFC21A",
+      "material": "Candy_Gold",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "model": "Caramel_CannonBoat",
+  "parts": {
+    "CannonBoat_Deck": {
+      "color": "#E8B46A",
+      "material": "Wafer",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "CannonBoat_Hull": {
+      "color": "#8A4F2C",
+      "material": "Choc_Milk",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "CannonBoat_Icing": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "CannonBoat_MastRed": {
+      "color": "#E8323C",
+      "material": "Candy_Cane_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "CannonBoat_PirateBandana": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "CannonBoat_PirateFace": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "CannonBoat_PirateShirt": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "CannonBoat_PirateSkin": {
+      "color": "#FFD9B8",
+      "material": "Candy_Peach",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "CannonBoat_PirateStripes": {
+      "color": "#E8323C",
+      "material": "Candy_Cane_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "CannonBoat_Portholes": {
+      "color": "#FFC21A",
+      "material": "Candy_Gold",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "CannonBoat_Rim": {
+      "color": "#D98A2B",
+      "material": "Caramel",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "CannonBoat_Sail": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "CannonBoat_Wheels": {
+      "color": "#4A2412",
+      "material": "Choc_Melt",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}

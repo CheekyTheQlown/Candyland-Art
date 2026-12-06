@@ -1,0 +1,29 @@
+{
+  "model": "Caramel_Cannonball",
+  "parts": {
+    "Cannonball_Ball": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Cannonball_Fuse": {
+      "color": "#D98A2B",
+      "material": "Caramel",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Cannonball_Shine": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Cannonball_Spark": {
+      "color": "#FF8A1F",
+      "material": "Candy_Orange",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}

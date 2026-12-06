@@ -1,0 +1,77 @@
+{
+  "model": "Caramel_LootBoat",
+  "parts": {
+    "LootBoat_Deck": {
+      "color": "#E8B46A",
+      "material": "Wafer",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "LootBoat_Hull": {
+      "color": "#8A4F2C",
+      "material": "Choc_Milk",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "LootBoat_Icing": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "LootBoat_MastRed": {
+      "color": "#E8323C",
+      "material": "Candy_Cane_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "LootBoat_PirateBandana": {
+      "color": "#E8323C",
+      "material": "Candy_Cane_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "LootBoat_PirateFace": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "LootBoat_PirateShirt": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "LootBoat_PirateSkin": {
+      "color": "#FFD9B8",
+      "material": "Candy_Peach",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "LootBoat_PirateStripes": {
+      "color": "#E8323C",
+      "material": "Candy_Cane_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "LootBoat_Portholes": {
+      "color": "#FFC21A",
+      "material": "Candy_Gold",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "LootBoat_Rim": {
+      "color": "#D98A2B",
+      "material": "Caramel",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "LootBoat_SailPink": {
+      "color": "#FF7EB6",
+      "material": "Candy_Pink",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}

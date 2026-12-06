@@ -1,0 +1,41 @@
+{
+  "model": "Caramel_Chest",
+  "parts": {
+    "Chest_Body": {
+      "color": "#8A4F2C",
+      "material": "Choc_Milk",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Chest_Gem": {
+      "color": "#E8323C",
+      "material": "Candy_Cane_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Chest_Gold": {
+      "color": "#FFC21A",
+      "material": "Candy_Gold",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Chest_Keyhole": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Chest_Lid": {
+      "color": "#D98A2B",
+      "material": "Caramel",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Chest_LidGold": {
+      "color": "#FFC21A",
+      "material": "Candy_Gold",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}
