@@ -12,6 +12,9 @@ and `docs/art/tools/` (the shared export and check scripts) before modelling.
   making new ones, so there are no near-duplicates.
 - `<Model>/<Model>.blend` + `<Model>/<Model>.fbx` (the export). Small sets of the same kind share a
   folder and file, one Empty per model: `Pets/Pets.blend` holds every pet (`Pet_GummyBear`, ...).
+- `Board/CandyPathTiles.blend`: the board (path tiles, landmarks, pawns, regions) + its FBX exports.
+  `Lollipop/`: the lobby lollipop (older textured style: 512 px color maps). Copied 2026-12-05 from
+  Fussellbro's working folders (`Documents\RobloxCandyland\PathTiles`, `Documents\RobloxLollipop`).
 - Collections named `Ref_*` or `Blockout*` are never exported.
 
 ## Rules
