@@ -1,0 +1,35 @@
+{
+  "model": "Marshmallow_Bin",
+  "parts": {
+    "Bin_Body_Tint": {
+      "color": "#FFF8F2",
+      "material": "Marshmallow_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Bin_Dark": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Bin_Gold": {
+      "color": "#FFC21A",
+      "material": "Candy_Gold",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Bin_Tyre": {
+      "color": "#4A2412",
+      "material": "Choc_Melt",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Bin_White": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}
