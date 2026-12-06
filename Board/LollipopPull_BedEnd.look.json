@@ -1,0 +1,47 @@
+{
+  "model": "LollipopPull_BedEnd",
+  "parts": {
+    "BedEnd_Border": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "BedEnd_Crumbs": {
+      "color": "#8A4F2C",
+      "material": "Choc_Milk",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "BedEnd_FlowerMiddles": {
+      "color": "#FFD23F",
+      "material": "Candy_Yellow",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "BedEnd_PetalsLilac": {
+      "color": "#CDB8FF",
+      "material": "Candy_Lilac",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "BedEnd_PetalsPink": {
+      "color": "#FF4FA3",
+      "material": "Candy_PinkHot",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "BedEnd_Soil": {
+      "color": "#4A2412",
+      "material": "Choc_Melt",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "BedEnd_Stem": {
+      "color": "#5BE7C4",
+      "material": "Candy_Mint",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}
