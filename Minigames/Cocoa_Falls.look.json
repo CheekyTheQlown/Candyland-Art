@@ -1,0 +1,29 @@
+{
+  "model": "Cocoa_Falls",
+  "parts": {
+    "Falls_Foam": {
+      "color": "#FFEFC9",
+      "material": "Candy_Butter",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Falls_Rocks": {
+      "color": "#4A2412",
+      "material": "Choc_Melt",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Falls_Sheet": {
+      "color": "#8A4F2C",
+      "material": "Choc_Milk",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Falls_Streams": {
+      "color": "#D98A2B",
+      "material": "Caramel",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}
