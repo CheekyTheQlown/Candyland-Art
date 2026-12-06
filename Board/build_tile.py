@@ -1,13 +1,13 @@
 # Board/TaffyTower.blend: the board's Taffy Tower landmark tile, updated for Taffy Tower Fling (2026-12-06).
 # Starts from the original Board/TaffyTower.fbx (2026-11-27, no .blend existed): removes the taffy-pull hook
-# machine (gold post, arms, lilac sling, pink hose) and the twisted rope ring; adds a mini slingshot with a
-# candy fish in its band (on the hook's mint pad) and a mini cotton candy cloud where the ring was.
+# machine (gold post, arms, lilac sling, pink hose), the twisted rope ring and the old pointed tower; adds the
+# minigame's tower (tower_lib.py, 1/20 scale, small door) and a mini slingshot with a candy fish in its band.
 # The mini models are copies of the minigame models in Minigames/Taffy.blend, scaled down and lightened.
-# blender -b --factory-startup --python build_tile.py -- <TaffyTower.fbx> <Taffy.blend> <out.blend> <preview_dir>
+# blender -b --factory-startup --python build_tile.py -- <TaffyTower.fbx> <Taffy.blend> <out.blend> <preview_dir> <palette.blend>
 import bpy, bmesh, sys, os, math
 from mathutils import Vector, Matrix
 
-FBX, TAFFY, OUT, PREV = sys.argv[sys.argv.index("--") + 1:][:4]
+FBX, TAFFY, OUT, PREV, PALETTE = sys.argv[sys.argv.index("--") + 1:][:5]
 os.makedirs(PREV, exist_ok=True)
 sc = bpy.context.scene
 for o in list(bpy.data.objects): bpy.data.objects.remove(o, do_unlink=True)
@@ -30,24 +30,25 @@ def box(o):
     a = Vector([min(v[i] for v in vs) for i in range(3)]); b = Vector([max(v[i] for v in vs) for i in range(3)])
     return (a + b) / 2, b - a
 
-HOOK = Vector((-1.22, 1.18))
+HOOK = Vector((-1.22, 1.18)); TOWER = Vector((1.22, 1.22))
+GROUND = min(v.co.z for o in bpy.data.objects for v in o.data.vertices)
 removed = []
 for o in list(bpy.data.objects):
     c, s = box(o); m = o.data.materials[0].name
     near_hook = (c.xy - HOOK).length < 0.75 and m in ("Candy_Gold", "Candy_Lilac")
     hose = m == "Taffy_Pink" and abs(c.x + 0.09) < 0.05 and abs(c.y - 1.27) < 0.05
     ring = m in ("Taffy_Pink", "Icing_White") and c.xy.length < 0.05 and s.x > 1.5 and s.z < 0.3
-    if near_hook or hose or ring:
+    tower = (c.xy - TOWER).length < 0.95          # the old pointed tower, its mint base / balcony, rail, windows, door
+    if near_hook or hose or ring or tower:
         removed.append((m, [round(x, 2) for x in c])); bpy.data.objects.remove(o, do_unlink=True)
 print("REMOVED", len(removed), removed)
 pad = next(o for o in bpy.data.objects if o.data.materials[0].name == "Candy_Mint" and (box(o)[0].xy - HOOK).length < 0.1)
 PAD_TOP = box(pad)[0].z + box(pad)[1].z / 2
-GROUND = min(v.co.z for o in bpy.data.objects for v in o.data.vertices)
 
 # ---- the minigame models, copied in small ----
 with bpy.data.libraries.load(TAFFY, link=False) as (src, dst):
-    dst.objects = [n for n in src.objects if n in ("Taffy_Slingshot", "Candy_Fish", "Taffy_CottonCloud")
-                   or n.startswith(("Slingshot_", "Fish_", "CottonCloud_"))]
+    dst.objects = [n for n in src.objects if n in ("Taffy_Slingshot", "Candy_Fish")
+                   or n.startswith(("Slingshot_", "Fish_"))]
 lib = {o.name: o for o in dst.objects}
 def place(rootname, prefix, scale, at, rot_z=0.0, ratio=1.0):
     root = lib[rootname]
@@ -69,8 +70,15 @@ sling = place("Taffy_Slingshot", "Slingshot_", SL, Vector((HOOK.x, HOOK.y, PAD_T
 TIP_Z = PAD_TOP + 10 * SL; TIP_X = 3.2 * SL
 FS = 0.2                                            # fish ~1 long, sitting in the band, nose to the front (-Y)
 fish = place("Candy_Fish", "Fish_", FS, Vector((HOOK.x, HOOK.y + 0.05, TIP_Z - 0.933 * FS)), ratio=0.35)
-CS = 0.5                                            # a cotton candy cloud where the rope ring was, floating a little
-cloud = place("Taffy_CottonCloud", "CottonCloud_", CS, Vector((0.0, -0.1, GROUND + 0.12)), rot_z=math.radians(20), ratio=0.4)
+# the new tower (the minigame's design at 1/20 scale, door facing the tile centre)
+exec(open(os.path.join(os.path.dirname(os.path.abspath(sys.argv[sys.argv.index('--python') + 1])), 'tower_lib.py')).read())
+parts = make_tower(Vector((TOWER.x, TOWER.y, GROUND)), 0.05, segs=24, rings=16, drips=12, rim=10, door_dir=(-1, -1))
+for mname, objs in parts.items():
+    mat = bpy.data.materials.get(mname)
+    if mat is None:
+        with bpy.data.libraries.load(PALETTE, link=False) as (src2, dst2): dst2.materials = [mname]
+        mat = bpy.data.materials[mname]
+    for o in objs: o.data.materials.clear(); o.data.materials.append(mat)
 
 # the rubber band: pink taffy from one tip, round the back of the fish, to the other tip
 def tube(points, r, segs=8):
@@ -99,7 +107,7 @@ for o in list(dst.objects):
 NAMES = {"Choc_Milk": "Taffy_Choc", "Candy_Gold": "Taffy_Gold", "Candy_Lilac": "Taffy_Lilac", "Candy_Mint": "Taffy_Mint",
          "Taffy_Pink": "Taffy_Pink", "Icing_White": "Taffy_White", "Taffy_Yellow": "Taffy_Yellow",
          "Candy_PinkHot": "Taffy_SlingshotFrame", "Gummy_Red": "Taffy_Fish", "Licorice_Black": "Taffy_Black",
-         "Icing_Pink": "Taffy_Cloud", "Marshmallow_Pink": "Taffy_CloudLight"}
+         "Marshmallow_Pink": "Taffy_Deck"}
 groups = {}
 for o in [o for o in bpy.data.objects if o.type == "MESH"]:
     m = o.data.materials[0]

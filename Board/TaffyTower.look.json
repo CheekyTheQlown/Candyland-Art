@@ -13,13 +13,7 @@
       "roblox": "SmoothPlastic",
       "transparency": 0.0
     },
-    "Taffy_Cloud": {
-      "color": "#FF9CC8",
-      "material": "Icing_Pink",
-      "roblox": "SmoothPlastic",
-      "transparency": 0.0
-    },
-    "Taffy_CloudLight": {
+    "Taffy_Deck": {
       "color": "#FFC2DA",
       "material": "Marshmallow_Pink",
       "roblox": "SmoothPlastic",
