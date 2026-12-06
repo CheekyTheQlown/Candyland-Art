@@ -1,0 +1,53 @@
+{
+  "model": "Caramel_Copter",
+  "parts": {
+    "Copter_Body_Player": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Copter_Dark": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Copter_Fin": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Copter_Light": {
+      "color": "#FFC21A",
+      "material": "Candy_Gold",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Copter_SkidRed": {
+      "color": "#E8323C",
+      "material": "Candy_Cane_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Copter_SkidWhite": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Copter_Trim": {
+      "color": "#FF4FA3",
+      "material": "Candy_PinkHot",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "Copter_Windscreen": {
+      "color": "#80CCFF",
+      "material": "Copter_Glass",
+      "roblox": "Glass",
+      "transparency": 0.45
+    }
+  }
+}
