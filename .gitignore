@@ -1,0 +1,3 @@
+# Blender's automatic backups (Model.blend1, .blend2, ...): local only, never committed.
+*.blend[0-9]
+*.blend[0-9][0-9]
