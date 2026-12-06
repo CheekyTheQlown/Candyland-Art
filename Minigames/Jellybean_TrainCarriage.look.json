@@ -1,0 +1,35 @@
+{
+  "model": "Jellybean_TrainCarriage",
+  "parts": {
+    "TrainCarriage_Bean_Tint": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "TrainCarriage_Dark": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "TrainCarriage_Gold": {
+      "color": "#FFC21A",
+      "material": "Candy_Gold",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "TrainCarriage_Red": {
+      "color": "#FF3B5C",
+      "material": "Candy_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "TrainCarriage_Shine": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}

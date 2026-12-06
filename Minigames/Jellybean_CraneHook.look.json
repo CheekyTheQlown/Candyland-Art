@@ -1,0 +1,17 @@
+{
+  "model": "Jellybean_CraneHook",
+  "parts": {
+    "CraneHook_Body_Tint": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "CraneHook_Gold": {
+      "color": "#FFC21A",
+      "material": "Candy_Gold",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}

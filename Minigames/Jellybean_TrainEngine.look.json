@@ -1,0 +1,53 @@
+{
+  "model": "Jellybean_TrainEngine",
+  "parts": {
+    "TrainEngine_Blue": {
+      "color": "#3FA9FF",
+      "material": "Candy_Blue",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "TrainEngine_Dark": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "TrainEngine_Gold": {
+      "color": "#FFC21A",
+      "material": "Candy_Gold",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "TrainEngine_Mint": {
+      "color": "#5BE7C4",
+      "material": "Candy_Mint",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "TrainEngine_Purple": {
+      "color": "#A45CFF",
+      "material": "Candy_Purple",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "TrainEngine_Red": {
+      "color": "#FF3B5C",
+      "material": "Candy_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "TrainEngine_White": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "TrainEngine_Yellow": {
+      "color": "#FFD23F",
+      "material": "Candy_Yellow",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}
