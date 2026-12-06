@@ -1,0 +1,35 @@
+{
+  "model": "Pet_OozeCat",
+  "parts": {
+    "OozeCat_Eyes": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "OozeCat_Glints": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "OozeCat_Ooze": {
+      "color": "#8CFF3A",
+      "material": "Ooze_Green",
+      "roblox": "Neon",
+      "transparency": 0.0
+    },
+    "OozeCat_Pink": {
+      "color": "#FF7EB6",
+      "material": "Candy_Pink",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "OozeCat_Shell": {
+      "color": "#8E3BFF",
+      "material": "Gummy_Purple",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.4
+    }
+  }
+}
