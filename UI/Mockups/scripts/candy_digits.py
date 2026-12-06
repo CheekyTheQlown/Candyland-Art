@@ -26,7 +26,10 @@ def candy_number(name, s, cx, cy, size, token="Mint", on_light=False):
     shape(Gimp.ChannelOps.INTERSECT); fill(st, "Icing"); none()
     sh = layer(name + " shine", 60); shape()
     img.select_rectangle(Gimp.ChannelOps.INTERSECT, x0, y0 + h * 0.18, w, h * 0.2)
-    Gimp.Selection.shrink(img, max(1, round(2 * k))); fill(sh, "White"); none()
+    Gimp.Selection.shrink(img, max(1, round(2 * k)))
+    if not Gimp.Selection.is_empty(img):  # an empty selection would fill the whole layer (",", "+", "x")
+        fill(sh, "White")
+    none()
     src.set_visible(False)
 
 def swap(group_name, prefix, s, token, size_scale=1.15):

@@ -1,0 +1,130 @@
+# The board HUD's pieces (Mockup_BoardHUD), drawn at 2x the size they're shown at.
+# Needs gimp_ui_kit.py loaded, and kit_howto.py's part above "build everything" (save, asset, cell).
+#   UI_Icons_HUD (Icons/): 1024 x 1024, 256-px cells (names in UIAssets.HudIcon):
+#     row 0: the 2 x 2 menu buttons (hard candy + sticker): Unlocks (pink gift), Achievements (gold
+#            cupcake), View (blue eye), Options (purple cookie gear)
+#     row 1: Lollipop, Star, TurnArrow (mint, points left), Badge (gold coin, the number goes on top)
+#     row 2: Gumball (the machine, for the big action), Sparkle (white: tint it), Home (back to the
+#            lobby), Lock
+#   UI_Card_Ring (Kit/): 256 x 256, a pink ring that sits on a UI_Card_Cookie (your own row); 9-slice.
+
+def scaled(shapes, k, ox, oy):
+    """Mockup shapes drawn around (0, 0) -> scaled by k and moved to (ox, oy)."""
+    out = []
+    for s in shapes:
+        sh, c = s[0], s[1]
+        kind = sh[0]
+        if kind == "circ":
+            n = ("circ", ox + sh[1] * k, oy + sh[2] * k, sh[3] * k)
+        elif kind in ("rect", "ell"):
+            n = (kind, ox + sh[1] * k, oy + sh[2] * k, sh[3] * k, sh[4] * k)
+        elif kind == "rr":
+            n = ("rr", ox + sh[1] * k, oy + sh[2] * k, sh[3] * k, sh[4] * k, sh[5] * k)
+        elif kind == "poly":
+            pts = sh[1]
+            n = ("poly", [ox + v * k if i % 2 == 0 else oy + v * k for i, v in enumerate(pts)])
+        out.append((n,) + tuple(s[1:]))
+    return out
+
+# ---------- the mockup's stickers, around (0, 0), at 1x ----------
+GIFT = [
+    (("rr", -30, -6, 60, 38, 8), "Blue"),
+    (("rr", -35, -20, 70, 18, 7), "#7FC4FF"),
+    (("rect", -7, -20, 14, 52), "Gold"),
+    (("ell", -28, -38, 26, 20), "Gold"),
+    (("ell", 2, -38, 26, 20), "Gold"),
+    (("circ", 0, -26, 7), "#D99A00"),
+]
+CUPCAKE = [
+    (("poly", [-26, 0, 26, 0, 18, 32, -18, 32]), "Pink"),
+    (("rect", -9, 2, 5, 28), "#FF8CC4"),
+    (("rect", 5, 2, 5, 28), "#FF8CC4"),
+    (("ell", -32, -20, 64, 28), "Icing"),
+    (("ell", -22, -36, 44, 26), "Icing"),
+    (("circ", 2, -40, 9), "Red"),
+    (("circ", -12, -12, 3), "Blue"),
+    (("circ", 12, -8, 3), "Green"),
+    (("circ", 2, -24, 3), "Gold"),
+    (("circ", -2, -44, 3), "White"),
+]
+def gear_shapes():
+    teeth = []
+    for i in range(8):
+        a = i * math.pi / 4
+        teeth.append((("circ", math.cos(a) * 28, math.sin(a) * 28, 10), "Cookie"))
+    return teeth + [
+        (("circ", 0, 0, 29), "Cookie"),
+        (("circ", 0, 0, 10), "#7443A7"),
+        (("circ", -16, -8, 4), "Choc"),
+        (("circ", 14, 12, 4), "Choc"),
+        (("circ", 8, -18, 3), "Choc"),
+        (("circ", -10, 18, 3), "Choc"),
+    ]
+EYE = [
+    (("ell", -34, -20, 68, 40), "Icing"),
+    (("circ", 0, 0, 15), "#3C78EB"),
+    (("circ", 0, 0, 7), "Outline"),
+    (("circ", 5, -5, 3.5), "White"),
+]
+LOLLIPOP = [
+    (("rr", -5, 14, 10, 34, 5), "Icing"),
+    (("circ", 0, 0, 26), "Pink"),
+    (("circ", 0, 0, 19), "Icing"),
+    (("circ", 0, 0, 13), "Pink"),
+    (("circ", 0, 0, 6), "Icing"),
+    (("ell", -16, -20, 14, 9), "White", 70.0),
+]
+BALLS = [(-18, -14, "Red"), (6, -22, "Blue"), (20, -2, "Gold"), (-6, 2, "Green"), (-24, 8, "Purple"), (12, 16, "Pink"), (-8, 20, "Mint")]
+GUMBALL = [
+    (("rr", -34, 30, 68, 40, 12), "Red"),
+    (("rr", -40, 62, 80, 14, 7), "#AA2F46"),
+    (("circ", 0, -2, 46), "#E8F6FF"),
+] + [(("circ", dx, -2 + dy, 11), c) for dx, dy, c in BALLS] + [
+    (("rr", -10, 42, 20, 16, 4), "Outline"),
+    (("circ", 3, 50, 5), "Gold"),
+    (("ell", -30, -40, 30, 16), "White", 80.0),
+    (("circ", 0, -52, 9), "Red"),
+]
+
+def hud_button(nm, x, y, token, shapes, k=2.0, dy=-12):
+    candy(nm, x + 16, y + 16, 224, 224, 60, token, rim=8)
+    sticker(nm + " icon", scaled(shapes, k, x + 128, y + 128 + dy), border=12, outline=7)
+
+def hud_sheet():
+    x, y = cell(0); hud_button("Button Unlocks", x, y, "Pink", GIFT)
+    x, y = cell(1); hud_button("Button Achievements", x, y, "Gold", CUPCAKE, dy=-4)
+    x, y = cell(2); hud_button("Button View", x, y, "Blue", EYE, k=2.2)
+    x, y = cell(3); hud_button("Button Options", x, y, "Purple", gear_shapes(), k=2.1)
+    x, y = cell(4); sticker("Lollipop", scaled(LOLLIPOP, 2.9, x + 128, y + 95), border=14, outline=9)
+    x, y = cell(5)
+    sticker("Star", [(("poly", star_pts(x + 128, y + 134, 112, 50)), "Gold"),
+                     (("ell", x + 84, y + 70, 60, 26), "White", 55.0)], border=12, outline=9)
+    x, y = cell(6)
+    sticker("Turn arrow", [(("poly", [x + 36, y + 128, x + 214, y + 28, x + 214, y + 228]), "Mint"),
+                           (("poly", [x + 92, y + 112, x + 196, y + 58, x + 196, y + 82]), "White", 50.0)], border=12, outline=9)
+    x, y = cell(7)
+    sticker("Badge", [(("circ", x + 128, y + 128, 104), "Gold"), (("ell", x + 70, y + 46, 116, 44), "White", 45.0)], border=12, outline=9)
+    x, y = cell(8); sticker("Gumball machine", scaled(GUMBALL, 1.6, x + 128, y + 116), border=14, outline=8)
+    x, y = cell(9)
+    sticker("Sparkle", [(("poly", star_pts(x + 128, y + 128, 100, 28, n=4, rot=0)), "White")], border=0, outline=8)
+    x, y = cell(10)
+    sticker("Home", [(("rr", x + 50, y + 112, 156, 118, 18), "Cookie"),
+                     (("poly", [x + 20, y + 130, x + 128, y + 28, x + 236, y + 130]), "Pink"),
+                     (("rr", x + 106, y + 160, 44, 70, 12), "Choc"),
+                     (("circ", x + 82, y + 150, 14), "Icing"), (("circ", x + 174, y + 150, 14), "Icing")], border=12, outline=8)
+    x, y = cell(11)
+    sticker("Lock", [(("rr", x + 70, y + 36, 116, 140, 58), "#BFC4CC"), (("rr", x + 94, y + 60, 68, 120, 34), "Icing"),
+                     (("rr", x + 44, y + 112, 168, 120, 26), "Gold"), (("circ", x + 128, y + 160, 16), "Outline"),
+                     (("rr", x + 121, y + 166, 14, 36, 6), "Outline")], border=12, outline=8)
+
+def card_ring():
+    rl = layer("Ring")
+    sel(("rr", 10, 10, 236, 236, 34)); sel(("rr", 22, 22, 212, 212, 26), "sub"); fill(rl, "Pink"); none()
+    ol = layer("Ring outline"); sel(("rr", 10, 10, 236, 236, 34)); stroke(ol, "Outline", 3); none()
+
+for nm, w, h, folder, fn in [
+    ("UI_Icons_HUD", 1024, 1024, "Icons", hud_sheet),
+    ("UI_Card_Ring", 256, 256, "Kit", card_ring),
+]:
+    asset(nm, w, h, folder, fn)
+    print("saved", nm)
