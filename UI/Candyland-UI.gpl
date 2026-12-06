@@ -1,0 +1,35 @@
+GIMP Palette
+Name: Candyland UI
+Columns: 3
+# Made by UITheme.gimpPalette() (shared/Common/UITheme.luau). Don't edit by hand.
+255 241 215	Frosting
+255 246 240	Icing
+232 180 106	Wafer
+242 210 160	Cookie
+ 74  36  18	Ink
+132  74  40	InkSoft
+ 43  30  36	Outline
+255 163 201	Pink Light
+255  79 163	Pink
+170  59 112	Pink Deep
+255 220 133	Gold Light
+255 194  26	Gold
+170 128  30	Gold Deep
+158 233 173	Green Light
+ 61 220 107	Green
+ 54 144  79	Green Deep
+255 152 166	Red Light
+255  59  92	Red
+170  47  70	Red Deep
+209 169 247	Purple Light
+164  92 255	Purple
+116  67 167	Purple Deep
+159 207 247	Blue Light
+ 63 169 255	Blue
+ 55 113 167	Blue Deep
+173 239 218	Mint Light
+ 91 231 196	Mint
+ 72 151 132	Mint Deep
+165 141 129	Choc Light
+ 74  36  18	Choc
+ 62  34  25	Choc Deep
