@@ -13,6 +13,12 @@
       "roblox": "Neon",
       "transparency": 0.0
     },
+    "PixyStick_Paper": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
     "PixyStick_PinkHot": {
       "color": "#FF4FA3",
       "material": "Candy_PinkHot",
