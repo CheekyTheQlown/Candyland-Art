@@ -15,3 +15,6 @@ Python run inside GIMP 3.2 through gimp-mcp (`call_api` exec, pyGObject console)
   the cards (UI-STYLE 6.1: cosmetics show the real thing).
 
 Paths inside point at a session scratchpad; change them before running again.
+- `phone_common.py` + `phone_hud.py` / `phone_unlocks.py` / `phone_howto.py` (2026-12-06): the phone
+  mockups (`Mockup_Phone_*`, 800 x 360 points drawn at 2x, real backgrounds from the game, kit PNGs
+  from `UI/Kit` and `UI/Icons`). These run start to finish; `Mockup_Phone.xcf` is the sheet of all three.
