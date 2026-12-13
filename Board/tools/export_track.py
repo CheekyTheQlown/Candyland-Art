@@ -22,7 +22,7 @@ def cf(o):
 
 
 L = ["-- TrackLayout: GENERATED from the art repo's Board/BoardMap.blend by Board/tools/export_track.py. Don't edit by hand.",
-     "-- The 100-space board map (Start = 1, Finish = 101). Data only: nothing in the live game uses it yet.",
+     "-- The 100-space board map (Start = 1, Finish = 101). ServerStorage.TrackBuilder builds the board from it.",
      "-- cf = position xyz, then the X, Y (up) and Z axes, in studs: CFrame.fromMatrix(pos, x, y, z).",
      "-- tile = which catalog tile to clone there (one of each kind is stored).", "", "local TrackLayout = {}", "",
      "TrackLayout.SPACES = {"]

@@ -2,7 +2,7 @@
 # only existed as a text block inside CandyPathTiles.blend; nothing in it was changed.
 # Use:  exec(open(r"<art repo>/Board/tools/claude_lib.py").read())
 # Careful: Acc.build() shifts everything by (0, -360, 0), the old all-in-one file's world offset. The split
-# region files (Board/Regions) are centred on 0, 0, 0: undo that shift, or build with mk() instead.
+# region files (Board/Kit) are centred on 0, 0, 0: undo that shift, or build with mk() instead.
 import bpy,bmesh,math,builtins
 from mathutils import Vector,Matrix
 L={}
