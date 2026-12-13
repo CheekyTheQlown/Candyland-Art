@@ -1,0 +1,22 @@
+{
+  "model": "Tile_Yellow",
+  "parts": {
+    "Tile_Yellow": {
+      "color": "#FFD23F",
+      "doubleSided": false,
+      "material": "Candy_Yellow",
+      "pos": [
+        -0.0,
+        0.505,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        4.0,
+        1.01,
+        4.0
+      ],
+      "transparency": 0.0
+    }
+  }
+}

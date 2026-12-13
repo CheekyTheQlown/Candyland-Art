@@ -3,110 +3,308 @@
   "parts": {
     "RegMeadow_CliffFrosting": {
       "color": "#FFF6F0",
+      "doubleSided": true,
       "material": "Icing_White",
+      "pos": [
+        -0.0,
+        1.9752,
+        -22.2404
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        56.0,
+        2.1695,
+        8.2905
+      ],
       "transparency": 0.0
     },
     "RegMeadow_CliffJam": {
       "color": "#D7263D",
+      "doubleSided": true,
       "material": "Licorice_Red",
+      "pos": [
+        -0.0,
+        1.965,
+        -22.2654
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        56.0,
+        1.71,
+        8.2405
+      ],
       "transparency": 0.0
     },
     "RegMeadow_CliffSponge": {
       "color": "#F2D2A0",
+      "doubleSided": true,
       "material": "Cookie_Tan",
+      "pos": [
+        -0.0,
+        1.3506,
+        -22.2654
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        56.0,
+        2.7013,
+        8.2405
+      ],
       "transparency": 0.0
     },
     "RegMeadow_FlowerCenters": {
       "color": "#FFC21A",
+      "doubleSided": false,
       "material": "Candy_Gold",
+      "pos": [
+        -0.5826,
+        5.4794,
+        3.0618
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        48.2195,
+        4.8388,
+        43.0584
+      ],
       "transparency": 0.0
     },
     "RegMeadow_FrostWhite": {
       "color": "#FFF6F0",
+      "doubleSided": true,
       "material": "Icing_White",
+      "pos": [
+        -3.0063,
+        3.1003,
+        -15.8631
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        42.6958,
+        0.8305,
+        7.6207
+      ],
       "transparency": 0.0
     },
     "RegMeadow_Ground": {
       "color": "#8EE38A",
+      "doubleSided": false,
       "material": "Ground_Meadow",
+      "pos": [
+        -0.0,
+        3.8585,
+        0.8322
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        56.0,
+        7.717,
+        54.3356
+      ],
       "transparency": 0.0
     },
     "RegMeadow_GroundLow": {
       "color": "#FFF1D7",
+      "doubleSided": false,
       "material": "Ground_Frosting",
+      "pos": [
+        -0.0,
+        1.3633,
+        -23.7283
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        56.0,
+        2.7266,
+        8.5435
+      ],
       "transparency": 0.0
     },
     "RegMeadow_MarshPink": {
       "color": "#FFC2DA",
+      "doubleSided": false,
       "material": "Marshmallow_Pink",
+      "pos": [
+        1.8532,
+        9.4826,
+        5.1006
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        52.4475,
+        12.8852,
+        47.4443
+      ],
       "transparency": 0.0
     },
     "RegMeadow_MarshWhite": {
       "color": "#FFF8F2",
+      "doubleSided": true,
       "material": "Marshmallow_White",
+      "pos": [
+        0.9198,
+        10.5999,
+        4.5968
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        51.5648,
+        15.3927,
+        46.634
+      ],
       "transparency": 0.0
     },
     "RegMeadow_PathBed": {
       "color": "#F6DDB0",
+      "doubleSided": true,
       "material": "Ground_SugarPath",
+      "pos": [
+        -5.4884,
+        2.4728,
+        -5.4826
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        45.0454,
+        1.1144,
+        45.0731
+      ],
       "transparency": 0.0
     },
     "RegMeadow_Pond": {
       "color": "#FF9CC8",
+      "doubleSided": true,
       "material": "Icing_Pink",
+      "pos": [
+        -12.0,
+        2.92,
+        -11.767
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        9.0186,
+        0.0,
+        8.8339
+      ],
       "transparency": 0.0
     },
     "RegMeadow_River": {
       "color": "#55BDFF",
+      "doubleSided": true,
       "material": "Raspberry_Water",
+      "pos": [
+        0.5783,
+        2.3,
+        25.7422
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        25.2437,
+        0.0,
+        5.5914
+      ],
       "transparency": 0.0
     },
     "RegMeadow_SprinklesBlue": {
       "color": "#3FA9FF",
+      "doubleSided": false,
       "material": "Sprinkle_Blue",
+      "pos": [
+        -3.3422,
+        1.6304,
+        -21.0431
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        40.9622,
+        3.3008,
+        12.6682
+      ],
       "transparency": 0.0
     },
     "RegMeadow_SprinklesGreen": {
       "color": "#3DDC6B",
+      "doubleSided": false,
       "material": "Sprinkle_Green",
+      "pos": [
+        -4.7872,
+        1.5912,
+        -23.3652
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        30.453,
+        3.2224,
+        9.031
+      ],
       "transparency": 0.0
     },
     "RegMeadow_SprinklesPink": {
       "color": "#FF4FA3",
+      "doubleSided": false,
       "material": "Sprinkle_Pink",
+      "pos": [
+        0.1482,
+        1.6318,
+        -21.3957
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        54.8625,
+        3.2958,
+        12.9073
+      ],
       "transparency": 0.0
     },
     "RegMeadow_SprinklesYellow": {
       "color": "#FFD23F",
+      "doubleSided": false,
       "material": "Sprinkle_Yellow",
+      "pos": [
+        0.4123,
+        1.6409,
+        -20.4057
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        43.1616,
+        3.3217,
+        15.2281
+      ],
       "transparency": 0.0
     },
     "RegMeadow_Toasted": {
       "color": "#E8B46A",
+      "doubleSided": true,
       "material": "Wafer",
+      "pos": [
+        -0.8358,
+        13.8152,
+        0.1289
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        3.8386,
+        16.52,
+        3.8386
+      ],
       "transparency": 0.0
     },
     "RegMeadow_Tufts": {
       "color": "#5CCB63",
+      "doubleSided": true,
       "material": "Meadow_Tuft",
+      "pos": [
+        0.1974,
+        3.8514,
+        -0.0792
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        53.9065,
+        7.7515,
+        53.8501
+      ],
       "transparency": 0.0
     }
   }

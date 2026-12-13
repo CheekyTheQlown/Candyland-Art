@@ -1,0 +1,243 @@
+{
+  "model": "Tile_JellybeanJunction",
+  "parts": {
+    "Junction_Beans_Green": {
+      "color": "#3DDC6B",
+      "doubleSided": false,
+      "material": "Candy_Green",
+      "pos": [
+        0.0164,
+        2.0105,
+        -0.0945
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        2.7342,
+        2.0282,
+        2.9161
+      ],
+      "transparency": 0.0
+    },
+    "Junction_Beans_Orange": {
+      "color": "#FF8A1F",
+      "doubleSided": false,
+      "material": "Candy_Orange",
+      "pos": [
+        0.1668,
+        1.9906,
+        -0.0099
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        3.1344,
+        1.9766,
+        3.1269
+      ],
+      "transparency": 0.0
+    },
+    "Junction_Beans_Pink": {
+      "color": "#FF4FA3",
+      "doubleSided": false,
+      "material": "Candy_PinkHot",
+      "pos": [
+        -0.0865,
+        2.0135,
+        -0.0002
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        3.2993,
+        2.0602,
+        3.3228
+      ],
+      "transparency": 0.0
+    },
+    "Junction_Beans_Purple": {
+      "color": "#A45CFF",
+      "doubleSided": false,
+      "material": "Candy_Purple",
+      "pos": [
+        0.1669,
+        2.015,
+        -0.0256
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        2.7727,
+        2.0414,
+        3.0693
+      ],
+      "transparency": 0.0
+    },
+    "Junction_Beans_Red": {
+      "color": "#FF3B5C",
+      "doubleSided": false,
+      "material": "Candy_Red",
+      "pos": [
+        0.0378,
+        2.0459,
+        0.0375
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        2.8377,
+        2.0418,
+        3.0383
+      ],
+      "transparency": 0.0
+    },
+    "Junction_Beans_Yellow": {
+      "color": "#FFD23F",
+      "doubleSided": false,
+      "material": "Candy_Yellow",
+      "pos": [
+        0.0379,
+        2.0021,
+        -0.0409
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        3.0103,
+        2.0496,
+        3.1147
+      ],
+      "transparency": 0.0
+    },
+    "Junction_Carts": {
+      "color": "#FF4FA3",
+      "doubleSided": false,
+      "material": "Candy_PinkHot",
+      "pos": [
+        0.03,
+        1.4354,
+        -1.22
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        2.6976,
+        0.4508,
+        0.7316
+      ],
+      "transparency": 0.0
+    },
+    "Junction_Choc": {
+      "color": "#8A4F2C",
+      "doubleSided": true,
+      "material": "Choc_Milk",
+      "pos": [
+        -0.0,
+        1.525,
+        -0.5925
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        3.54,
+        1.05,
+        2.095
+      ],
+      "transparency": 0.0
+    },
+    "Junction_Mint": {
+      "color": "#5BE7C4",
+      "doubleSided": false,
+      "material": "Candy_Mint",
+      "pos": [
+        -1.2971,
+        2.4456,
+        -0.4102
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.0896,
+        0.9905,
+        1.5642
+      ],
+      "transparency": 0.0
+    },
+    "Junction_Rails": {
+      "color": "#D7263D",
+      "doubleSided": false,
+      "material": "Licorice_Red",
+      "pos": [
+        -0.0,
+        1.12,
+        -1.22
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        3.96,
+        0.1,
+        0.7
+      ],
+      "transparency": 0.0
+    },
+    "Junction_Trim": {
+      "color": "#FFC21A",
+      "doubleSided": false,
+      "material": "Candy_Gold",
+      "pos": [
+        0.1602,
+        1.7015,
+        -0.5524
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        3.0205,
+        1.097,
+        2.1351
+      ],
+      "transparency": 0.0
+    },
+    "Junction_Wafer": {
+      "color": "#E8B46A",
+      "doubleSided": true,
+      "material": "Wafer",
+      "pos": [
+        -0.03,
+        1.78,
+        0.565
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        3.28,
+        1.56,
+        2.13
+      ],
+      "transparency": 0.0
+    },
+    "Junction_White": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "Icing_White",
+      "pos": [
+        0.03,
+        1.15,
+        -0.3975
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        2.54,
+        0.32,
+        2.435
+      ],
+      "transparency": 0.0
+    },
+    "Tile_JellybeanJunction": {
+      "color": "#CDB8FF",
+      "doubleSided": false,
+      "material": "Candy_Lilac",
+      "pos": [
+        -0.0,
+        0.505,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        4.0,
+        1.01,
+        4.0
+      ],
+      "transparency": 0.0
+    }
+  }
+}

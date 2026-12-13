@@ -1,0 +1,90 @@
+{
+  "model": "Tile_LoseATurn",
+  "parts": {
+    "LoseATurn_ChocBar": {
+      "color": "#8A4F2C",
+      "doubleSided": false,
+      "material": "Choc_Milk",
+      "pos": [
+        -0.05,
+        1.4693,
+        0.8441
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.525,
+        1.0471,
+        0.9759
+      ],
+      "transparency": 0.0
+    },
+    "LoseATurn_Goo": {
+      "color": "#4A2412",
+      "doubleSided": true,
+      "material": "Choc_Melt",
+      "pos": [
+        -0.0884,
+        1.0876,
+        -0.3875
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        2.3159,
+        1.9342,
+        3.295
+      ],
+      "transparency": 0.0
+    },
+    "LoseATurn_Red": {
+      "color": "#D7263D",
+      "doubleSided": false,
+      "material": "Licorice_Red",
+      "pos": [
+        0.55,
+        1.07,
+        -0.75
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.3273,
+        0.2286,
+        0.3094
+      ],
+      "transparency": 0.0
+    },
+    "LoseATurn_Sugar": {
+      "color": "#FFF6F0",
+      "doubleSided": true,
+      "material": "Icing_White",
+      "pos": [
+        0.55,
+        1.07,
+        -0.75
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.5349,
+        0.2408,
+        0.5153
+      ],
+      "transparency": 0.0
+    },
+    "Tile_LoseATurn": {
+      "color": "#FF8A1F",
+      "doubleSided": false,
+      "material": "Candy_Orange",
+      "pos": [
+        -0.0,
+        0.505,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        4.0,
+        1.01,
+        4.0
+      ],
+      "transparency": 0.0
+    }
+  }
+}

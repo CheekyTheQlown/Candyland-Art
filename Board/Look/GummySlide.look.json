@@ -1,0 +1,107 @@
+{
+  "model": "GummySlide",
+  "parts": {
+    "GummySlide_Cream": {
+      "color": "#FFF0C2",
+      "doubleSided": true,
+      "material": "Gummy_Cream",
+      "pos": [
+        -6.1983,
+        2.5342,
+        -0.0595
+      ],
+      "roblox": "Glass",
+      "size": [
+        10.7803,
+        4.9682,
+        5.2962
+      ],
+      "transparency": 0.25
+    },
+    "GummySlide_Cushion": {
+      "color": "#FFF8F2",
+      "doubleSided": false,
+      "material": "Marshmallow_White",
+      "pos": [
+        -12.2617,
+        0.297,
+        -1.3266
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        2.835,
+        0.594,
+        2.835
+      ],
+      "transparency": 0.0
+    },
+    "GummySlide_Green": {
+      "color": "#4BE36B",
+      "doubleSided": true,
+      "material": "Gummy_Green",
+      "pos": [
+        -3.9458,
+        2.8256,
+        -0.0407
+      ],
+      "roblox": "Glass",
+      "size": [
+        11.8417,
+        5.6708,
+        4.437
+      ],
+      "transparency": 0.25
+    },
+    "GummySlide_Orange": {
+      "color": "#FF8A1F",
+      "doubleSided": true,
+      "material": "Gummy_Orange",
+      "pos": [
+        -5.1203,
+        2.7525,
+        -0.0441
+      ],
+      "roblox": "Glass",
+      "size": [
+        12.9362,
+        5.405,
+        5.3694
+      ],
+      "transparency": 0.25
+    },
+    "GummySlide_Red": {
+      "color": "#FF2E4D",
+      "doubleSided": true,
+      "material": "Gummy_Red",
+      "pos": [
+        -4.9666,
+        2.8278,
+        -0.0595
+      ],
+      "roblox": "Glass",
+      "size": [
+        12.6288,
+        5.6664,
+        5.6508
+      ],
+      "transparency": 0.25
+    },
+    "GummySlide_Yellow": {
+      "color": "#FFD000",
+      "doubleSided": true,
+      "material": "Gummy_Yellow",
+      "pos": [
+        -4.2397,
+        2.7793,
+        -0.0821
+      ],
+      "roblox": "Glass",
+      "size": [
+        11.7195,
+        5.3515,
+        5.6057
+      ],
+      "transparency": 0.25
+    }
+  }
+}

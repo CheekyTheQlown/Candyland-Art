@@ -1,0 +1,209 @@
+{
+  "model": "Tile_TaffyTower",
+  "parts": {
+    "Taffy_Black": {
+      "color": "#2B1E24",
+      "doubleSided": true,
+      "material": "Licorice_Black",
+      "pos": [
+        1.2217,
+        2.8988,
+        0.9482
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.3751,
+        0.1662,
+        0.1429
+      ],
+      "transparency": 0.0
+    },
+    "Taffy_Choc": {
+      "color": "#8A4F2C",
+      "doubleSided": false,
+      "material": "Choc_Milk",
+      "pos": [
+        -0.801,
+        1.167,
+        0.801
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.2192,
+        0.4,
+        0.2192
+      ],
+      "transparency": 0.0
+    },
+    "Taffy_Deck": {
+      "color": "#FFC2DA",
+      "doubleSided": false,
+      "material": "Marshmallow_Pink",
+      "pos": [
+        -1.22,
+        5.017,
+        1.22
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.6,
+        0.1,
+        1.6
+      ],
+      "transparency": 0.0
+    },
+    "Taffy_Fish": {
+      "color": "#FF2E4D",
+      "doubleSided": false,
+      "material": "Gummy_Red",
+      "pos": [
+        1.2205,
+        2.9052,
+        1.368
+      ],
+      "roblox": "Glass",
+      "size": [
+        0.3831,
+        0.419,
+        1.0114
+      ],
+      "transparency": 0.25
+    },
+    "Taffy_Gold": {
+      "color": "#FFC21A",
+      "doubleSided": false,
+      "material": "Candy_Gold",
+      "pos": [
+        -0.8099,
+        1.182,
+        0.8099
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.2546,
+        0.43,
+        0.2546
+      ],
+      "transparency": 0.0
+    },
+    "Taffy_Lilac": {
+      "color": "#CDB8FF",
+      "doubleSided": false,
+      "material": "Candy_Lilac",
+      "pos": [
+        -1.1,
+        1.0773,
+        -1.42
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.3409,
+        0.154,
+        0.2292
+      ],
+      "transparency": 0.0
+    },
+    "Taffy_Mint": {
+      "color": "#5BE7C4",
+      "doubleSided": false,
+      "material": "Candy_Mint",
+      "pos": [
+        0.796,
+        1.1403,
+        0.0017
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.4679,
+        0.28,
+        3.2678
+      ],
+      "transparency": 0.0
+    },
+    "Taffy_Pink": {
+      "color": "#FF8FC1",
+      "doubleSided": true,
+      "material": "Taffy_Pink",
+      "pos": [
+        -0.1311,
+        3.052,
+        0.2765
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        3.7901,
+        4.17,
+        3.4278
+      ],
+      "transparency": 0.0
+    },
+    "Taffy_SlingshotFrame": {
+      "color": "#FF4FA3",
+      "doubleSided": false,
+      "material": "Candy_PinkHot",
+      "pos": [
+        1.22,
+        2.0843,
+        1.18
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.2153,
+        1.608,
+        0.512
+      ],
+      "transparency": 0.0
+    },
+    "Taffy_White": {
+      "color": "#FFF6F0",
+      "doubleSided": true,
+      "material": "Icing_White",
+      "pos": [
+        -0.02,
+        3.052,
+        0.0946
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        3.76,
+        4.17,
+        3.7914
+      ],
+      "transparency": 0.0
+    },
+    "Taffy_Yellow": {
+      "color": "#FFE27A",
+      "doubleSided": false,
+      "material": "Taffy_Yellow",
+      "pos": [
+        0.6471,
+        1.0703,
+        -0.9289
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        2.0287,
+        0.14,
+        1.4509
+      ],
+      "transparency": 0.0
+    },
+    "Tile_TaffyTower": {
+      "color": "#FFD9B8",
+      "doubleSided": false,
+      "material": "Candy_Peach",
+      "pos": [
+        -0.0,
+        0.505,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        4.0,
+        1.01,
+        4.0
+      ],
+      "transparency": 0.0
+    }
+  }
+}

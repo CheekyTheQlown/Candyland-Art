@@ -3,410 +3,1141 @@
   "parts": {
     "RegDF_Box": {
       "color": "#FF7EB6",
+      "doubleSided": false,
       "material": "Candy_Pink",
+      "pos": [
+        -11.0,
+        5.94,
+        -17.6
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        2.15,
+        1.11,
+        5.75
+      ],
       "transparency": 0.0
     },
     "RegDF_BoxLid": {
       "color": "#FFF6F0",
+      "doubleSided": false,
       "material": "Icing_White",
+      "pos": [
+        -11.0,
+        6.23,
+        -17.6
+      ],
       "roblox": "SmoothPlastic",
-      "transparency": 0.0
-    },
-    "RegDF_BufRed": {
-      "color": "#FF3B5C",
-      "material": "Candy_Red",
-      "roblox": "SmoothPlastic",
+      "size": [
+        2.17,
+        0.6,
+        5.77
+      ],
       "transparency": 0.0
     },
     "RegDF_Butter": {
       "color": "#FFEFC9",
+      "doubleSided": true,
       "material": "Candy_Butter",
+      "pos": [
+        -3.0,
+        9.55,
+        -4.0
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        18.0,
+        9.1,
+        16.0
+      ],
       "transparency": 0.0
     },
     "RegDF_Canopy": {
       "color": "#FF4FA3",
+      "doubleSided": false,
       "material": "Candy_PinkHot",
+      "pos": [
+        -10.35,
+        7.38,
+        -16.8
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        4.3,
+        1.9,
+        9.8
+      ],
       "transparency": 0.0
     },
     "RegDF_Cherry": {
       "color": "#FF3B5C",
+      "doubleSided": false,
       "material": "Candy_Red",
+      "pos": [
+        -0.8891,
+        10.4596,
+        5.8117
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        38.4548,
+        2.0444,
+        33.7105
+      ],
       "transparency": 0.0
     },
     "RegDF_Choc": {
       "color": "#8A4F2C",
+      "doubleSided": false,
       "material": "Choc_Milk",
+      "pos": [
+        -1.33,
+        9.695,
+        -1.34
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        14.94,
+        9.39,
+        21.6
+      ],
       "transparency": 0.0
     },
     "RegDF_Crag": {
       "color": "#E2B9EE",
+      "doubleSided": true,
       "material": "Ground_RockCandy",
+      "pos": [
+        -0.0,
+        8.6168,
+        -24.2193
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        56.0,
+        8.4735,
+        7.2283
+      ],
       "transparency": 0.0
     },
     "RegDF_CryBlue": {
       "color": "#80CCFF",
+      "doubleSided": false,
       "material": "RockCandy_Blue",
+      "pos": [
+        -4.7446,
+        11.5712,
+        -25.3888
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        45.2202,
+        6.5833,
+        3.5144
+      ],
       "transparency": 0.0
     },
     "RegDF_CryPink": {
       "color": "#F7A8D8",
+      "doubleSided": false,
       "material": "RockCandy_Pink",
+      "pos": [
+        -3.0357,
+        12.439,
+        -24.7697
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        48.143,
+        7.0469,
+        3.8354
+      ],
       "transparency": 0.0
     },
     "RegDF_CryPurple": {
       "color": "#B59DFF",
+      "doubleSided": false,
       "material": "RockCandy_Purple",
+      "pos": [
+        -2.3478,
+        11.7515,
+        -24.9689
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        47.6431,
+        5.8681,
+        3.5715
+      ],
       "transparency": 0.0
     },
     "RegDF_Dough": {
       "color": "#E6A157",
+      "doubleSided": false,
       "material": "Dough",
+      "pos": [
+        -9.6627,
+        16.2797,
+        -4.37
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        18.9255,
+        24.4406,
+        13.5399
+      ],
       "transparency": 0.0
     },
     "RegDF_Frost": {
       "color": "#FF7EB6",
+      "doubleSided": true,
       "material": "Candy_Pink",
+      "pos": [
+        -1.046,
+        22.1,
+        -4.0
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        1.908,
+        13.016,
+        13.016
+      ],
       "transparency": 0.0
     },
     "RegDF_GChoc": {
       "color": "#8A4F2C",
+      "doubleSided": true,
       "material": "Choc_Milk",
+      "pos": [
+        -1.753,
+        7.5943,
+        2.4052
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        39.5606,
+        1.3094,
+        20.0788
+      ],
       "transparency": 0.0
     },
     "RegDF_GMint": {
       "color": "#5BE7C4",
+      "doubleSided": true,
       "material": "Candy_Mint",
+      "pos": [
+        3.0251,
+        8.6444,
+        22.3533
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        8.3755,
+        2.2974,
+        5.5684
+      ],
       "transparency": 0.0
     },
     "RegDF_GPink": {
       "color": "#FF7EB6",
+      "doubleSided": true,
       "material": "Candy_Pink",
+      "pos": [
+        1.8132,
+        8.3602,
+        2.8455
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        43.3359,
+        2.8414,
+        39.0425
+      ],
       "transparency": 0.0
     },
     "RegDF_GS0": {
       "color": "#3FA9FF",
+      "doubleSided": false,
       "material": "Sprinkle_Blue",
+      "pos": [
+        2.3658,
+        5.1304,
+        7.1648
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        50.3984,
+        1.2542,
+        35.9794
+      ],
       "transparency": 0.0
     },
     "RegDF_GS1": {
       "color": "#3DDC6B",
+      "doubleSided": false,
       "material": "Sprinkle_Green",
+      "pos": [
+        1.7699,
+        6.5166,
+        24.4412
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        49.7051,
+        2.4942,
+        3.7011
+      ],
       "transparency": 0.0
     },
     "RegDF_GS2": {
       "color": "#FF8A1F",
+      "doubleSided": false,
       "material": "Sprinkle_Orange",
+      "pos": [
+        1.5649,
+        6.0324,
+        7.451
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        48.3699,
+        2.9398,
+        30.6316
+      ],
       "transparency": 0.0
     },
     "RegDF_GS3": {
       "color": "#FFD23F",
+      "doubleSided": false,
       "material": "Sprinkle_Yellow",
+      "pos": [
+        -0.1734,
+        6.2555,
+        3.9283
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        47.8407,
+        3.5884,
+        37.1729
+      ],
       "transparency": 0.0
     },
     "RegDF_GS4": {
       "color": "#A45CFF",
+      "doubleSided": false,
       "material": "Sprinkle_Purple",
+      "pos": [
+        3.3488,
+        5.3828,
+        22.6529
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        21.9065,
+        0.6249,
+        8.9779
+      ],
       "transparency": 0.0
     },
     "RegDF_GS5": {
       "color": "#FF4FA3",
+      "doubleSided": false,
       "material": "Sprinkle_Pink",
+      "pos": [
+        -5.7475,
+        5.9231,
+        7.8789
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        33.4121,
+        2.4442,
+        28.9217
+      ],
       "transparency": 0.0
     },
     "RegDF_GWhite": {
       "color": "#FFF6F0",
+      "doubleSided": true,
       "material": "Icing_White",
+      "pos": [
+        -3.6082,
+        7.6637,
+        -1.7451
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        41.883,
+        1.3,
+        20.6674
+      ],
       "transparency": 0.0
     },
     "RegDF_Glass": {
       "color": "#5BE7C4",
+      "doubleSided": true,
       "material": "Candy_Mint",
+      "pos": [
+        -3.0,
+        12.8,
+        -2.0
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        18.0,
+        2.6,
+        12.0
+      ],
       "transparency": 0.0
     },
     "RegDF_Gold": {
       "color": "#FFC21A",
+      "doubleSided": false,
       "material": "Candy_Gold",
+      "pos": [
+        4.61,
+        10.9325,
+        -1.57
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        3.42,
+        7.305,
+        21.96
+      ],
       "transparency": 0.0
     },
     "RegDF_Ground": {
       "color": "#BFEBD7",
+      "doubleSided": false,
       "material": "Ground_Mint",
+      "pos": [
+        -0.909,
+        6.2746,
+        2.3998
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        54.182,
+        3.8336,
+        51.2005
+      ],
       "transparency": 0.0
     },
     "RegDF_Lilac": {
       "color": "#CDB9F0",
+      "doubleSided": true,
       "material": "Ground_Lilac",
+      "pos": [
+        -0.0,
+        4.4045,
+        -25.3564
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        56.0,
+        1.5197,
+        5.2872
+      ],
       "transparency": 0.0
     },
     "RegDF_Lilac2": {
       "color": "#CDB8FF",
+      "doubleSided": false,
       "material": "Candy_Lilac",
+      "pos": [
+        3.579,
+        11.25,
+        -0.2
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        5.082,
+        13.5,
+        19.0
+      ],
       "transparency": 0.0
     },
     "RegDF_Metal": {
       "color": "#C9C6E6",
+      "doubleSided": false,
       "material": "Metal_Lilac",
+      "pos": [
+        -0.5814,
+        10.5905,
+        2.9832
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        47.5674,
+        12.2228,
+        38.7386
+      ],
       "transparency": 0.0
     },
     "RegDF_Path": {
       "color": "#F6DDB0",
+      "doubleSided": true,
       "material": "Ground_SugarPath",
+      "pos": [
+        -0.0,
+        4.7898,
+        -0.0877
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        56.0,
+        0.749,
+        44.2774
+      ],
       "transparency": 0.0
     },
     "RegDF_Pink": {
       "color": "#F4B3CF",
+      "doubleSided": true,
       "material": "Ground_Taffy",
+      "pos": [
+        25.3869,
+        5.8102,
+        2.4136
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        5.2263,
+        2.9247,
+        51.1728
+      ],
       "transparency": 0.0
     },
     "RegDF_PortalCap": {
       "color": "#FF9CC8",
+      "doubleSided": false,
       "material": "Icing_Pink",
+      "pos": [
+        -11.6837,
+        10.1154,
+        -24.9443
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        14.1325,
+        1.6679,
+        12.437
+      ],
       "transparency": 0.0
     },
     "RegDF_PortalFrame": {
       "color": "#F7A8D8",
+      "doubleSided": false,
       "material": "RockCandy_Pink",
+      "pos": [
+        -11.6889,
+        7.3554,
+        -24.9435
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        13.1139,
+        6.5479,
+        11.3573
+      ],
       "transparency": 0.0
     },
     "RegDF_PortalGum": {
       "color": "#4BE36B",
+      "doubleSided": false,
       "material": "Gummy_Green",
+      "pos": [
+        -11.7028,
+        5.0554,
+        -24.9311
+      ],
       "roblox": "Glass",
+      "size": [
+        14.3231,
+        1.5479,
+        12.3753
+      ],
       "transparency": 0.25
     },
     "RegDF_PortalTrim": {
       "color": "#FFF6F0",
+      "doubleSided": false,
       "material": "Icing_White",
+      "pos": [
+        -11.6497,
+        6.9401,
+        -24.9931
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        11.2284,
+        5.1172,
+        10.1756
+      ],
       "transparency": 0.0
     },
     "RegDF_Roof": {
       "color": "#FF4FA3",
+      "doubleSided": true,
       "material": "Candy_PinkHot",
+      "pos": [
+        -2.9224,
+        16.9,
+        -1.155
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        18.6552,
+        12.4,
+        21.81
+      ],
       "transparency": 0.0
     },
     "RegDF_SiloFrost": {
       "color": "#FF7EB6",
+      "doubleSided": false,
       "material": "Candy_Pink",
+      "pos": [
+        3.9712,
+        7.27,
+        -14.9963
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        4.0624,
+        5.66,
+        4.4073
+      ],
       "transparency": 0.0
     },
     "RegDF_Slab": {
       "color": "#E8B46A",
+      "doubleSided": false,
       "material": "Wafer",
+      "pos": [
+        -3.0,
+        4.65,
+        -5.55
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        19.2,
+        1.5,
+        31.9
+      ],
       "transparency": 0.0
     },
     "RegDF_Spr0": {
       "color": "#3FA9FF",
+      "doubleSided": false,
       "material": "Sprinkle_Blue",
+      "pos": [
+        -0.7434,
+        22.9909,
+        -5.0653
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        1.5621,
+        9.7447,
+        10.291
+      ],
       "transparency": 0.0
     },
     "RegDF_Spr1": {
       "color": "#3DDC6B",
+      "doubleSided": false,
       "material": "Sprinkle_Green",
+      "pos": [
+        -0.7398,
+        22.034,
+        -3.9027
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        1.7937,
+        8.3234,
+        10.3877
+      ],
       "transparency": 0.0
     },
     "RegDF_Spr2": {
       "color": "#FF8A1F",
+      "doubleSided": false,
       "material": "Sprinkle_Orange",
+      "pos": [
+        -0.5616,
+        22.0946,
+        -2.6062
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        1.2954,
+        7.8786,
+        8.6402
+      ],
       "transparency": 0.0
     },
     "RegDF_Spr3": {
       "color": "#FFD23F",
+      "doubleSided": false,
       "material": "Sprinkle_Yellow",
+      "pos": [
+        -0.7758,
+        21.4639,
+        -4.5949
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        1.916,
+        10.5488,
+        4.4343
+      ],
       "transparency": 0.0
     },
     "RegDF_Spr4": {
       "color": "#A45CFF",
+      "doubleSided": false,
       "material": "Sprinkle_Purple",
+      "pos": [
+        -0.597,
+        22.7251,
+        -4.9309
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        1.5027,
+        6.4543,
+        9.9602
+      ],
       "transparency": 0.0
     },
     "RegDF_Spr5": {
       "color": "#FF4FA3",
+      "doubleSided": false,
       "material": "Sprinkle_Pink",
+      "pos": [
+        -0.6993,
+        21.8699,
+        -4.4049
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        1.5499,
+        11.17,
+        8.6932
+      ],
       "transparency": 0.0
     },
     "RegDF_StackFlue": {
       "color": "#2A1638",
+      "doubleSided": false,
       "material": "Goo_Licorice",
+      "pos": [
+        -9.9264,
+        10.5002,
+        6.4006
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        2.2599,
+        10.6364,
+        1.9013
+      ],
       "transparency": 0.0
     },
     "RegDF_StackGlazeC": {
       "color": "#8A4F2C",
+      "doubleSided": false,
       "material": "Choc_Milk",
+      "pos": [
+        -9.849,
+        11.1118,
+        6.3652
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        4.468,
+        9.4029,
+        4.2356
+      ],
       "transparency": 0.0
     },
     "RegDF_StackGlazeP": {
       "color": "#FF7EB6",
+      "doubleSided": false,
       "material": "Candy_Pink",
+      "pos": [
+        -9.7366,
+        10.2139,
+        6.3398
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        4.4861,
+        9.7242,
+        4.3777
+      ],
       "transparency": 0.0
     },
     "RegDF_StackSmoke": {
       "color": "#FFF6F0",
+      "doubleSided": false,
       "material": "Icing_White",
+      "pos": [
+        -11.5664,
+        18.0703,
+        7.49
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        2.9113,
+        4.4,
+        2.2538
+      ],
       "transparency": 0.0
     },
     "RegDF_StackSpr_Blue": {
       "color": "#3FA9FF",
+      "doubleSided": false,
       "material": "Sprinkle_Blue",
+      "pos": [
+        -9.7378,
+        11.0742,
+        6.3601
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        3.445,
+        9.616,
+        3.5966
+      ],
       "transparency": 0.0
     },
     "RegDF_StackSpr_Green": {
       "color": "#3DDC6B",
+      "doubleSided": false,
       "material": "Sprinkle_Green",
+      "pos": [
+        -9.8846,
+        11.1678,
+        6.5485
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        2.9418,
+        9.8031,
+        3.0411
+      ],
       "transparency": 0.0
     },
     "RegDF_StackSpr_Orange": {
       "color": "#FF8A1F",
+      "doubleSided": false,
       "material": "Sprinkle_Orange",
+      "pos": [
+        -10.0583,
+        11.6631,
+        6.5213
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        3.5306,
+        8.8001,
+        2.8645
+      ],
       "transparency": 0.0
     },
     "RegDF_StackSpr_Pink": {
       "color": "#FF4FA3",
+      "doubleSided": false,
       "material": "Sprinkle_Pink",
+      "pos": [
+        -9.8895,
+        11.6476,
+        6.6753
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        3.316,
+        8.7499,
+        2.7596
+      ],
       "transparency": 0.0
     },
     "RegDF_StackSpr_Purple": {
       "color": "#A45CFF",
+      "doubleSided": false,
       "material": "Sprinkle_Purple",
+      "pos": [
+        -9.8589,
+        10.9908,
+        6.5001
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        3.4802,
+        9.4492,
+        2.798
+      ],
       "transparency": 0.0
     },
     "RegDF_StackSpr_Yellow": {
       "color": "#FFD23F",
+      "doubleSided": false,
       "material": "Sprinkle_Yellow",
+      "pos": [
+        -9.7959,
+        11.3364,
+        6.6004
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        3.1424,
+        8.1401,
+        2.6326
+      ],
       "transparency": 0.0
     },
     "RegDF_Teal": {
       "color": "#7FD8E3",
+      "doubleSided": false,
       "material": "Factory_Teal",
+      "pos": [
+        3.8,
+        6.7,
+        -15.2
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        3.2,
+        4.0,
+        3.2
+      ],
       "transparency": 0.0
     },
     "RegDF_TrackBallast": {
       "color": "#F2D2A0",
+      "doubleSided": true,
       "material": "Cookie_Tan",
+      "pos": [
+        -11.0199,
+        4.502,
+        -21.2643
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        9.8306,
+        0.944,
+        14.9612
+      ],
       "transparency": 0.0
     },
     "RegDF_TrackBuffer": {
       "color": "#E8B46A",
+      "doubleSided": false,
       "material": "Wafer",
+      "pos": [
+        -7.5066,
+        5.5,
+        -13.6431
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        1.9029,
+        1.0,
+        1.1931
+      ],
       "transparency": 0.0
     },
     "RegDF_TrackBufferRed": {
       "color": "#FF3B5C",
+      "doubleSided": false,
       "material": "Candy_Red",
+      "pos": [
+        -7.5089,
+        5.78,
+        -14.3318
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        1.4016,
+        0.3,
+        0.2114
+      ],
       "transparency": 0.0
     },
     "RegDF_TrackRails": {
       "color": "#D7263D",
+      "doubleSided": false,
       "material": "Licorice_Red",
+      "pos": [
+        -11.0979,
+        4.9411,
+        -21.0337
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        8.4067,
+        0.7579,
+        14.4796
+      ],
       "transparency": 0.0
     },
     "RegDF_TrackTies": {
       "color": "#8A4F2C",
+      "doubleSided": false,
       "material": "Choc_Milk",
+      "pos": [
+        -10.9852,
+        4.7748,
+        -21.2503
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        8.659,
+        0.7304,
+        13.7115
+      ],
       "transparency": 0.0
     },
     "RegDF_Tunnel": {
       "color": "#B59DFF",
+      "doubleSided": true,
       "material": "RockCandy_Purple",
+      "pos": [
+        -11.6821,
+        6.6554,
+        -24.965
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        9.4742,
+        5.1479,
+        8.0026
+      ],
       "transparency": 0.0
     },
     "RegDF_Tunnel_Ground_RockCandy": {
       "color": "#E2B9EE",
+      "doubleSided": false,
       "material": "Ground_RockCandy",
+      "pos": [
+        -11.7581,
+        8.1086,
+        -24.7707
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        16.5252,
+        8.0542,
+        13.4468
+      ],
       "transparency": 0.0
     },
     "RegDF_White": {
       "color": "#FFF6F0",
+      "doubleSided": false,
       "material": "Icing_White",
+      "pos": [
+        -4.136,
+        14.415,
+        -6.925
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        16.128,
+        18.07,
+        28.35
+      ],
       "transparency": 0.0
     },
     "RegDF_WinAwn": {
       "color": "#FF7EB6",
+      "doubleSided": false,
       "material": "Candy_Pink",
+      "pos": [
+        -3.0,
+        9.4,
+        -4.0
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        19.06,
+        0.34,
+        17.06
+      ],
       "transparency": 0.0
     },
     "RegDF_WinFrame": {
       "color": "#FF4FA3",
+      "doubleSided": false,
       "material": "Candy_PinkHot",
+      "pos": [
+        -3.0,
+        8.0,
+        -4.0
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        18.32,
+        2.76,
+        16.32
+      ],
       "transparency": 0.0
     },
     "RegDF_WinGlass": {
       "color": "#5BE7C4",
+      "doubleSided": false,
       "material": "Candy_Mint",
+      "pos": [
+        -3.0,
+        8.0,
+        -4.0
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        18.1,
+        2.4,
+        16.1
+      ],
       "transparency": 0.0
     },
     "RegDF_WinMull": {
       "color": "#FFF6F0",
+      "doubleSided": false,
       "material": "Icing_White",
+      "pos": [
+        -3.0,
+        7.85,
+        -4.0
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        18.64,
+        2.7,
+        16.64
+      ],
       "transparency": 0.0
     },
     "RegDF_Yard": {
       "color": "#C9DDF2",
+      "doubleSided": true,
       "material": "Ground_Cream",
+      "pos": [
+        -2.8875,
+        5.1347,
+        -5.4794
+      ],
       "roblox": "SmoothPlastic",
+      "size": [
+        23.975,
+        1.1306,
+        35.3416
+      ],
       "transparency": 0.0
     }
   }

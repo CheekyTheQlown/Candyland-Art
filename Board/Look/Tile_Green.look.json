@@ -1,0 +1,22 @@
+{
+  "model": "Tile_Green",
+  "parts": {
+    "Tile_Green": {
+      "color": "#3DDC6B",
+      "doubleSided": false,
+      "material": "Candy_Green",
+      "pos": [
+        -0.0,
+        0.505,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        4.0,
+        1.01,
+        4.0
+      ],
+      "transparency": 0.0
+    }
+  }
+}

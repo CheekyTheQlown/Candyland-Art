@@ -1,0 +1,90 @@
+{
+  "model": "Tile_MarshmallowMeadow",
+  "parts": {
+    "Meadow_FlowerCenters": {
+      "color": "#FFC21A",
+      "doubleSided": true,
+      "material": "Candy_Gold",
+      "pos": [
+        -0.3973,
+        1.1793,
+        -0.6779
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        2.3899,
+        0.1255,
+        1.8497
+      ],
+      "transparency": 0.0
+    },
+    "Meadow_MarshPink": {
+      "color": "#FFC2DA",
+      "doubleSided": true,
+      "material": "Marshmallow_Pink",
+      "pos": [
+        -0.0604,
+        1.5777,
+        -0.0964
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        3.4491,
+        1.157,
+        3.423
+      ],
+      "transparency": 0.0
+    },
+    "Meadow_MarshWhite": {
+      "color": "#FFF8F2",
+      "doubleSided": true,
+      "material": "Marshmallow_White",
+      "pos": [
+        0.0228,
+        1.8341,
+        0.0328
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        3.4528,
+        1.6722,
+        3.5217
+      ],
+      "transparency": 0.0
+    },
+    "Meadow_Tufts": {
+      "color": "#5CCB63",
+      "doubleSided": true,
+      "material": "Meadow_Tuft",
+      "pos": [
+        -0.0039,
+        1.1591,
+        0.2552
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        3.5375,
+        0.3182,
+        3.008
+      ],
+      "transparency": 0.0
+    },
+    "Tile_MarshmallowMeadow": {
+      "color": "#8EE38A",
+      "doubleSided": false,
+      "material": "Meadow_Grass",
+      "pos": [
+        -0.0,
+        0.505,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        4.0,
+        1.01,
+        4.0
+      ],
+      "transparency": 0.0
+    }
+  }
+}

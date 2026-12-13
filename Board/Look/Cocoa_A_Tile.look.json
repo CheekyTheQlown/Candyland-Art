@@ -1,0 +1,124 @@
+{
+  "model": "Cocoa_A_Tile",
+  "parts": {
+    "Cocoa_A_Chips": {
+      "color": "#8A4F2C",
+      "doubleSided": true,
+      "material": "Choc_Milk",
+      "pos": [
+        0.02,
+        1.1456,
+        -0.5262
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        3.4,
+        0.2912,
+        2.2709
+      ],
+      "transparency": 0.0
+    },
+    "Cocoa_A_Chocolate": {
+      "color": "#593521",
+      "doubleSided": false,
+      "material": "Choc_Liquid",
+      "pos": [
+        -0.6676,
+        1.523,
+        -0.1079
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.9103,
+        2.906,
+        3.9942
+      ],
+      "transparency": 0.0
+    },
+    "Cocoa_A_Cliff": {
+      "color": "#8A4F2C",
+      "doubleSided": false,
+      "material": "Choc_Milk",
+      "pos": [
+        -0.25,
+        1.9591,
+        0.945
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        3.09,
+        1.9181,
+        2.08
+      ],
+      "transparency": 0.0
+    },
+    "Cocoa_A_Foam": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "Icing_White",
+      "pos": [
+        -0.8895,
+        1.9525,
+        0.9932
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.3361,
+        2.025,
+        1.6536
+      ],
+      "transparency": 0.0
+    },
+    "Cocoa_A_Marshmallows": {
+      "color": "#FFF8F2",
+      "doubleSided": false,
+      "material": "Marshmallow_White",
+      "pos": [
+        -0.8937,
+        1.13,
+        -0.4616
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.0977,
+        0.2967,
+        0.8801
+      ],
+      "transparency": 0.0
+    },
+    "Cocoa_A_Tile": {
+      "color": "#F2D2A0",
+      "doubleSided": false,
+      "material": "Cookie_Tan",
+      "pos": [
+        -0.0,
+        0.505,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        4.0,
+        1.01,
+        4.0
+      ],
+      "transparency": 0.0
+    },
+    "Cocoa_A_Wafer": {
+      "color": "#E8B46A",
+      "doubleSided": true,
+      "material": "Wafer",
+      "pos": [
+        -0.3,
+        1.19,
+        -1.1
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.6273,
+        0.18,
+        1.2869
+      ],
+      "transparency": 0.0
+    }
+  }
+}

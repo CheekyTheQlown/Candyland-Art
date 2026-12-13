@@ -22,7 +22,9 @@ and `docs/art/tools/` (the shared export and check scripts) before modelling.
   - `BoardMap.blend`: the whole map for looking at and laying out. It only links the other files, so
     **edit art in the piece's own file**. The track lives here and nowhere else: each `Space_NNN` is a
     placeholder that shows a tile. After moving one, run `Board/tools/export_track.py`.
-  - `tools/`: `export_track.py`, `claude_lib.py` (modelling helpers), `split_board.py` (the one-off split).
+  - `Look/`: parts, colors and positions of each tile (their meshes are already in Roblox).
+  - `tools/`: `export_track.py`, `export_tile_looks.py` + `export_studio_data.py` (data for the game's
+    `BoardStage`, run after re-exporting anything), `claude_lib.py` (modelling helpers), `split_board.py` (the one-off split).
   - `Archive/`: the old all-in-one file and older versions. For looking only.
   - Keep the folder layout: the files find each other by relative path.
   `Lollipop/`: the lobby lollipop (older textured style: 512 px color maps). Copied 2026-12-05 from

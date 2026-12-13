@@ -1,0 +1,73 @@
+{
+  "model": "Start_Pedestal",
+  "parts": {
+    "Start_Finials": {
+      "color": "#FFC21A",
+      "doubleSided": true,
+      "material": "Candy_Gold",
+      "pos": [
+        -0.0,
+        3.1915,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        6.214,
+        0.483,
+        6.214
+      ],
+      "transparency": 0.0
+    },
+    "Start_Frosting": {
+      "color": "#FFF6F0",
+      "doubleSided": true,
+      "material": "Icing_White",
+      "pos": [
+        -0.0,
+        1.6192,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        8.54,
+        2.3775,
+        8.54
+      ],
+      "transparency": 0.0
+    },
+    "Start_Pedestal": {
+      "color": "#FF7EB6",
+      "doubleSided": true,
+      "material": "Candy_Pink",
+      "pos": [
+        -0.0,
+        1.35,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        8.4,
+        2.7,
+        8.4
+      ],
+      "transparency": 0.0
+    },
+    "Start_Posts": {
+      "color": "#FF4FA3",
+      "doubleSided": true,
+      "material": "Candy_PinkHot",
+      "pos": [
+        -0.0,
+        1.95,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        5.974,
+        2.0,
+        5.974
+      ],
+      "transparency": 0.0
+    }
+  }
+}

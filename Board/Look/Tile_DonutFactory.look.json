@@ -1,0 +1,260 @@
+{
+  "model": "Tile_DonutFactory",
+  "parts": {
+    "Donut_Belt": {
+      "color": "#2A1638",
+      "doubleSided": false,
+      "material": "Goo_Licorice",
+      "pos": [
+        -1.38,
+        1.45,
+        -0.21
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.48,
+        0.32,
+        2.47
+      ],
+      "transparency": 0.0
+    },
+    "Donut_Blue": {
+      "color": "#3FA9FF",
+      "doubleSided": false,
+      "material": "Candy_Blue",
+      "pos": [
+        -0.0326,
+        2.6073,
+        -0.3839
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        3.3112,
+        2.8128,
+        3.0697
+      ],
+      "transparency": 0.0
+    },
+    "Donut_Choc": {
+      "color": "#8A4F2C",
+      "doubleSided": true,
+      "material": "Choc_Milk",
+      "pos": [
+        0.401,
+        1.6648,
+        -0.4381
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        4.152,
+        1.3515,
+        3.1152
+      ],
+      "transparency": 0.0
+    },
+    "Donut_Dough": {
+      "color": "#E6A157",
+      "doubleSided": false,
+      "material": "Dough",
+      "pos": [
+        0.3465,
+        2.5997,
+        -0.2365
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        4.2464,
+        3.3766,
+        3.4963
+      ],
+      "transparency": 0.0
+    },
+    "Donut_Gold": {
+      "color": "#FFC21A",
+      "doubleSided": false,
+      "material": "Candy_Gold",
+      "pos": [
+        0.1833,
+        2.1295,
+        0.0038
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        3.0865,
+        1.841,
+        3.2525
+      ],
+      "transparency": 0.0
+    },
+    "Donut_Green": {
+      "color": "#3DDC6B",
+      "doubleSided": false,
+      "material": "Candy_Green",
+      "pos": [
+        0.4223,
+        2.6773,
+        -0.3832
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        4.0622,
+        3.0317,
+        3.1238
+      ],
+      "transparency": 0.0
+    },
+    "Donut_Lilac": {
+      "color": "#CDB8FF",
+      "doubleSided": true,
+      "material": "Candy_Lilac",
+      "pos": [
+        0.1054,
+        1.7959,
+        1.3906
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.8557,
+        1.6662,
+        0.8343
+      ],
+      "transparency": 0.0
+    },
+    "Donut_Metal": {
+      "color": "#C9C6E6",
+      "doubleSided": false,
+      "material": "Metal_Lilac",
+      "pos": [
+        -0.0242,
+        2.2345,
+        0.135
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        3.4315,
+        2.4789,
+        3.2499
+      ],
+      "transparency": 0.0
+    },
+    "Donut_Pink": {
+      "color": "#FF9CC8",
+      "doubleSided": true,
+      "material": "Icing_Pink",
+      "pos": [
+        0.1369,
+        2.6362,
+        -0.2853
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        3.6539,
+        3.3599,
+        3.4294
+      ],
+      "transparency": 0.0
+    },
+    "Donut_Roof": {
+      "color": "#FF4FA3",
+      "doubleSided": true,
+      "material": "Candy_PinkHot",
+      "pos": [
+        0.7683,
+        2.9529,
+        1.2535
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        2.1908,
+        1.0328,
+        1.1298
+      ],
+      "transparency": 0.0
+    },
+    "Donut_Teal": {
+      "color": "#7FD8E3",
+      "doubleSided": true,
+      "material": "Factory_Teal",
+      "pos": [
+        1.1514,
+        1.4489,
+        1.36
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.2683,
+        0.9744,
+        0.9232
+      ],
+      "transparency": 0.0
+    },
+    "Donut_White": {
+      "color": "#FFF6F0",
+      "doubleSided": true,
+      "material": "Icing_White",
+      "pos": [
+        0.4618,
+        2.2072,
+        -0.1431
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        4.4805,
+        2.2608,
+        3.7052
+      ],
+      "transparency": 0.0
+    },
+    "Donut_Yellow": {
+      "color": "#FFD23F",
+      "doubleSided": false,
+      "material": "Candy_Yellow",
+      "pos": [
+        0.0569,
+        2.7018,
+        -0.0988
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        3.1806,
+        3.0749,
+        2.5594
+      ],
+      "transparency": 0.0
+    },
+    "Donut_Yellow2": {
+      "color": "#FFE27A",
+      "doubleSided": false,
+      "material": "Taffy_Yellow",
+      "pos": [
+        1.3015,
+        2.1984,
+        1.1984
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.1215,
+        0.7064,
+        0.9957
+      ],
+      "transparency": 0.0
+    },
+    "Tile_DonutFactory": {
+      "color": "#FFEFC9",
+      "doubleSided": false,
+      "material": "Candy_Butter",
+      "pos": [
+        -0.0,
+        0.505,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        4.0,
+        1.01,
+        4.0
+      ],
+      "transparency": 0.0
+    }
+  }
+}

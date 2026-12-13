@@ -1,0 +1,90 @@
+{
+  "model": "Cocoa_C_Tile",
+  "parts": {
+    "Cocoa_C_Chips": {
+      "color": "#8A4F2C",
+      "doubleSided": true,
+      "material": "Choc_Milk",
+      "pos": [
+        -0.015,
+        1.1344,
+        -0.2715
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        3.11,
+        0.2688,
+        2.7614
+      ],
+      "transparency": 0.0
+    },
+    "Cocoa_C_Chocolate": {
+      "color": "#593521",
+      "doubleSided": true,
+      "material": "Choc_Liquid",
+      "pos": [
+        0.1375,
+        1.7205,
+        -0.245
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        3.025,
+        2.719,
+        3.79
+      ],
+      "transparency": 0.0
+    },
+    "Cocoa_C_Fountain": {
+      "color": "#8A4F2C",
+      "doubleSided": true,
+      "material": "Choc_Milk",
+      "pos": [
+        0.75,
+        2.07,
+        0.75
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        2.1,
+        2.14,
+        2.1
+      ],
+      "transparency": 0.0
+    },
+    "Cocoa_C_Marshmallows": {
+      "color": "#FFF8F2",
+      "doubleSided": false,
+      "material": "Marshmallow_White",
+      "pos": [
+        0.6019,
+        1.365,
+        0.3773
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.1156,
+        0.17,
+        0.7641
+      ],
+      "transparency": 0.0
+    },
+    "Cocoa_C_Tile": {
+      "color": "#F2D2A0",
+      "doubleSided": false,
+      "material": "Cookie_Tan",
+      "pos": [
+        -0.0,
+        0.505,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        4.0,
+        1.01,
+        4.0
+      ],
+      "transparency": 0.0
+    }
+  }
+}
