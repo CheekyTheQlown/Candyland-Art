@@ -1,0 +1,119 @@
+{
+  "model": "Region_FrostingPlains",
+  "parts": {
+    "RegStart_CakePink": {
+      "color": "#FF7EB6",
+      "material": "Candy_Pink",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegStart_CandleLilac": {
+      "color": "#CDB8FF",
+      "material": "Candy_Lilac",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegStart_CandleMint": {
+      "color": "#5BE7C4",
+      "material": "Candy_Mint",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegStart_CaneStripes": {
+      "color": "#D7263D",
+      "material": "Licorice_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegStart_Flames": {
+      "color": "#FFC21A",
+      "material": "Candy_Gold",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegStart_FrostPink": {
+      "color": "#FF9CC8",
+      "material": "Icing_Pink",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegStart_FrostWhite": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegStart_GrassPatches": {
+      "color": "#8EE38A",
+      "material": "Ground_Meadow",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegStart_Ground": {
+      "color": "#FFF1D7",
+      "material": "Ground_Frosting",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegStart_MarshPink": {
+      "color": "#FFC2DA",
+      "material": "Marshmallow_Pink",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegStart_MarshWhite": {
+      "color": "#FFF8F2",
+      "material": "Marshmallow_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegStart_PathBed": {
+      "color": "#F6DDB0",
+      "material": "Ground_SugarPath",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegStart_Plaza": {
+      "color": "#FFEFC9",
+      "material": "Candy_Butter",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegStart_SprinklesBlue": {
+      "color": "#3FA9FF",
+      "material": "Sprinkle_Blue",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegStart_SprinklesGreen": {
+      "color": "#3DDC6B",
+      "material": "Sprinkle_Green",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegStart_SprinklesPink": {
+      "color": "#FF4FA3",
+      "material": "Sprinkle_Pink",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegStart_SprinklesYellow": {
+      "color": "#FFD23F",
+      "material": "Sprinkle_Yellow",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegStart_Tufts": {
+      "color": "#5CCB63",
+      "material": "Meadow_Tuft",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegStart_Wicks": {
+      "color": "#4A2412",
+      "material": "Choc_Melt",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}

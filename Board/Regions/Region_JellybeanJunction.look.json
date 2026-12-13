@@ -1,0 +1,521 @@
+{
+  "model": "Region_JellybeanJunction",
+  "parts": {
+    "RegJJ_BeanGreen": {
+      "color": "#4BE36B",
+      "material": "Gummy_Green",
+      "roblox": "Glass",
+      "transparency": 0.25
+    },
+    "RegJJ_BeanOrange": {
+      "color": "#FF8A1F",
+      "material": "Gummy_Orange",
+      "roblox": "Glass",
+      "transparency": 0.25
+    },
+    "RegJJ_BeanPink": {
+      "color": "#FF4FA3",
+      "material": "Candy_PinkHot",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_BeanPurple": {
+      "color": "#A45CFF",
+      "material": "Candy_Purple",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_BeanRed": {
+      "color": "#FF2E4D",
+      "material": "Gummy_Red",
+      "roblox": "Glass",
+      "transparency": 0.25
+    },
+    "RegJJ_BeanYellow": {
+      "color": "#FFD000",
+      "material": "Gummy_Yellow",
+      "roblox": "Glass",
+      "transparency": 0.25
+    },
+    "RegJJ_Bed": {
+      "color": "#F6DDB0",
+      "material": "Ground_SugarPath",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_Bench": {
+      "color": "#5BE7C4",
+      "material": "Candy_Mint",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_CornO": {
+      "color": "#FF8A1F",
+      "material": "Candy_Orange",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_CornW": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_CornY": {
+      "color": "#FFD23F",
+      "material": "Candy_Yellow",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_Cream": {
+      "color": "#FFF0C2",
+      "material": "Gummy_Cream",
+      "roblox": "Glass",
+      "transparency": 0.25
+    },
+    "RegJJ_Ginger": {
+      "color": "#B8733A",
+      "material": "Gingerbread",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_Gold": {
+      "color": "#FFC21A",
+      "material": "Candy_Gold",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_Grass": {
+      "color": "#8EE38A",
+      "material": "Ground_Meadow",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_Ground": {
+      "color": "#CDB9F0",
+      "material": "Ground_Lilac",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_Icing": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_LampA": {
+      "color": "#FFD000",
+      "material": "Gummy_Yellow",
+      "roblox": "Glass",
+      "transparency": 0.25
+    },
+    "RegJJ_LampB": {
+      "color": "#FF8A1F",
+      "material": "Gummy_Orange",
+      "roblox": "Glass",
+      "transparency": 0.25
+    },
+    "RegJJ_LicBlack": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_Metal": {
+      "color": "#C9C6E6",
+      "material": "Metal_Lilac",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_Mint": {
+      "color": "#5BE7C4",
+      "material": "Candy_Mint",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_Path": {
+      "color": "#F6DDB0",
+      "material": "Ground_SugarPath",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_Purple": {
+      "color": "#A45CFF",
+      "material": "Candy_Purple",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_RailLamp": {
+      "color": "#FFD23F",
+      "material": "Candy_Yellow",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_RailPost": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_RailTies": {
+      "color": "#8A4F2C",
+      "material": "Choc_Milk",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_Red": {
+      "color": "#FF3B5C",
+      "material": "Candy_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_Ridge": {
+      "color": "#3E2D3B",
+      "material": "Ground_Licorice",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_Roof": {
+      "color": "#FF4FA3",
+      "material": "Candy_PinkHot",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_Sucker": {
+      "color": "#2B8CFF",
+      "material": "Sucker_Blue",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_SuckerStick": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_SuckerSwirl": {
+      "color": "#C7EAFF",
+      "material": "Sucker_Swirl",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_Teal": {
+      "color": "#7FD8E3",
+      "material": "Factory_Teal",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrackBallast": {
+      "color": "#F2D2A0",
+      "material": "Cookie_Tan",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrackBuffer": {
+      "color": "#E8B46A",
+      "material": "Wafer",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrackBufferRed": {
+      "color": "#FF3B5C",
+      "material": "Candy_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrackRails": {
+      "color": "#D7263D",
+      "material": "Licorice_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrackTies": {
+      "color": "#8A4F2C",
+      "material": "Choc_Milk",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainCaboose_Black": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainCaboose_Body": {
+      "color": "#FF3B5C",
+      "material": "Candy_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainCaboose_Trim": {
+      "color": "#FFC21A",
+      "material": "Candy_Gold",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainCaboose_Wheels": {
+      "color": "#FF3B5C",
+      "material": "Candy_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainCaboose_White": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainFlatcar_Black": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainFlatcar_Body": {
+      "color": "#E8B46A",
+      "material": "Wafer",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainFlatcar_Crates": {
+      "color": "#B8733A",
+      "material": "Gingerbread",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainFlatcar_Red": {
+      "color": "#FF3B5C",
+      "material": "Candy_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainFlatcar_Trim": {
+      "color": "#FFC21A",
+      "material": "Candy_Gold",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainFlatcar_Wheels": {
+      "color": "#FF3B5C",
+      "material": "Candy_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainLoco_Black": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainLoco_Body": {
+      "color": "#FF4FA3",
+      "material": "Candy_PinkHot",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainLoco_Cab": {
+      "color": "#5BE7C4",
+      "material": "Candy_Mint",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainLoco_Lamp": {
+      "color": "#FFD23F",
+      "material": "Candy_Yellow",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainLoco_Red": {
+      "color": "#FF3B5C",
+      "material": "Candy_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainLoco_Roof": {
+      "color": "#A45CFF",
+      "material": "Candy_Purple",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainLoco_Trim": {
+      "color": "#FFC21A",
+      "material": "Candy_Gold",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainLoco_Wheels": {
+      "color": "#FF3B5C",
+      "material": "Candy_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainTender_Beans": {
+      "color": "#FF8A1F",
+      "material": "Gummy_Orange",
+      "roblox": "Glass",
+      "transparency": 0.25
+    },
+    "RegJJ_TrainTender_Black": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainTender_Body": {
+      "color": "#5BE7C4",
+      "material": "Candy_Mint",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainTender_Red": {
+      "color": "#FF3B5C",
+      "material": "Candy_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainTender_Trim": {
+      "color": "#FFC21A",
+      "material": "Candy_Gold",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainTender_Wheels": {
+      "color": "#FF3B5C",
+      "material": "Candy_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainWagonA_Beans": {
+      "color": "#FF2E4D",
+      "material": "Gummy_Red",
+      "roblox": "Glass",
+      "transparency": 0.25
+    },
+    "RegJJ_TrainWagonA_Black": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainWagonA_Body": {
+      "color": "#CDB8FF",
+      "material": "Candy_Lilac",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainWagonA_Red": {
+      "color": "#FF3B5C",
+      "material": "Candy_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainWagonA_Trim": {
+      "color": "#FFC21A",
+      "material": "Candy_Gold",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainWagonA_Wheels": {
+      "color": "#FF3B5C",
+      "material": "Candy_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainWagonB_Beans": {
+      "color": "#4BE36B",
+      "material": "Gummy_Green",
+      "roblox": "Glass",
+      "transparency": 0.25
+    },
+    "RegJJ_TrainWagonB_Black": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainWagonB_Body": {
+      "color": "#CDB8FF",
+      "material": "Candy_Lilac",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainWagonB_Red": {
+      "color": "#FF3B5C",
+      "material": "Candy_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainWagonB_Trim": {
+      "color": "#FFC21A",
+      "material": "Candy_Gold",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainWagonB_Wheels": {
+      "color": "#FF3B5C",
+      "material": "Candy_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainWagonC_Beans": {
+      "color": "#FFD000",
+      "material": "Gummy_Yellow",
+      "roblox": "Glass",
+      "transparency": 0.25
+    },
+    "RegJJ_TrainWagonC_Black": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainWagonC_Body": {
+      "color": "#CDB8FF",
+      "material": "Candy_Lilac",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainWagonC_Red": {
+      "color": "#FF3B5C",
+      "material": "Candy_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainWagonC_Trim": {
+      "color": "#FFC21A",
+      "material": "Candy_Gold",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TrainWagonC_Wheels": {
+      "color": "#FF3B5C",
+      "material": "Candy_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_TunnelDark": {
+      "color": "#2A1638",
+      "material": "Goo_Licorice",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_Wafer": {
+      "color": "#E8B46A",
+      "material": "Wafer",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_Water": {
+      "color": "#55BDFF",
+      "material": "Raspberry_Water",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegJJ_Yellow": {
+      "color": "#FFD23F",
+      "material": "Candy_Yellow",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "model": "Region_ChocolateFoothills",
+  "parts": {
+    "RegFH_Bed": {
+      "color": "#F6DDB0",
+      "material": "Ground_SugarPath",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegFH_Berry": {
+      "color": "#2B6CFF",
+      "material": "Raspberry_Blue",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegFH_ChocDark": {
+      "color": "#4A2412",
+      "material": "Choc_Melt",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegFH_DepotBelt": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegFH_DepotBin": {
+      "color": "#8A4F2C",
+      "material": "Choc_Milk",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegFH_DepotOre": {
+      "color": "#4A2412",
+      "material": "Choc_Melt",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegFH_DepotRed": {
+      "color": "#FF3B5C",
+      "material": "Candy_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegFH_DepotTimber": {
+      "color": "#E8B46A",
+      "material": "Wafer",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegFH_Foam": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegFH_GroundChoc": {
+      "color": "#A36537",
+      "material": "Ground_Choc",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegFH_GroundDark": {
+      "color": "#6E3A20",
+      "material": "Ground_ChocDark",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegFH_GroundGrass": {
+      "color": "#8EE38A",
+      "material": "Ground_Meadow",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegFH_Leaf": {
+      "color": "#3DC06A",
+      "material": "Raspberry_Leaf",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegFH_MarshWhite": {
+      "color": "#FFF8F2",
+      "material": "Marshmallow_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegFH_MineCart": {
+      "color": "#C9C6E6",
+      "material": "Metal_Lilac",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegFH_MineDark": {
+      "color": "#2A1638",
+      "material": "Goo_Licorice",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegFH_MineGlow": {
+      "color": "#FFC21A",
+      "material": "Candy_Gold",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegFH_MineOre": {
+      "color": "#4A2412",
+      "material": "Choc_Melt",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegFH_MineRail": {
+      "color": "#D7263D",
+      "material": "Licorice_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegFH_MineTimber": {
+      "color": "#E8B46A",
+      "material": "Wafer",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegFH_MineWheel": {
+      "color": "#2A1638",
+      "material": "Goo_Licorice",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegFH_TrackBallast": {
+      "color": "#F2D2A0",
+      "material": "Cookie_Tan",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegFH_TrackRails": {
+      "color": "#D7263D",
+      "material": "Licorice_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegFH_TrackTies": {
+      "color": "#8A4F2C",
+      "material": "Choc_Milk",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegFH_Tufts": {
+      "color": "#5CCB63",
+      "material": "Meadow_Tuft",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegFH_Wafer": {
+      "color": "#E8B46A",
+      "material": "Wafer",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegFH_Water": {
+      "color": "#55BDFF",
+      "material": "Raspberry_Water",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}

@@ -12,7 +12,19 @@ and `docs/art/tools/` (the shared export and check scripts) before modelling.
   making new ones, so there are no near-duplicates.
 - `<Model>/<Model>.blend` + `<Model>/<Model>.fbx` (the export). Small sets of the same kind share a
   folder and file, one Empty per model: `Pets/Pets.blend` holds every pet (`Pet_GummyBear`, ...).
-- `Board/CandyPathTiles.blend`: the board (path tiles, landmarks, pawns, regions) + its FBX exports.
+- **`Board/`: the board map, in pieces** (split 2026-12-12; before that one file, `CandyPathTiles.blend`):
+  - `Tiles.blend` (one of each path tile), `Landmarks.blend` (landmark tiles, Start podium, bridge,
+    slide), `Pawns.blend`.
+  - `Regions/<Name>.blend`: one file per region, centred on 0, 0, 0, with its exports next to it
+    (`.fbx`, `.look.json` = colors, `.layout.json` = where its reused props go).
+  - `Props.blend`: props that repeat a lot, stored once. Regions hold `Use_*` objects that link to
+    them: edit the prop here and every copy changes. Move / turn / stretch the `Use_*` objects freely.
+  - `BoardMap.blend`: the whole map for looking at and laying out. It only links the other files, so
+    **edit art in the piece's own file**. The track lives here and nowhere else: each `Space_NNN` is a
+    placeholder that shows a tile. After moving one, run `Board/tools/export_track.py`.
+  - `tools/`: `export_track.py`, `claude_lib.py` (modelling helpers), `split_board.py` (the one-off split).
+  - `Archive/`: the old all-in-one file and older versions. For looking only.
+  - Keep the folder layout: the files find each other by relative path.
   `Lollipop/`: the lobby lollipop (older textured style: 512 px color maps). Copied 2026-12-05 from
   Fussellbro's working folders (`Documents\RobloxCandyland\PathTiles`, `Documents\RobloxLollipop`).
 - Collections named `Ref_*` or `Blockout*` are never exported.

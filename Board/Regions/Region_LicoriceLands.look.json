@@ -1,0 +1,125 @@
+{
+  "model": "Region_LicoriceLands",
+  "parts": {
+    "RegLC_Black": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegLC_CornO": {
+      "color": "#FF8A1F",
+      "material": "Candy_Orange",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegLC_CornW": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegLC_CornY": {
+      "color": "#FFD23F",
+      "material": "Candy_Yellow",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegLC_Floor": {
+      "color": "#3E2D3B",
+      "material": "Ground_Licorice",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegLC_GateDark": {
+      "color": "#2A1638",
+      "material": "Goo_Licorice",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegLC_Glow": {
+      "color": "#FFD23F",
+      "material": "Candy_Yellow",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegLC_Gold": {
+      "color": "#FFC21A",
+      "material": "Candy_Gold",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegLC_Goo": {
+      "color": "#2A1638",
+      "material": "Goo_Licorice",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegLC_GooPool": {
+      "color": "#2A1638",
+      "material": "Goo_Licorice",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegLC_Ground": {
+      "color": "#7C6579",
+      "material": "Ground_LicPlain",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegLC_Lantern": {
+      "color": "#A45CFF",
+      "material": "Candy_Purple",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegLC_Lilac": {
+      "color": "#CDB9F0",
+      "material": "Ground_Lilac",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegLC_Pad": {
+      "color": "#F6DDB0",
+      "material": "Ground_SugarPath",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegLC_Path": {
+      "color": "#F6DDB0",
+      "material": "Ground_SugarPath",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegLC_Purple": {
+      "color": "#A45CFF",
+      "material": "Candy_Purple",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegLC_Red": {
+      "color": "#D7263D",
+      "material": "Licorice_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegLC_Red2": {
+      "color": "#D7263D",
+      "material": "Licorice_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegLC_Rock": {
+      "color": "#3E2D3B",
+      "material": "Ground_Licorice",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegLC_Stair": {
+      "color": "#3E2D3B",
+      "material": "Ground_Licorice",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}

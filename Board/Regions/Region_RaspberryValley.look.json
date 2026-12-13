@@ -1,0 +1,203 @@
+{
+  "model": "Region_RaspberryValley",
+  "parts": {
+    "RegVL_Bed": {
+      "color": "#F6DDB0",
+      "material": "Ground_SugarPath",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_Berry": {
+      "color": "#2B6CFF",
+      "material": "Raspberry_Blue",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_Blueberry": {
+      "color": "#494EC5",
+      "material": "Blueberry",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_Choc": {
+      "color": "#4A2412",
+      "material": "Choc_Melt",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_Cream": {
+      "color": "#FFEFC9",
+      "material": "Candy_Butter",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_CrystalBlue": {
+      "color": "#80CCFF",
+      "material": "RockCandy_Blue",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_CrystalPurple": {
+      "color": "#B59DFF",
+      "material": "RockCandy_Purple",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_FarmBerries": {
+      "color": "#494EC5",
+      "material": "Blueberry",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_FarmCrate": {
+      "color": "#B8733A",
+      "material": "Gingerbread",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_FarmDeck": {
+      "color": "#E8B46A",
+      "material": "Wafer",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_FarmPost": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_FarmRoof": {
+      "color": "#3787FF",
+      "material": "Licorice_Blue",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_Ginger": {
+      "color": "#B8733A",
+      "material": "Gingerbread",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_Glass": {
+      "color": "#FF9CC8",
+      "material": "Icing_Pink",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_Ground": {
+      "color": "#8EE38A",
+      "material": "Ground_Meadow",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_GumA": {
+      "color": "#FF4FA3",
+      "material": "Candy_PinkHot",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_GumB": {
+      "color": "#FFD23F",
+      "material": "Candy_Yellow",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_Icing": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_Leaf": {
+      "color": "#3DC06A",
+      "material": "Raspberry_Leaf",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_RailLamp": {
+      "color": "#FFD23F",
+      "material": "Candy_Yellow",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_RailPost": {
+      "color": "#2B1E24",
+      "material": "Licorice_Black",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_Stick": {
+      "color": "#FFF6F0",
+      "material": "Icing_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_Stripe": {
+      "color": "#3787FF",
+      "material": "Licorice_Blue",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_Sucker": {
+      "color": "#2B8CFF",
+      "material": "Sucker_Blue",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_Swirl": {
+      "color": "#C7EAFF",
+      "material": "Sucker_Swirl",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_TrackBallast": {
+      "color": "#F2D2A0",
+      "material": "Cookie_Tan",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_TrackRails": {
+      "color": "#D7263D",
+      "material": "Licorice_Red",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_TrackTies": {
+      "color": "#8A4F2C",
+      "material": "Choc_Milk",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_Tufts": {
+      "color": "#5CCB63",
+      "material": "Meadow_Tuft",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_Wafer": {
+      "color": "#E8B46A",
+      "material": "Wafer",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_Water": {
+      "color": "#55BDFF",
+      "material": "Raspberry_Water",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_WindmillSailCloth": {
+      "color": "#FF9CC8",
+      "material": "Icing_Pink",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegVL_WindmillSailFrame": {
+      "color": "#E8B46A",
+      "material": "Wafer",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    }
+  }
+}

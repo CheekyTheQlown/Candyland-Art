@@ -1,0 +1,47 @@
+{
+  "model": "Region_GummySlide",
+  "parts": {
+    "RegGS_Cream": {
+      "color": "#FFF0C2",
+      "material": "Gummy_Cream",
+      "roblox": "Glass",
+      "transparency": 0.25
+    },
+    "RegGS_Cushion": {
+      "color": "#FFF8F2",
+      "material": "Marshmallow_White",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegGS_Green": {
+      "color": "#4BE36B",
+      "material": "Gummy_Green",
+      "roblox": "Glass",
+      "transparency": 0.25
+    },
+    "RegGS_Orange": {
+      "color": "#FF8A1F",
+      "material": "Gummy_Orange",
+      "roblox": "Glass",
+      "transparency": 0.25
+    },
+    "RegGS_Red": {
+      "color": "#FF2E4D",
+      "material": "Gummy_Red",
+      "roblox": "Glass",
+      "transparency": 0.25
+    },
+    "RegGS_Walk": {
+      "color": "#F6DDB0",
+      "material": "Ground_SugarPath",
+      "roblox": "SmoothPlastic",
+      "transparency": 0.0
+    },
+    "RegGS_Yellow": {
+      "color": "#FFD000",
+      "material": "Gummy_Yellow",
+      "roblox": "Glass",
+      "transparency": 0.25
+    }
+  }
+}
