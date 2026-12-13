@@ -8,7 +8,7 @@
 #          <game>/board/src/ServerStorage/KitData.json   sizes, colors, settings of every model (Rojo syncs it)
 #          Board/kit.json                             the list: every model, its version, what is live in Roblox
 # done   marks the exported versions as live.
-# In Studio: insert each upload, then ServerStorage.MapKit.receive(it). Every placed copy updates in place.
+# In Studio: ServerStorage.MapKit.pull({ asset ids }). Every placed copy updates in place. Step by step: Board/README.md.
 #
 # What is a model:
 #   Kit/*.blend      each object in the collection "Models" (its origin = the pivot; up +Z, front -Y, 1 m = 1 stud).
@@ -23,7 +23,7 @@ import numpy as np
 from mathutils import Matrix
 
 BOARD = pathlib.Path(__file__).resolve().parent.parent
-GAME = BOARD.parent.parent / "Candyland"
+GAME = pathlib.Path(os.environ.get("CANDYLAND_GAME") or BOARD.parent.parent / "Candyland")   # the game repo: beside the art repo, or set CANDYLAND_GAME
 LIST, UP = BOARD / "kit.json", BOARD / "Upload"
 FILES = [*sorted((BOARD / "Kit").glob("*.blend")), BOARD / "Tiles.blend", BOARD / "Landmarks.blend"]
 NOT_USED = {"GummySlide", "Cocoa_B_Tile", "Cocoa_C_Tile", "Decor_CandyCane"}   # in Landmarks.blend, but the board has other versions
@@ -119,6 +119,7 @@ def mesh_object(name, d):
 
 
 def build():
+    assert (GAME / "board/src/ServerStorage").is_dir(), f"the game repo is not at {GAME}: set the environment variable CANDYLAND_GAME to its folder"
     old = json.loads(LIST.read_text()) if LIST.exists() else {}
     live = {p["mesh"] for m in old.values() if m.get("live") for p in m["parts"].values()}   # meshes Roblox already has
     new, sent = {}, {}; UP.mkdir(exist_ok=True)
