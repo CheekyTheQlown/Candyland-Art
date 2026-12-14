@@ -1,7 +1,7 @@
 # The board map in Blender
 
 Everything Gumdrop did in Blender on 2026-12-12 and 2026-12-13, how the files work now, and how to change or add a model.
-Studio side of the same story: the game repo's `docs/systems/map-kit.md`. Pictures of all 286 models: [Catalog/](Catalog/README.md).
+Studio side of the same story: the game repo's `docs/systems/map-kit.md`. Pictures of all 287 models: [Catalog/](Catalog/README.md).
 
 **The rule (PenguinoDolphino): shapes and colors are made in Blender, the arrangement is made in Roblox Studio.**
 Nobody re-uploads the map for a small change: change one model here, upload that one model, and every copy of it on the
@@ -47,7 +47,7 @@ Keep the folder layout: the files find each other by relative path.
    ```
    blender -b --factory-startup --python Board/tools/kit.py -- build
    ```
-   It compares every model with the last upload and prints what changed ("286 models, 1 changed"). Only those go to
+   It compares every model with the last upload and prints what changed ("287 models, 1 changed"). Only those go to
    `Board/Upload/<File>.fbx`. It also refreshes `kit.json` here and `KitData.json` in the game repo. Running it twice does no harm.
 3. Then the Studio half. **Taffy: you can stop here.** Commit the `.blend` + `kit.json` (art repo) and `KitData.json` (game repo),
    push, and leave a note with the model's name: Gumdrop runs `build` again (same pack comes out) and does steps 4 and 5.
