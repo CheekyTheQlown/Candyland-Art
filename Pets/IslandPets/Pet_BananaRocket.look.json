@@ -1,0 +1,124 @@
+{
+  "model": "Pet_BananaRocket",
+  "parts": {
+    "BananaRocket_1": {
+      "color": "#2B1E24",
+      "doubleSided": false,
+      "material": "IP_2B1E24_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.0355,
+        -0.3829
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.3597,
+        0.1808,
+        0.084
+      ],
+      "transparency": 0.0
+    },
+    "BananaRocket_2": {
+      "color": "#8C5A32",
+      "doubleSided": false,
+      "material": "IP_8C5A32_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.55,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.74,
+        0.0761,
+        0.74
+      ],
+      "transparency": 0.0
+    },
+    "BananaRocket_3": {
+      "color": "#FF7890",
+      "doubleSided": false,
+      "material": "IP_FF7890_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.18,
+        0.127
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.9999,
+        2.02,
+        0.866
+      ],
+      "transparency": 0.0
+    },
+    "BananaRocket_4": {
+      "color": "#FF9EC4",
+      "doubleSided": false,
+      "material": "IP_FF9EC4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.9974,
+        -0.3289
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.5003,
+        0.0546,
+        0.042
+      ],
+      "transparency": 0.0
+    },
+    "BananaRocket_5": {
+      "color": "#FFB43C",
+      "doubleSided": false,
+      "material": "IP_FFB43C_Neon_0",
+      "pos": [
+        -0.0,
+        0.12,
+        0.0
+      ],
+      "roblox": "Neon",
+      "size": [
+        0.36,
+        0.28,
+        0.36
+      ],
+      "transparency": 0.0
+    },
+    "BananaRocket_6": {
+      "color": "#FFE65A",
+      "doubleSided": false,
+      "material": "IP_FFE65A_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.05,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.8,
+        1.7,
+        0.8
+      ],
+      "transparency": 0.0
+    },
+    "BananaRocket_7": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.0168,
+        1.0985,
+        -0.4081
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.3093,
+        0.0336,
+        0.0336
+      ],
+      "transparency": 0.0
+    }
+  }
+}

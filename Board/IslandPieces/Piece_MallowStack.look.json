@@ -1,0 +1,90 @@
+{
+  "model": "Piece_MallowStack",
+  "parts": {
+    "MallowStack_1": {
+      "color": "#2B1E24",
+      "doubleSided": false,
+      "material": "IP_2B1E24_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.5516,
+        -0.2548
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.2392,
+        0.1332,
+        0.0568
+      ],
+      "transparency": 0.0
+    },
+    "MallowStack_2": {
+      "color": "#FF9EC4",
+      "doubleSided": false,
+      "material": "IP_FF9EC4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.5199,
+        -0.2193
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.3335,
+        0.0364,
+        0.028
+      ],
+      "transparency": 0.0
+    },
+    "MallowStack_3": {
+      "color": "#FFB0CF",
+      "doubleSided": false,
+      "material": "IP_FFB0CF_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.574,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.56,
+        0.348,
+        0.56
+      ],
+      "transparency": 0.0
+    },
+    "MallowStack_4": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.0112,
+        0.6,
+        -0.2712
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.2056,
+        0.0224,
+        0.0224
+      ],
+      "transparency": 0.0
+    },
+    "MallowStack_5": {
+      "color": "#FFFCF5",
+      "doubleSided": false,
+      "material": "IP_FFFCF5_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.539,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.85,
+        1.078,
+        0.85
+      ],
+      "transparency": 0.0
+    }
+  }
+}

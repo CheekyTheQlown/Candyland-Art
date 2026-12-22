@@ -1,0 +1,107 @@
+{
+  "model": "Pet_ScotchCrab",
+  "parts": {
+    "ScotchCrab_1": {
+      "color": "#2B1E24",
+      "doubleSided": false,
+      "material": "IP_2B1E24_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.6827,
+        -0.4758
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.4282,
+        0.2152,
+        0.1
+      ],
+      "transparency": 0.0
+    },
+    "ScotchCrab_2": {
+      "color": "#E8892A",
+      "doubleSided": true,
+      "material": "IP_E8892A_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.285,
+        0.125
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.8,
+        0.37,
+        0.45
+      ],
+      "transparency": 0.0
+    },
+    "ScotchCrab_3": {
+      "color": "#FF9EC4",
+      "doubleSided": false,
+      "material": "IP_FF9EC4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.6373,
+        -0.4116
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.5956,
+        0.065,
+        0.05
+      ],
+      "transparency": 0.0
+    },
+    "ScotchCrab_4": {
+      "color": "#FFAA3C",
+      "doubleSided": false,
+      "material": "IP_FFAA3C_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.6325,
+        -0.2675
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        2.52,
+        0.775,
+        1.585
+      ],
+      "transparency": 0.0
+    },
+    "ScotchCrab_5": {
+      "color": "#FFF5DC",
+      "doubleSided": false,
+      "material": "IP_FFF5DC_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.42,
+        -0.25
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.0,
+        0.4,
+        0.5
+      ],
+      "transparency": 0.0
+    },
+    "ScotchCrab_6": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.02,
+        0.7578,
+        -0.5058
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.3682,
+        0.04,
+        0.04
+      ],
+      "transparency": 0.0
+    }
+  }
+}

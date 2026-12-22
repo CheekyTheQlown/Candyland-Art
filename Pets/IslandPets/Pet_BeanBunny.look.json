@@ -1,0 +1,107 @@
+{
+  "model": "Pet_BeanBunny",
+  "parts": {
+    "BeanBunny_1": {
+      "color": "#2B1E24",
+      "doubleSided": false,
+      "material": "IP_2B1E24_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.9985,
+        -0.4546
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.4265,
+        0.2468,
+        0.1024
+      ],
+      "transparency": 0.0
+    },
+    "BeanBunny_2": {
+      "color": "#6FC7FF",
+      "doubleSided": false,
+      "material": "IP_6FC7FF_Glass_15",
+      "pos": [
+        -0.0,
+        1.85,
+        0.05
+      ],
+      "roblox": "Glass",
+      "size": [
+        0.7954,
+        0.8803,
+        0.2
+      ],
+      "transparency": 0.15
+    },
+    "BeanBunny_3": {
+      "color": "#FF6E96",
+      "doubleSided": false,
+      "material": "IP_FF6E96_Glass_15",
+      "pos": [
+        -0.0,
+        0.76,
+        -0.0125
+      ],
+      "roblox": "Glass",
+      "size": [
+        1.0,
+        1.54,
+        0.975
+      ],
+      "transparency": 0.15
+    },
+    "BeanBunny_4": {
+      "color": "#FF9EC4",
+      "doubleSided": false,
+      "material": "IP_FF9EC4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.9373,
+        -0.3916
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.5956,
+        0.065,
+        0.05
+      ],
+      "transparency": 0.0
+    },
+    "BeanBunny_5": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.02,
+        1.0894,
+        -0.4834
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.3665,
+        0.04,
+        0.04
+      ],
+      "transparency": 0.0
+    },
+    "BeanBunny_6": {
+      "color": "#FFFFFF",
+      "doubleSided": false,
+      "material": "IP_FFFFFF_SmoothPlastic_0",
+      "pos": [
+        0.0216,
+        1.2417,
+        0.095
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.7072,
+        1.8034,
+        1.13
+      ],
+      "transparency": 0.0
+    }
+  }
+}

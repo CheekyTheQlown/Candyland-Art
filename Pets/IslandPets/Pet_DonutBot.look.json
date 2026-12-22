@@ -1,0 +1,158 @@
+{
+  "model": "Pet_DonutBot",
+  "parts": {
+    "DonutBot_1": {
+      "color": "#2B1E24",
+      "doubleSided": false,
+      "material": "IP_2B1E24_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.4741,
+        -0.5977
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.4798,
+        0.348,
+        0.1253
+      ],
+      "transparency": 0.0
+    },
+    "DonutBot_2": {
+      "color": "#8C9BB4",
+      "doubleSided": false,
+      "material": "IP_8C9BB4_SmoothPlastic_0",
+      "pos": [
+        -0.0002,
+        1.14,
+        -0.085
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.4145,
+        2.28,
+        0.45
+      ],
+      "transparency": 0.0
+    },
+    "DonutBot_3": {
+      "color": "#BECDE1",
+      "doubleSided": false,
+      "material": "IP_BECDE1_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.6,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.9,
+        0.8,
+        0.7
+      ],
+      "transparency": 0.0
+    },
+    "DonutBot_4": {
+      "color": "#DCA064",
+      "doubleSided": false,
+      "material": "IP_DCA064_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.45,
+        -0.05
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.2,
+        1.2,
+        0.4185
+      ],
+      "transparency": 0.0
+    },
+    "DonutBot_5": {
+      "color": "#E8213B",
+      "doubleSided": false,
+      "material": "IP_E8213B_SmoothPlastic_0",
+      "pos": [
+        0.0,
+        1.45,
+        -0.05
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.34,
+        0.34,
+        0.26
+      ],
+      "transparency": 0.0
+    },
+    "DonutBot_6": {
+      "color": "#FF5A78",
+      "doubleSided": false,
+      "material": "IP_FF5A78_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.48,
+        -0.29
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.42,
+        0.54,
+        0.2
+      ],
+      "transparency": 0.0
+    },
+    "DonutBot_7": {
+      "color": "#FF8CC3",
+      "doubleSided": false,
+      "material": "IP_FF8CC3_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.45,
+        -0.1
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.08,
+        1.08,
+        0.3043
+      ],
+      "transparency": 0.0
+    },
+    "DonutBot_8": {
+      "color": "#FFD24A",
+      "doubleSided": false,
+      "material": "IP_FFD24A_Neon_0",
+      "pos": [
+        -0.0,
+        2.3,
+        -0.05
+      ],
+      "roblox": "Neon",
+      "size": [
+        0.14,
+        0.14,
+        0.14
+      ],
+      "transparency": 0.0
+    },
+    "DonutBot_9": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.0192,
+        1.6169,
+        -0.619
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.4222,
+        0.0384,
+        0.0384
+      ],
+      "transparency": 0.0
+    }
+  }
+}

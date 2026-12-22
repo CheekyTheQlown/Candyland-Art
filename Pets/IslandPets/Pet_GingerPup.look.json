@@ -1,0 +1,107 @@
+{
+  "model": "Pet_GingerPup",
+  "parts": {
+    "GingerPup_1": {
+      "color": "#2B1E24",
+      "doubleSided": false,
+      "material": "IP_2B1E24_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.3194,
+        -0.6626
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.5075,
+        0.3385,
+        0.1288
+      ],
+      "transparency": 0.0
+    },
+    "GingerPup_2": {
+      "color": "#A8622E",
+      "doubleSided": false,
+      "material": "IP_A8622E_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.8658,
+        -0.04
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.9522,
+        0.4631,
+        0.4
+      ],
+      "transparency": 0.0
+    },
+    "GingerPup_3": {
+      "color": "#C8824A",
+      "doubleSided": false,
+      "material": "IP_C8824A_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.95,
+        -0.0032
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.2,
+        1.9,
+        1.4336
+      ],
+      "transparency": 0.0
+    },
+    "GingerPup_4": {
+      "color": "#FF5A78",
+      "doubleSided": false,
+      "material": "IP_FF5A78_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.575,
+        -0.47
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.12,
+        0.37,
+        0.12
+      ],
+      "transparency": 0.0
+    },
+    "GingerPup_5": {
+      "color": "#FF9EC4",
+      "doubleSided": false,
+      "material": "IP_FF9EC4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.2248,
+        -0.5899
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.7147,
+        0.078,
+        0.06
+      ],
+      "transparency": 0.0
+    },
+    "GingerPup_6": {
+      "color": "#FFF6F0",
+      "doubleSided": true,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.9922,
+        -0.4774
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.01,
+        1.4344,
+        0.5048
+      ],
+      "transparency": 0.0
+    }
+  }
+}

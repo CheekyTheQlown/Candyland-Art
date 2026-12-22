@@ -1,0 +1,90 @@
+{
+  "model": "Pet_LicoriceGhost",
+  "parts": {
+    "LicoriceGhost_1": {
+      "color": "#2B1E24",
+      "doubleSided": false,
+      "material": "IP_2B1E24_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.2934,
+        -0.5006
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.4698,
+        0.2616,
+        0.1116
+      ],
+      "transparency": 0.0
+    },
+    "LicoriceGhost_2": {
+      "color": "#9A5ADC",
+      "doubleSided": false,
+      "material": "IP_9A5ADC_SmoothPlastic_0",
+      "pos": [
+        -0.0001,
+        0.9,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.2798,
+        0.3463,
+        1.273
+      ],
+      "transparency": 0.0
+    },
+    "LicoriceGhost_3": {
+      "color": "#F4EEFF",
+      "doubleSided": false,
+      "material": "IP_F4EEFF_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.96,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.5283,
+        1.78,
+        1.24
+      ],
+      "transparency": 0.0
+    },
+    "LicoriceGhost_4": {
+      "color": "#FF9EC4",
+      "doubleSided": false,
+      "material": "IP_FF9EC4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.2311,
+        -0.4308
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.6551,
+        0.0715,
+        0.055
+      ],
+      "transparency": 0.0
+    },
+    "LicoriceGhost_5": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.022,
+        1.3885,
+        -0.5328
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.4038,
+        0.044,
+        0.044
+      ],
+      "transparency": 0.0
+    }
+  }
+}

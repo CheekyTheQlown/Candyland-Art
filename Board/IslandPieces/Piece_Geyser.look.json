@@ -1,0 +1,124 @@
+{
+  "model": "Piece_Geyser",
+  "parts": {
+    "Geyser_1": {
+      "color": "#2B1E24",
+      "doubleSided": false,
+      "material": "IP_2B1E24_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.5169,
+        -0.2142
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.2013,
+        0.1012,
+        0.047
+      ],
+      "transparency": 0.0
+    },
+    "Geyser_2": {
+      "color": "#5AC8E6",
+      "doubleSided": false,
+      "material": "IP_5AC8E6_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.0416,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.92,
+        0.0833,
+        0.92
+      ],
+      "transparency": 0.0
+    },
+    "Geyser_3": {
+      "color": "#8CDCFF",
+      "doubleSided": false,
+      "material": "IP_8CDCFF_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.5,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.5,
+        0.8,
+        0.5
+      ],
+      "transparency": 0.0
+    },
+    "Geyser_4": {
+      "color": "#BEF0FF",
+      "doubleSided": false,
+      "material": "IP_BEF0FF_Glass_30",
+      "pos": [
+        -0.0,
+        0.11,
+        0.0
+      ],
+      "roblox": "Glass",
+      "size": [
+        0.75,
+        0.08,
+        0.75
+      ],
+      "transparency": 0.3
+    },
+    "Geyser_5": {
+      "color": "#FF9EC4",
+      "doubleSided": false,
+      "material": "IP_FF9EC4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.4956,
+        -0.1841
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.2799,
+        0.0305,
+        0.0235
+      ],
+      "transparency": 0.0
+    },
+    "Geyser_6": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.0094,
+        0.5522,
+        -0.2283
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.1731,
+        0.0188,
+        0.0188
+      ],
+      "transparency": 0.0
+    },
+    "Geyser_7": {
+      "color": "#FFFFFF",
+      "doubleSided": false,
+      "material": "IP_FFFFFF_SmoothPlastic_0",
+      "pos": [
+        0.0,
+        1.0,
+        -0.0188
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.55,
+        0.45,
+        0.4375
+      ],
+      "transparency": 0.0
+    }
+  }
+}

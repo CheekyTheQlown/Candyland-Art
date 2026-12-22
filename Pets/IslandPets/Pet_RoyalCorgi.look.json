@@ -1,0 +1,158 @@
+{
+  "model": "Pet_RoyalCorgi",
+  "parts": {
+    "RoyalCorgi_1": {
+      "color": "#2B1E24",
+      "doubleSided": false,
+      "material": "IP_2B1E24_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.3194,
+        -0.6626
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.5075,
+        0.3385,
+        0.1288
+      ],
+      "transparency": 0.0
+    },
+    "RoyalCorgi_2": {
+      "color": "#C882FF",
+      "doubleSided": false,
+      "material": "IP_C882FF_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.78,
+        0.38
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.15,
+        0.9,
+        0.5
+      ],
+      "transparency": 0.0
+    },
+    "RoyalCorgi_3": {
+      "color": "#E8213B",
+      "doubleSided": false,
+      "material": "IP_E8213B_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.97,
+        -0.31
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.07,
+        0.07,
+        0.07
+      ],
+      "transparency": 0.0
+    },
+    "RoyalCorgi_4": {
+      "color": "#E8963E",
+      "doubleSided": false,
+      "material": "IP_E8963E_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.8658,
+        -0.04
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.9522,
+        0.4631,
+        0.4
+      ],
+      "transparency": 0.0
+    },
+    "RoyalCorgi_5": {
+      "color": "#FF9EC4",
+      "doubleSided": false,
+      "material": "IP_FF9EC4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.2248,
+        -0.5899
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.7147,
+        0.078,
+        0.06
+      ],
+      "transparency": 0.0
+    },
+    "RoyalCorgi_6": {
+      "color": "#FFBE78",
+      "doubleSided": false,
+      "material": "IP_FFBE78_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.95,
+        -0.0032
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.2,
+        1.9,
+        1.4336
+      ],
+      "transparency": 0.0
+    },
+    "RoyalCorgi_7": {
+      "color": "#FFD24A",
+      "doubleSided": false,
+      "material": "IP_FFD24A_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.5512,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.9,
+        1.2376,
+        0.9
+      ],
+      "transparency": 0.0
+    },
+    "RoyalCorgi_8": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.024,
+        1.4496,
+        -0.6942
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.4355,
+        0.048,
+        0.048
+      ],
+      "transparency": 0.0
+    },
+    "RoyalCorgi_9": {
+      "color": "#FFFFFF",
+      "doubleSided": false,
+      "material": "IP_FFFFFF_SmoothPlastic_0",
+      "pos": [
+        0.0,
+        0.55,
+        -0.4
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.6,
+        0.5,
+        0.4
+      ],
+      "transparency": 0.0
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "model": "Piece_TaffyJet",
+  "parts": {
+    "TaffyJet_1": {
+      "color": "#2B1E24",
+      "doubleSided": false,
+      "material": "IP_2B1E24_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.4943,
+        -0.4754
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.1413,
+        0.071,
+        0.033
+      ],
+      "transparency": 0.0
+    },
+    "TaffyJet_2": {
+      "color": "#82BEFF",
+      "doubleSided": false,
+      "material": "IP_82BEFF_Glass_20",
+      "pos": [
+        0.0,
+        0.65,
+        -0.2
+      ],
+      "roblox": "Glass",
+      "size": [
+        0.2,
+        0.15,
+        0.25
+      ],
+      "transparency": 0.2
+    },
+    "TaffyJet_3": {
+      "color": "#82BEFF",
+      "doubleSided": false,
+      "material": "IP_82BEFF_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.26,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.1,
+        0.52,
+        0.77
+      ],
+      "transparency": 0.0
+    },
+    "TaffyJet_4": {
+      "color": "#B9C3D2",
+      "doubleSided": false,
+      "material": "IP_B9C3D2_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.225,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.08,
+        0.3,
+        0.08
+      ],
+      "transparency": 0.0
+    },
+    "TaffyJet_5": {
+      "color": "#FF96B4",
+      "doubleSided": false,
+      "material": "IP_FF96B4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.65,
+        0.425
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.4,
+        0.3,
+        0.2
+      ],
+      "transparency": 0.0
+    },
+    "TaffyJet_6": {
+      "color": "#FF9EC4",
+      "doubleSided": false,
+      "material": "IP_FF9EC4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.4793,
+        -0.4542
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.1965,
+        0.0214,
+        0.0165
+      ],
+      "transparency": 0.0
+    },
+    "TaffyJet_7": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.0066,
+        0.5191,
+        -0.4853
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.1215,
+        0.0132,
+        0.0132
+      ],
+      "transparency": 0.0
+    },
+    "TaffyJet_8": {
+      "color": "#FFFFFF",
+      "doubleSided": false,
+      "material": "IP_FFFFFF_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.5,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.35,
+        0.35,
+        1.0
+      ],
+      "transparency": 0.0
+    }
+  }
+}

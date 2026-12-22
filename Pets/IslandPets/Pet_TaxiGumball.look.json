@@ -1,0 +1,124 @@
+{
+  "model": "Pet_TaxiGumball",
+  "parts": {
+    "TaxiGumball_1": {
+      "color": "#28282F",
+      "doubleSided": false,
+      "material": "IP_28282F_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.3283,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.62,
+        0.7166,
+        1.62
+      ],
+      "transparency": 0.0
+    },
+    "TaxiGumball_2": {
+      "color": "#2B1E24",
+      "doubleSided": false,
+      "material": "IP_2B1E24_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.9477,
+        -0.682
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.6397,
+        0.3703,
+        0.1536
+      ],
+      "transparency": 0.0
+    },
+    "TaxiGumball_3": {
+      "color": "#FF9EC4",
+      "doubleSided": false,
+      "material": "IP_FF9EC4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.856,
+        -0.5874
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.8934,
+        0.0975,
+        0.075
+      ],
+      "transparency": 0.0
+    },
+    "TaxiGumball_4": {
+      "color": "#FFD732",
+      "doubleSided": false,
+      "material": "IP_FFD732_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.88,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.5,
+        1.5,
+        1.5
+      ],
+      "transparency": 0.0
+    },
+    "TaxiGumball_5": {
+      "color": "#FFF5C8",
+      "doubleSided": false,
+      "material": "IP_FFF5C8_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.68,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.44,
+        0.22,
+        0.2
+      ],
+      "transparency": 0.0
+    },
+    "TaxiGumball_6": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.03,
+        1.0841,
+        -0.7252
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.5497,
+        0.06,
+        0.06
+      ],
+      "transparency": 0.0
+    },
+    "TaxiGumball_7": {
+      "color": "#FFFFFF",
+      "doubleSided": false,
+      "material": "IP_FFFFFF_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.005,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.7,
+        0.85,
+        1.7
+      ],
+      "transparency": 0.0
+    }
+  }
+}

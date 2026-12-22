@@ -1,0 +1,158 @@
+{
+  "model": "Piece_GingerSoldier",
+  "parts": {
+    "GingerSoldier_1": {
+      "color": "#28282F",
+      "doubleSided": false,
+      "material": "IP_28282F_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.3,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.46,
+        0.45,
+        0.46
+      ],
+      "transparency": 0.0
+    },
+    "GingerSoldier_2": {
+      "color": "#2B1E24",
+      "doubleSided": false,
+      "material": "IP_2B1E24_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.9106,
+        -0.2282
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.2143,
+        0.0962,
+        0.05
+      ],
+      "transparency": 0.0
+    },
+    "GingerSoldier_3": {
+      "color": "#5A8A2E",
+      "doubleSided": false,
+      "material": "IP_5A8A2E_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.0416,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.85,
+        0.0833,
+        0.85
+      ],
+      "transparency": 0.0
+    },
+    "GingerSoldier_4": {
+      "color": "#C8824A",
+      "doubleSided": false,
+      "material": "IP_C8824A_SmoothPlastic_0",
+      "pos": [
+        0.0,
+        0.625,
+        -0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.73,
+        1.1,
+        0.5
+      ],
+      "transparency": 0.0
+    },
+    "GingerSoldier_5": {
+      "color": "#E8213B",
+      "doubleSided": false,
+      "material": "IP_E8213B_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.935,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.52,
+        1.32,
+        0.47
+      ],
+      "transparency": 0.0
+    },
+    "GingerSoldier_6": {
+      "color": "#FF9EC4",
+      "doubleSided": false,
+      "material": "IP_FF9EC4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.8937,
+        -0.1958
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.2978,
+        0.0325,
+        0.025
+      ],
+      "transparency": 0.0
+    },
+    "GingerSoldier_7": {
+      "color": "#FFD24A",
+      "doubleSided": false,
+      "material": "IP_FFD24A_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.785,
+        -0.0125
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.47,
+        0.67,
+        0.495
+      ],
+      "transparency": 0.0
+    },
+    "GingerSoldier_8": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.01,
+        0.9425,
+        -0.2432
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.1843,
+        0.02,
+        0.02
+      ],
+      "transparency": 0.0
+    },
+    "GingerSoldier_9": {
+      "color": "#FFFFFF",
+      "doubleSided": false,
+      "material": "IP_FFFFFF_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.375,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.48,
+        0.0571,
+        0.48
+      ],
+      "transparency": 0.0
+    }
+  }
+}

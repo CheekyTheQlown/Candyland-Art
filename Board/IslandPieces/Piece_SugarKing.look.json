@@ -1,0 +1,192 @@
+{
+  "model": "Piece_SugarKing",
+  "parts": {
+    "SugarKing_1": {
+      "color": "#2B1E24",
+      "doubleSided": false,
+      "material": "IP_2B1E24_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.0106,
+        -0.2282
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.2143,
+        0.0962,
+        0.05
+      ],
+      "transparency": 0.0
+    },
+    "SugarKing_10": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.01,
+        1.0425,
+        -0.2432
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.1843,
+        0.02,
+        0.02
+      ],
+      "transparency": 0.0
+    },
+    "SugarKing_11": {
+      "color": "#FFFFFF",
+      "doubleSided": false,
+      "material": "IP_FFFFFF_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.775,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.55,
+        0.0951,
+        0.55
+      ],
+      "transparency": 0.0
+    },
+    "SugarKing_2": {
+      "color": "#B464E6",
+      "doubleSided": false,
+      "material": "IP_B464E6_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.475,
+        0.05
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.9,
+        0.8,
+        0.9
+      ],
+      "transparency": 0.0
+    },
+    "SugarKing_3": {
+      "color": "#C882FF",
+      "doubleSided": false,
+      "material": "IP_C882FF_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.0416,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.85,
+        0.0833,
+        0.85
+      ],
+      "transparency": 0.0
+    },
+    "SugarKing_4": {
+      "color": "#E8213B",
+      "doubleSided": false,
+      "material": "IP_E8213B_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.32,
+        -0.21
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.06,
+        0.06,
+        0.06
+      ],
+      "transparency": 0.0
+    },
+    "SugarKing_5": {
+      "color": "#FF96B4",
+      "doubleSided": false,
+      "material": "IP_FF96B4_SmoothPlastic_0",
+      "pos": [
+        -0.35,
+        1.0,
+        -0.125
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.13,
+        0.13,
+        0.13
+      ],
+      "transparency": 0.0
+    },
+    "SugarKing_6": {
+      "color": "#FF9EC4",
+      "doubleSided": false,
+      "material": "IP_FF9EC4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.9937,
+        -0.1958
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.2978,
+        0.0325,
+        0.025
+      ],
+      "transparency": 0.0
+    },
+    "SugarKing_7": {
+      "color": "#FFD24A",
+      "doubleSided": false,
+      "material": "IP_FFD24A_SmoothPlastic_0",
+      "pos": [
+        -0.07,
+        0.8638,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.61,
+        1.2775,
+        0.44
+      ],
+      "transparency": 0.0
+    },
+    "SugarKing_8": {
+      "color": "#FFDDB4",
+      "doubleSided": false,
+      "material": "IP_FFDDB4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.025,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "transparency": 0.0
+    },
+    "SugarKing_9": {
+      "color": "#FFF1DC",
+      "doubleSided": false,
+      "material": "IP_FFF1DC_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.475,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.5,
+        0.6,
+        0.475
+      ],
+      "transparency": 0.0
+    }
+  }
+}

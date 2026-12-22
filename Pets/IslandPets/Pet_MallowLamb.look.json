@@ -1,0 +1,124 @@
+{
+  "model": "Pet_MallowLamb",
+  "parts": {
+    "MallowLamb_1": {
+      "color": "#2B1E24",
+      "doubleSided": false,
+      "material": "IP_2B1E24_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.1844,
+        -0.8703
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.3658,
+        0.2238,
+        0.0894
+      ],
+      "transparency": 0.0
+    },
+    "MallowLamb_2": {
+      "color": "#FF9EC4",
+      "doubleSided": false,
+      "material": "IP_FF9EC4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.1261,
+        -0.8168
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.5122,
+        0.0559,
+        0.043
+      ],
+      "transparency": 0.0
+    },
+    "MallowLamb_3": {
+      "color": "#FFB0CF",
+      "doubleSided": false,
+      "material": "IP_FFB0CF_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.3,
+        -0.4
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.3243,
+        0.2372,
+        0.14
+      ],
+      "transparency": 0.0
+    },
+    "MallowLamb_4": {
+      "color": "#FFD6E6",
+      "doubleSided": false,
+      "material": "IP_FFD6E6_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.18,
+        0.075
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.78,
+        0.36,
+        0.83
+      ],
+      "transparency": 0.0
+    },
+    "MallowLamb_5": {
+      "color": "#FFE3EE",
+      "doubleSided": false,
+      "material": "IP_FFE3EE_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.2,
+        -0.48
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.9,
+        0.82,
+        0.85
+      ],
+      "transparency": 0.0
+    },
+    "MallowLamb_6": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.0172,
+        1.2684,
+        -0.8944
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.3142,
+        0.0344,
+        0.0344
+      ],
+      "transparency": 0.0
+    },
+    "MallowLamb_7": {
+      "color": "#FFFCF5",
+      "doubleSided": false,
+      "material": "IP_FFFCF5_SmoothPlastic_0",
+      "pos": [
+        0.0,
+        0.995,
+        0.095
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.42,
+        1.51,
+        1.33
+      ],
+      "transparency": 0.0
+    }
+  }
+}

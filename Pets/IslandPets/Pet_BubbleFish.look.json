@@ -1,0 +1,124 @@
+{
+  "model": "Pet_BubbleFish",
+  "parts": {
+    "BubbleFish_1": {
+      "color": "#2B1E24",
+      "doubleSided": false,
+      "material": "IP_2B1E24_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.9944,
+        -0.4278
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.4015,
+        0.2236,
+        0.0954
+      ],
+      "transparency": 0.0
+    },
+    "BubbleFish_2": {
+      "color": "#6ED2FF",
+      "doubleSided": false,
+      "material": "IP_6ED2FF_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.95,
+        0.9,
+        1.2
+      ],
+      "transparency": 0.0
+    },
+    "BubbleFish_3": {
+      "color": "#BDF0FF",
+      "doubleSided": false,
+      "material": "IP_BDF0FF_Glass_65",
+      "pos": [
+        -0.0,
+        1.0,
+        0.05
+      ],
+      "roblox": "Glass",
+      "size": [
+        1.7,
+        1.7,
+        1.7
+      ],
+      "transparency": 0.65
+    },
+    "BubbleFish_4": {
+      "color": "#FF965A",
+      "doubleSided": false,
+      "material": "IP_FF965A_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.0,
+        0.432
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.56,
+        0.8,
+        1.076
+      ],
+      "transparency": 0.0
+    },
+    "BubbleFish_5": {
+      "color": "#FF9EC4",
+      "doubleSided": false,
+      "material": "IP_FF9EC4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.9411,
+        -0.3681
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.5598,
+        0.0611,
+        0.047
+      ],
+      "transparency": 0.0
+    },
+    "BubbleFish_6": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.0188,
+        1.0756,
+        -0.4553
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.3451,
+        0.0376,
+        0.0376
+      ],
+      "transparency": 0.0
+    },
+    "BubbleFish_7": {
+      "color": "#FFFFFF",
+      "doubleSided": false,
+      "material": "IP_FFFFFF_SmoothPlastic_0",
+      "pos": [
+        0.1537,
+        1.4636,
+        -0.16
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.8075,
+        0.2871,
+        1.02
+      ],
+      "transparency": 0.0
+    }
+  }
+}

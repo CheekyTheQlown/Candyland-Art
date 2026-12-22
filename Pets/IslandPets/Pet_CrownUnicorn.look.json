@@ -1,0 +1,124 @@
+{
+  "model": "Pet_CrownUnicorn",
+  "parts": {
+    "CrownUnicorn_1": {
+      "color": "#2B1E24",
+      "doubleSided": false,
+      "material": "IP_2B1E24_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.3194,
+        -0.6626
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.5075,
+        0.3385,
+        0.1288
+      ],
+      "transparency": 0.0
+    },
+    "CrownUnicorn_2": {
+      "color": "#6FC7FF",
+      "doubleSided": false,
+      "material": "IP_6FC7FF_SmoothPlastic_0",
+      "pos": [
+        0.0,
+        1.35,
+        0.45
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.36,
+        0.36,
+        0.36
+      ],
+      "transparency": 0.0
+    },
+    "CrownUnicorn_3": {
+      "color": "#B784FF",
+      "doubleSided": false,
+      "material": "IP_B784FF_SmoothPlastic_0",
+      "pos": [
+        0.0,
+        1.65,
+        0.3
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.36,
+        0.36,
+        0.36
+      ],
+      "transparency": 0.0
+    },
+    "CrownUnicorn_4": {
+      "color": "#FF9EC4",
+      "doubleSided": false,
+      "material": "IP_FF9EC4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.115,
+        0.14
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.7147,
+        1.83,
+        1.5199
+      ],
+      "transparency": 0.0
+    },
+    "CrownUnicorn_5": {
+      "color": "#FFD24A",
+      "doubleSided": false,
+      "material": "IP_FFD24A_SmoothPlastic_0",
+      "pos": [
+        0.0,
+        1.0833,
+        -0.0181
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.96,
+        2.1866,
+        1.1963
+      ],
+      "transparency": 0.0
+    },
+    "CrownUnicorn_6": {
+      "color": "#FFF5FF",
+      "doubleSided": false,
+      "material": "IP_FFF5FF_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.0487,
+        -0.0032
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.2,
+        2.0973,
+        1.4336
+      ],
+      "transparency": 0.0
+    },
+    "CrownUnicorn_7": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.024,
+        1.4496,
+        -0.6942
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.4355,
+        0.048,
+        0.048
+      ],
+      "transparency": 0.0
+    }
+  }
+}

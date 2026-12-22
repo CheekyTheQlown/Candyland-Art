@@ -1,0 +1,124 @@
+{
+  "model": "Piece_JellyEngine",
+  "parts": {
+    "JellyEngine_1": {
+      "color": "#2B1E24",
+      "doubleSided": false,
+      "material": "IP_2B1E24_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.4677,
+        -0.5314
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.1798,
+        0.0904,
+        0.042
+      ],
+      "transparency": 0.0
+    },
+    "JellyEngine_2": {
+      "color": "#3C3C46",
+      "doubleSided": false,
+      "material": "IP_3C3C46_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.45,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.92,
+        0.9,
+        0.92
+      ],
+      "transparency": 0.0
+    },
+    "JellyEngine_3": {
+      "color": "#6FC7FF",
+      "doubleSided": false,
+      "material": "IP_6FC7FF_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.575,
+        0.225
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.45,
+        0.45,
+        0.3
+      ],
+      "transparency": 0.0
+    },
+    "JellyEngine_4": {
+      "color": "#E8213B",
+      "doubleSided": false,
+      "material": "IP_E8213B_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.3925,
+        0.0125
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.5,
+        0.585,
+        0.725
+      ],
+      "transparency": 0.0
+    },
+    "JellyEngine_5": {
+      "color": "#FF9EC4",
+      "doubleSided": false,
+      "material": "IP_FF9EC4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.4487,
+        -0.5045
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.2501,
+        0.0273,
+        0.021
+      ],
+      "transparency": 0.0
+    },
+    "JellyEngine_6": {
+      "color": "#FFD24A",
+      "doubleSided": false,
+      "material": "IP_FFD24A_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.4575,
+        0.0375
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.5866,
+        0.785,
+        0.725
+      ],
+      "transparency": 0.0
+    },
+    "JellyEngine_7": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.0084,
+        0.4993,
+        -0.544
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.1546,
+        0.0168,
+        0.0168
+      ],
+      "transparency": 0.0
+    }
+  }
+}

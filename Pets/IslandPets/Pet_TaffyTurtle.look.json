@@ -1,0 +1,124 @@
+{
+  "model": "Pet_TaffyTurtle",
+  "parts": {
+    "TaffyTurtle_1": {
+      "color": "#2B1E24",
+      "doubleSided": false,
+      "material": "IP_2B1E24_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.8541,
+        -1.2131
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.3403,
+        0.2082,
+        0.0832
+      ],
+      "transparency": 0.0
+    },
+    "TaffyTurtle_2": {
+      "color": "#6EDCBE",
+      "doubleSided": false,
+      "material": "IP_6EDCBE_SmoothPlastic_0",
+      "pos": [
+        0.0,
+        0.65,
+        -0.125
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.52,
+        1.2,
+        2.25
+      ],
+      "transparency": 0.0
+    },
+    "TaffyTurtle_3": {
+      "color": "#E8962E",
+      "doubleSided": false,
+      "material": "IP_E8962E_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.42,
+        0.1
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.46,
+        0.3,
+        1.56
+      ],
+      "transparency": 0.0
+    },
+    "TaffyTurtle_4": {
+      "color": "#FF9EC4",
+      "doubleSided": false,
+      "material": "IP_FF9EC4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.7999,
+        -1.1633
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.4765,
+        0.052,
+        0.04
+      ],
+      "transparency": 0.0
+    },
+    "TaffyTurtle_5": {
+      "color": "#FFBE5A",
+      "doubleSided": false,
+      "material": "IP_FFBE5A_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.72,
+        0.1
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.4,
+        0.95,
+        1.5
+      ],
+      "transparency": 0.0
+    },
+    "TaffyTurtle_6": {
+      "color": "#FFDD96",
+      "doubleSided": false,
+      "material": "IP_FFDD96_SmoothPlastic_0",
+      "pos": [
+        0.0,
+        1.045,
+        0.1
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.06,
+        0.29,
+        0.96
+      ],
+      "transparency": 0.0
+    },
+    "TaffyTurtle_7": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.016,
+        0.9322,
+        -1.2355
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.2923,
+        0.032,
+        0.032
+      ],
+      "transparency": 0.0
+    }
+  }
+}

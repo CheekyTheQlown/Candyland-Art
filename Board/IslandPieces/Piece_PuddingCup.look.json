@@ -1,0 +1,158 @@
+{
+  "model": "Piece_PuddingCup",
+  "parts": {
+    "PuddingCup_1": {
+      "color": "#2B1E24",
+      "doubleSided": false,
+      "material": "IP_2B1E24_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.8038,
+        -0.2894
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.2826,
+        0.9225,
+        0.0888
+      ],
+      "transparency": 0.0
+    },
+    "PuddingCup_2": {
+      "color": "#5A3320",
+      "doubleSided": false,
+      "material": "IP_5A3320_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.76,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.75,
+        0.25,
+        0.75
+      ],
+      "transparency": 0.0
+    },
+    "PuddingCup_3": {
+      "color": "#78E66E",
+      "doubleSided": true,
+      "material": "IP_78E66E_SmoothPlastic_0",
+      "pos": [
+        -0.0375,
+        1.1875,
+        -0.1875
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.205,
+        0.205,
+        0.155
+      ],
+      "transparency": 0.0
+    },
+    "PuddingCup_4": {
+      "color": "#7D4B2D",
+      "doubleSided": false,
+      "material": "IP_7D4B2D_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.39,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.72,
+        0.6,
+        0.72
+      ],
+      "transparency": 0.0
+    },
+    "PuddingCup_5": {
+      "color": "#D2E6FF",
+      "doubleSided": false,
+      "material": "IP_D2E6FF_Glass_30",
+      "pos": [
+        -0.0,
+        0.42,
+        0.0
+      ],
+      "roblox": "Glass",
+      "size": [
+        0.8,
+        0.7,
+        0.8
+      ],
+      "transparency": 0.3
+    },
+    "PuddingCup_6": {
+      "color": "#D2E6FF",
+      "doubleSided": false,
+      "material": "IP_D2E6FF_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.0416,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.85,
+        0.0833,
+        0.85
+      ],
+      "transparency": 0.0
+    },
+    "PuddingCup_7": {
+      "color": "#FF8A3D",
+      "doubleSided": true,
+      "material": "IP_FF8A3D_SmoothPlastic_0",
+      "pos": [
+        -0.1124,
+        0.975,
+        -0.1125
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.2048,
+        0.48,
+        0.255
+      ],
+      "transparency": 0.0
+    },
+    "PuddingCup_8": {
+      "color": "#FF9EC4",
+      "doubleSided": false,
+      "material": "IP_FF9EC4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.3836,
+        -0.2585
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.3931,
+        0.0429,
+        0.033
+      ],
+      "transparency": 0.0
+    },
+    "PuddingCup_9": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.0132,
+        0.4631,
+        -0.3206
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.243,
+        0.0264,
+        0.0264
+      ],
+      "transparency": 0.0
+    }
+  }
+}

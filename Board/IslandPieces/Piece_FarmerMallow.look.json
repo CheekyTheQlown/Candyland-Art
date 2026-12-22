@@ -1,0 +1,158 @@
+{
+  "model": "Piece_FarmerMallow",
+  "parts": {
+    "FarmerMallow_1": {
+      "color": "#2B1E24",
+      "doubleSided": false,
+      "material": "IP_2B1E24_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.6896,
+        -0.2735
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.2569,
+        0.1291,
+        0.06
+      ],
+      "transparency": 0.0
+    },
+    "FarmerMallow_2": {
+      "color": "#5A8CDC",
+      "doubleSided": false,
+      "material": "IP_5A8CDC_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.375,
+        -0.0025
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.62,
+        0.6,
+        0.625
+      ],
+      "transparency": 0.0
+    },
+    "FarmerMallow_3": {
+      "color": "#8CC85A",
+      "doubleSided": false,
+      "material": "IP_8CC85A_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.0416,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.85,
+        0.0833,
+        0.85
+      ],
+      "transparency": 0.0
+    },
+    "FarmerMallow_4": {
+      "color": "#E8213B",
+      "doubleSided": false,
+      "material": "IP_E8213B_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.96,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.53,
+        0.0476,
+        0.53
+      ],
+      "transparency": 0.0
+    },
+    "FarmerMallow_5": {
+      "color": "#F5D27A",
+      "doubleSided": false,
+      "material": "IP_F5D27A_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.0275,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.05,
+        0.235,
+        1.05
+      ],
+      "transparency": 0.0
+    },
+    "FarmerMallow_6": {
+      "color": "#FF9EC4",
+      "doubleSided": false,
+      "material": "IP_FF9EC4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.6624,
+        -0.235
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.3574,
+        0.039,
+        0.03
+      ],
+      "transparency": 0.0
+    },
+    "FarmerMallow_7": {
+      "color": "#FFD24A",
+      "doubleSided": false,
+      "material": "IP_FFD24A_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.65,
+        -0.315
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.35,
+        0.05,
+        0.05
+      ],
+      "transparency": 0.0
+    },
+    "FarmerMallow_8": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.012,
+        0.7347,
+        -0.2915
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.2209,
+        0.024,
+        0.024
+      ],
+      "transparency": 0.0
+    },
+    "FarmerMallow_9": {
+      "color": "#FFFCF5",
+      "doubleSided": false,
+      "material": "IP_FFFCF5_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.494,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.6,
+        0.838,
+        0.6
+      ],
+      "transparency": 0.0
+    }
+  }
+}

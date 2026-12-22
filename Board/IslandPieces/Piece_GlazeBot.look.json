@@ -1,0 +1,141 @@
+{
+  "model": "Piece_GlazeBot",
+  "parts": {
+    "GlazeBot_1": {
+      "color": "#28282F",
+      "doubleSided": false,
+      "material": "IP_28282F_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.8,
+        -0.2
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.35,
+        0.225,
+        0.04
+      ],
+      "transparency": 0.0
+    },
+    "GlazeBot_2": {
+      "color": "#2B1E24",
+      "doubleSided": false,
+      "material": "IP_2B1E24_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.7919,
+        -0.2242
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.2013,
+        0.1012,
+        0.047
+      ],
+      "transparency": 0.0
+    },
+    "GlazeBot_3": {
+      "color": "#8C9BB4",
+      "doubleSided": false,
+      "material": "IP_8C9BB4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.5875,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.97,
+        1.175,
+        0.85
+      ],
+      "transparency": 0.0
+    },
+    "GlazeBot_4": {
+      "color": "#BECDE1",
+      "doubleSided": false,
+      "material": "IP_BECDE1_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.55,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.5,
+        0.9,
+        0.45
+      ],
+      "transparency": 0.0
+    },
+    "GlazeBot_5": {
+      "color": "#FF5A9A",
+      "doubleSided": false,
+      "material": "IP_FF5A9A_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.35,
+        -0.23
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.25,
+        0.15,
+        0.03
+      ],
+      "transparency": 0.0
+    },
+    "GlazeBot_6": {
+      "color": "#FF8CC3",
+      "doubleSided": false,
+      "material": "IP_FF8CC3_SmoothPlastic_0",
+      "pos": [
+        -0.425,
+        0.16,
+        -0.125
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.1,
+        0.15,
+        0.1
+      ],
+      "transparency": 0.0
+    },
+    "GlazeBot_7": {
+      "color": "#FFD24A",
+      "doubleSided": false,
+      "material": "IP_FFD24A_Neon_0",
+      "pos": [
+        -0.0,
+        1.19,
+        0.0
+      ],
+      "roblox": "Neon",
+      "size": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "transparency": 0.0
+    },
+    "GlazeBot_8": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.0094,
+        0.8272,
+        -0.2383
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.1731,
+        0.0188,
+        0.0188
+      ],
+      "transparency": 0.0
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "model": "Pet_NuggetGolem",
+  "parts": {
+    "NuggetGolem_1": {
+      "color": "#2B1E24",
+      "doubleSided": false,
+      "material": "IP_2B1E24_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.545,
+        -0.4023
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.3588,
+        0.1998,
+        0.0853
+      ],
+      "transparency": 0.0
+    },
+    "NuggetGolem_2": {
+      "color": "#7D4B2D",
+      "doubleSided": false,
+      "material": "IP_7D4B2D_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.15,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.9,
+        0.3,
+        0.42
+      ],
+      "transparency": 0.0
+    },
+    "NuggetGolem_3": {
+      "color": "#E7A92E",
+      "doubleSided": false,
+      "material": "IP_E7A92E_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.8,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.8771,
+        0.5761,
+        0.36
+      ],
+      "transparency": 0.0
+    },
+    "NuggetGolem_4": {
+      "color": "#FF9EC4",
+      "doubleSided": false,
+      "material": "IP_FF9EC4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.4974,
+        -0.3489
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.5003,
+        0.0546,
+        0.042
+      ],
+      "transparency": 0.0
+    },
+    "NuggetGolem_5": {
+      "color": "#FFC846",
+      "doubleSided": false,
+      "material": "IP_FFC846_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.75,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.0534,
+        0.9,
+        0.8678
+      ],
+      "transparency": 0.0
+    },
+    "NuggetGolem_6": {
+      "color": "#FFDF7A",
+      "doubleSided": false,
+      "material": "IP_FFDF7A_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.55,
+        -0.04
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.923,
+        0.74,
+        0.8321
+      ],
+      "transparency": 0.0
+    },
+    "NuggetGolem_7": {
+      "color": "#FFF3B0",
+      "doubleSided": false,
+      "material": "IP_FFF3B0_SmoothPlastic_0",
+      "pos": [
+        -0.025,
+        1.2,
+        -0.425
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.7759,
+        1.5112,
+        0.07
+      ],
+      "transparency": 0.0
+    },
+    "NuggetGolem_8": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.0168,
+        1.6176,
+        -0.4268
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.3084,
+        0.0336,
+        0.0336
+      ],
+      "transparency": 0.0
+    }
+  }
+}

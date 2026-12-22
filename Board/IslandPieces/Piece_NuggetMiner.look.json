@@ -1,0 +1,158 @@
+{
+  "model": "Piece_NuggetMiner",
+  "parts": {
+    "NuggetMiner_1": {
+      "color": "#2B1E24",
+      "doubleSided": false,
+      "material": "IP_2B1E24_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.8242,
+        -0.251
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.2357,
+        0.1058,
+        0.055
+      ],
+      "transparency": 0.0
+    },
+    "NuggetMiner_2": {
+      "color": "#5A3320",
+      "doubleSided": false,
+      "material": "IP_5A3320_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.04,
+        -0.02
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.72,
+        0.4,
+        0.72
+      ],
+      "transparency": 0.0
+    },
+    "NuggetMiner_3": {
+      "color": "#7D4B2D",
+      "doubleSided": false,
+      "material": "IP_7D4B2D_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.0416,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.85,
+        0.0833,
+        0.85
+      ],
+      "transparency": 0.0
+    },
+    "NuggetMiner_4": {
+      "color": "#B9C3D2",
+      "doubleSided": false,
+      "material": "IP_B9C3D2_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.075,
+        -0.28
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.14,
+        0.14,
+        0.05
+      ],
+      "transparency": 0.0
+    },
+    "NuggetMiner_5": {
+      "color": "#C8824A",
+      "doubleSided": false,
+      "material": "IP_C8824A_SmoothPlastic_0",
+      "pos": [
+        0.05,
+        0.6075,
+        -0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.65,
+        1.015,
+        0.55
+      ],
+      "transparency": 0.0
+    },
+    "NuggetMiner_6": {
+      "color": "#FF9EC4",
+      "doubleSided": false,
+      "material": "IP_FF9EC4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.8055,
+        -0.2154
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.3276,
+        0.0358,
+        0.0275
+      ],
+      "transparency": 0.0
+    },
+    "NuggetMiner_7": {
+      "color": "#FFC846",
+      "doubleSided": false,
+      "material": "IP_FFC846_SmoothPlastic_0",
+      "pos": [
+        -0.34,
+        0.475,
+        -0.125
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.25,
+        0.23,
+        0.21
+      ],
+      "transparency": 0.0
+    },
+    "NuggetMiner_8": {
+      "color": "#FFF5A0",
+      "doubleSided": false,
+      "material": "IP_FFF5A0_Neon_0",
+      "pos": [
+        -0.0,
+        1.075,
+        -0.31
+      ],
+      "roblox": "Neon",
+      "size": [
+        0.11,
+        0.11,
+        0.04
+      ],
+      "transparency": 0.0
+    },
+    "NuggetMiner_9": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.011,
+        0.8592,
+        -0.2675
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.2027,
+        0.022,
+        0.022
+      ],
+      "transparency": 0.0
+    }
+  }
+}

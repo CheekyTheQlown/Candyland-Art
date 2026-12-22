@@ -1,0 +1,124 @@
+{
+  "model": "Pet_Wormling",
+  "parts": {
+    "Wormling_1": {
+      "color": "#2B1E24",
+      "doubleSided": false,
+      "material": "IP_2B1E24_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.2987,
+        -0.7819
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.3582,
+        0.2073,
+        0.086
+      ],
+      "transparency": 0.0
+    },
+    "Wormling_2": {
+      "color": "#78E66E",
+      "doubleSided": false,
+      "material": "IP_78E66E_SmoothPlastic_0",
+      "pos": [
+        -0.2,
+        0.3,
+        0.08
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.46,
+        0.46,
+        0.46
+      ],
+      "transparency": 0.0
+    },
+    "Wormling_3": {
+      "color": "#FF8A3D",
+      "doubleSided": false,
+      "material": "IP_FF8A3D_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.845,
+        0.065
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.84,
+        1.75,
+        1.77
+      ],
+      "transparency": 0.0
+    },
+    "Wormling_4": {
+      "color": "#FF9EC4",
+      "doubleSided": false,
+      "material": "IP_FF9EC4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.2474,
+        -0.7289
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.5003,
+        0.0546,
+        0.042
+      ],
+      "transparency": 0.0
+    },
+    "Wormling_5": {
+      "color": "#FFDC50",
+      "doubleSided": false,
+      "material": "IP_FFDC50_SmoothPlastic_0",
+      "pos": [
+        -0.08,
+        0.455,
+        0.025
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.68,
+        0.91,
+        1.23
+      ],
+      "transparency": 0.0
+    },
+    "Wormling_6": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.0168,
+        1.3751,
+        -0.8061
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.3078,
+        0.0336,
+        0.0336
+      ],
+      "transparency": 0.0
+    },
+    "Wormling_7": {
+      "color": "#FFFFFF",
+      "doubleSided": false,
+      "material": "IP_FFFFFF_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.0434,
+        0.0954
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.6837,
+        1.2968,
+        1.2592
+      ],
+      "transparency": 0.0
+    }
+  }
+}

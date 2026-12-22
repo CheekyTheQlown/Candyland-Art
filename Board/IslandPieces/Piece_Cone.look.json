@@ -1,0 +1,141 @@
+{
+  "model": "Piece_Cone",
+  "parts": {
+    "Cone_1": {
+      "color": "#2B1E24",
+      "doubleSided": false,
+      "material": "IP_2B1E24_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.8636,
+        -0.3008
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.2826,
+        0.142,
+        0.066
+      ],
+      "transparency": 0.0
+    },
+    "Cone_2": {
+      "color": "#96EBBE",
+      "doubleSided": false,
+      "material": "IP_96EBBE_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.875,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.65,
+        0.525,
+        0.65
+      ],
+      "transparency": 0.0
+    },
+    "Cone_3": {
+      "color": "#C8964E",
+      "doubleSided": false,
+      "material": "IP_C8964E_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.45,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.575,
+        0.5738,
+        0.575
+      ],
+      "transparency": 0.0
+    },
+    "Cone_4": {
+      "color": "#E7B46A",
+      "doubleSided": false,
+      "material": "IP_E7B46A_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.4,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.85,
+        0.8,
+        0.85
+      ],
+      "transparency": 0.0
+    },
+    "Cone_5": {
+      "color": "#E8213B",
+      "doubleSided": false,
+      "material": "IP_E8213B_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.51,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.14,
+        0.14,
+        0.14
+      ],
+      "transparency": 0.0
+    },
+    "Cone_6": {
+      "color": "#FF96B4",
+      "doubleSided": false,
+      "material": "IP_FF96B4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.225,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.525,
+        0.525,
+        0.525
+      ],
+      "transparency": 0.0
+    },
+    "Cone_7": {
+      "color": "#FF9EC4",
+      "doubleSided": false,
+      "material": "IP_FF9EC4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.8336,
+        -0.2585
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.3931,
+        0.0429,
+        0.033
+      ],
+      "transparency": 0.0
+    },
+    "Cone_8": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.0132,
+        0.9131,
+        -0.3206
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.243,
+        0.0264,
+        0.0264
+      ],
+      "transparency": 0.0
+    }
+  }
+}

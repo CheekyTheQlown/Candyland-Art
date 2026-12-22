@@ -1,0 +1,124 @@
+{
+  "model": "Pet_AppleCat",
+  "parts": {
+    "AppleCat_1": {
+      "color": "#2B1E24",
+      "doubleSided": false,
+      "material": "IP_2B1E24_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.1982,
+        -0.6456
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.5118,
+        0.2962,
+        0.1228
+      ],
+      "transparency": 0.0
+    },
+    "AppleCat_2": {
+      "color": "#E7C48F",
+      "doubleSided": false,
+      "material": "IP_E7C48F_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        2.0,
+        -0.1
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.1,
+        0.6,
+        0.1
+      ],
+      "transparency": 0.0
+    },
+    "AppleCat_3": {
+      "color": "#EB2D3C",
+      "doubleSided": false,
+      "material": "IP_EB2D3C_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.004,
+        0.06
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.2,
+        2.0079,
+        1.52
+      ],
+      "transparency": 0.0
+    },
+    "AppleCat_4": {
+      "color": "#FF9EC4",
+      "doubleSided": false,
+      "material": "IP_FF9EC4_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.1248,
+        -0.5699
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.7147,
+        0.078,
+        0.06
+      ],
+      "transparency": 0.0
+    },
+    "AppleCat_5": {
+      "color": "#FFDC6E",
+      "doubleSided": false,
+      "material": "IP_FFDC6E_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        1.7829,
+        -0.18
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.8259,
+        0.2597,
+        0.2
+      ],
+      "transparency": 0.0
+    },
+    "AppleCat_6": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.024,
+        1.3073,
+        -0.6801
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.4398,
+        0.048,
+        0.048
+      ],
+      "transparency": 0.0
+    },
+    "AppleCat_7": {
+      "color": "#FFFFFF",
+      "doubleSided": false,
+      "material": "IP_FFFFFF_SmoothPlastic_0",
+      "pos": [
+        0.3,
+        1.48,
+        -0.62
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.2749,
+        0.2143,
+        0.1
+      ],
+      "transparency": 0.0
+    }
+  }
+}
