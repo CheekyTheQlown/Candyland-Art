@@ -9,7 +9,7 @@
 #            ach_sticky (pawn sinking in molasses)
 #     row 2: ach_pictures (picture card), ach_full_week (calendar, 7 days), ach_shopper (shopping bag),
 #            ach_mg_first (game controller)
-#     row 3: ach_mg_fan (arcade joystick), ach_mg_master (trophy)
+#     row 3: ach_mg_fan (arcade joystick), ach_mg_master (trophy), ach_fair_tourist (candy ferris wheel, 2026-12-22)
 #   UI_Icons_Options (Icons/): 512 x 512, 256-px cells (UIAssets.OptionIcon): Music (two notes),
 #     Sound (speaker + waves), Shake (camera + shake marks), Motion (a bouncing candy button).
 
@@ -180,11 +180,33 @@ def a_mg_master(x, y):
                        (("poly", star_pts(cx, cy - 26, 34, 15)), "White", 85.0),
                        (("rr", cx - 56, cy - 72, 14, 64, 7), "White", 45.0)], border=B, outline=O)
 
+def a_fair_tourist(x, y):
+    # a candy ferris wheel on its stand, with four gumdrop gondolas
+    cx, cy = x + 128, y + 112
+    sticker("Wheel stand", [(("poly", [cx - 8, cy, cx + 8, cy, cx + 74, cy + 118, cx + 50, cy + 118]), "Choc"),
+                            (("poly", [cx - 8, cy, cx + 8, cy, cx - 50, cy + 118, cx - 74, cy + 118]), "Choc"),
+                            (("rr", cx - 96, cy + 110, 192, 22, 10), "Pink")], border=B, outline=O)
+    spokes = []
+    for i in range(8):
+        a = math.pi * i / 4
+        dx, dy = math.cos(a), math.sin(a)
+        px, py = -dy * 5, dx * 5
+        spokes.append((("poly", [cx + px, cy + py, cx - px, cy - py, cx - px + dx * 80, cy - py + dy * 80,
+                                 cx + px + dx * 80, cy + py + dy * 80]), "Icing"))
+    sticker("Wheel", [(("circ", cx, cy, 88), "Gold"), (("circ", cx, cy, 74), "#9FD8FF")] + spokes +
+            [(("circ", cx, cy, 18), "Pink"), (("circ", cx, cy, 8), "Icing"),
+             (("ell", cx - 66, cy - 74, 60, 16), "White", 55.0)], border=B, outline=O)
+    for i, (a, c) in enumerate([(-90, "Red"), (0, "Green"), (90, "Blue"), (180, "Purple")]):
+        r = math.radians(a)
+        gx, gy = cx + math.cos(r) * 88, cy + math.sin(r) * 88
+        sticker("Gondola %d" % (i + 1), [(("circ", gx, gy + 10, 22), c), (("rr", gx - 22, gy + 8, 44, 16, 6), c),
+                                         (("ell", gx - 12, gy - 4, 12, 8), "White", 60.0)], border=6, outline=6)
+
 def achievements_sheet():
     for i, f in enumerate([a_first_game, a_regular, a_veteran, a_first_win,
                            a_champion, a_legend, a_shortcuts, a_sticky,
                            a_pictures, a_full_week, a_shopper, a_mg_first,
-                           a_mg_fan, a_mg_master]):
+                           a_mg_fan, a_mg_master, a_fair_tourist]):
         x, y = cell(i)
         f(x, y)
 
