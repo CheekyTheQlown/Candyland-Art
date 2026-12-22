@@ -481,13 +481,35 @@ def pet_crown_unicorn(p):
             p.ball("#FFD24A", (0.36, 0.4, 0.1), (0.3 * s, y, 0.04))
 
 
+# THE VIP PET (2026-12-22, PenguinoDolphino: a VIP game pass "for people who want to support our studio. they can get a cool title,
+# name color, and pet"; picked the Royal Gummy Bear): a gold see-through gummy bear with a crown, a gold collar and a red cape.
+def pet_royal_gummy(p):
+    G = dict(rob="Glass", tr=0.15)
+    gold = "#FFB81C"
+    p.ball("#E8213B", (1.2, 0.3, 1.05), (0, 0.42, 0.8), rot=(-8, 0, 0))   # the cape (behind)
+    p.ball(gold, (1.0, 0.85, 1.0), (0, 0.05, 0.62), **G)
+    for s in (-1, 1):
+        p.ball(gold, (0.34, 0.42, 0.3), (0.28 * s, -0.2, 0.15), **G)
+        p.ball(gold, (0.28, 0.3, 0.46), (0.5 * s, -0.08, 0.72), rot=(0, 28 * s, 0), **G)
+        p.ball(gold, 0.38, (0.42 * s, 0.02, 1.95), **G)
+    p.ball(gold, 1.15, (0, -0.05, 1.45), **G)
+    p.ball("#FFFFFF", (0.3, 0.1, 0.36), (-0.3, -0.5, 1.7), rot=(0, 20, 0))  # shine
+    p.torus("#FFD24A", 0.36, 0.06, (0, 0.0, 0.98))                      # the collar
+    p.cone("#FFD24A", 0.28, 0.3, 0.2, (0, -0.05, 2.08))                  # the crown
+    for k in range(5):
+        a = 2 * math.pi * k / 5 + math.pi / 2
+        p.cone("#FFD24A", 0.07, 0.0, 0.18, (math.cos(a) * 0.26, -0.05 + math.sin(a) * 0.26, 2.26))
+    p.ball("#E8213B", 0.1, (0, -0.33, 2.09))
+    p.face((0, -0.05, 1.45), 0.575, up=0.12)
+
+
 PETS = [("CakeMole", pet_cake_mole), ("CandlePup", pet_candle_pup), ("MallowLamb", pet_mallow_lamb), ("ToastedChick", pet_toasted_chick),
         ("CocoaBat", pet_cocoa_bat), ("NuggetGolem", pet_nugget_golem), ("BeanBunny", pet_bean_bunny), ("CaboosePup", pet_caboose_pup),
         ("BubbleFish", pet_bubble_fish), ("FizzFrog", pet_fizz_frog), ("Wormling", pet_wormling), ("GingerPup", pet_ginger_pup),
         ("ScoopPup", pet_scoop_pup), ("BananaRocket", pet_banana_rocket), ("AppleCat", pet_apple_cat), ("TaxiGumball", pet_taxi_gumball),
         ("TaffyGull", pet_taffy_gull), ("JetPup", pet_jet_pup), ("LicoriceGhost", pet_licorice_ghost), ("CornBat", pet_corn_bat),
         ("DonutPup", pet_donut_pup), ("DonutBot", pet_donut_bot), ("ScotchCrab", pet_scotch_crab), ("TaffyTurtle", pet_taffy_turtle),
-        ("RoyalCorgi", pet_royal_corgi), ("CrownUnicorn", pet_crown_unicorn)]
+        ("RoyalCorgi", pet_royal_corgi), ("CrownUnicorn", pet_crown_unicorn), ("RoyalGummy", pet_royal_gummy)]
 
 
 def build_all(only=None):
