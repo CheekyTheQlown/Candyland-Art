@@ -21,7 +21,7 @@ SCALE = 0.5
 # is also bigger and reads from the board camera: tall oval eyes with a big and a small shine, a wider smile, round pink cheeks.
 from mathutils.bvhtree import BVHTree
 FACE = {"eye_x": 0.36, "eye": (0.28, 0.12, 0.4), "eye_up": 0.12, "shine": 0.11, "shine2": 0.055, "cheek_x": 0.66,
-        "cheek": (0.27, 0.07, 0.16), "cheek_up": -0.12, "smile_w": 0.22, "smile_up": -0.2, "smile_bend": 0.1, "smile_r": 0.045}
+        "cheek": (0.27, 0.07, 0.16), "cheek_up": -0.12, "smile_w": 0.22, "smile_up": -0.2, "smile_bend": 0.1, "smile_r": 0.06}  # (smile_r was 0.045, sunk 60% into the body: flickered against it; 2026-12-22)
 
 
 def _turn_to(n, upv):  # Euler degrees that turn a front-facing (-Y) shape to face along n, its top toward upv
@@ -71,7 +71,7 @@ def surface_face(self, c, r, look=(0, -1, 0), smile=1.0, cheeks=True, eye=1.0, u
     for i in range(13):
         t = -1 + 2 * i / 12
         q, m = hit(F["smile_w"] * t * smile, up + F["smile_up"] - 0.12 + F["smile_bend"] * t * t)
-        pts.append((q + m * F["smile_r"] * r * 0.4)[:])
+        pts.append((q + m * F["smile_r"] * r * 0.8)[:])  # mostly above the surface, no flicker
     self.tube(ink, pts, F["smile_r"] * r, rob=ink_rob)
 
 
@@ -118,7 +118,9 @@ def limbs(self, col, arm_z, k=1.0, arms=True, feet=True, feet_col=None):
 
 Pet.face = surface_face
 Pet.limbs = limbs
-LIMBS = {
+# 2026-12-22, PenguinoDolphino: "Remove hands and feet from all characters" (the Snowman and Gingerbread Pal, made
+# by the friend, keep theirs). limbs() stays for later; this table was the arms' color and height per piece.
+LIMBS_OFF = {
     "PartyCake": ("#FFF1DC", 0.5), "MallowStack": ("#FFFCF5", 0.9), "FarmerMallow": ("#FFFCF5", 1.15), "Truffle": ("#6E3C1E", 1.0),
     "BeanConductor": ("#FF6E96", 1.0), "SodaBottle": ("#78DC96", 0.8), "Geyser": ("#8CDCFF", 0.95), "PuddingCup": ("#D2E6FF", 0.75),
     "Cone": ("#E7B46A", 0.85, 0.85), "CandyApple": ("#EB2D3C", 0.8), "AppleTower": ("#FF8CAA", 0.5), "PilotTaffy": ("#FFAAC8", 0.95), "Astronaut": ("#FFFFFF", 1.05),
@@ -202,8 +204,7 @@ def piece_nugget_miner(p):
     p.cone("#5A3320", 0.72, 0.72, 0.06, (0, -0.04, 1.98))
     p.cone("#B9C3D2", 0.14, 0.14, 0.1, (0, -0.56, 2.15), rot=(90, 0, 0))
     p.ball("#FFF5A0", (0.22, 0.08, 0.22), (0, -0.62, 2.15), rob="Neon")
-    p.ball("#FFC846", (0.5, 0.42, 0.46), (0.68, -0.25, 0.95))
-    p.ball("#C8824A", (0.3, 0.3, 0.42), (-0.6, -0.1, 0.9))
+    p.ball("#FFC846", (0.5, 0.42, 0.46), (0.62, -0.32, 0.36))  # the nugget on the ground beside him (no arms since 2026-12-22)
     p.face((0, 0, 1.68), 0.55, up=0.0)
 
 
@@ -390,10 +391,7 @@ def piece_glaze_bot(p):
     p.box("#FF5A9A", (0.5, 0.06, 0.3), (0, -0.46, 0.7))
     p.ball("#BECDE1", (1.0, 0.9, 0.9), (0, 0, 1.55))
     p.box("#28282F", (0.7, 0.08, 0.45), (0, -0.4, 1.6))
-    for s in (-1, 1):
-        p.tube("#8C9BB4", [(0.55 * s, 0, 0.95), (0.8 * s, -0.2, 0.7)], 0.07)
-        p.cone("#8C9BB4", 0.12, 0.04, 0.25, (0.85 * s, -0.25, 0.55))
-    p.ball("#FF8CC3", (0.2, 0.2, 0.3), (0.85, -0.25, 0.32))
+    p.torus("#FF8CC3", 0.13, 0.07, (0.72, -0.3, 0.28))  # a little donut beside it (no arms since 2026-12-22)
     p.cone("#8C9BB4", 0.03, 0.03, 0.4, (0, 0, 2.15))
     p.ball("#FFD24A", 0.16, (0, 0, 2.38), rob="Neon")
     p.face((0, -0.02, 1.6), 0.47, up=0.05, cheeks=False, ink="#7FF5FF", ink_rob="Neon")
@@ -469,7 +467,29 @@ def piece_gumball(p):
     p.ball(TINT, 1.5, (0, 0, 0.98))
     p.ball("#FFFFFF", (0.3, 0.12, 0.2), (-0.36, -0.58, 1.38), rot=(0, 30, 0))
     p.face((0, 0, 0.98), 0.75, up=0.05)
-    p.limbs(TINT, 0.85, feet_col="#FFF1DC")
+
+
+# THE CANDY CLOWN (2026-12-22, PenguinoDolphino: "Joining studio community adds a circus clown theme title... a candy themed circus
+# clown character"; given for joining the community): a blue gumdrop jumpsuit with gold candy dots, a pink and white ruffle, a cream
+# face with a red gumball nose, puffs of cotton-candy hair and a striped cone hat with a pom-pom.
+def piece_candy_clown(p):
+    base(p, "#FFD24A")
+    p.cone("#3C8CFF", 0.72, 0.42, 1.05, (0, 0, 0.67))
+    for x, y, z in [(0.0, -0.6, 0.5), (-0.4, -0.38, 0.82), (0.42, -0.36, 0.42), (0.5, 0.25, 0.7), (-0.52, 0.2, 0.45)]:
+        p.ball("#FFD24A", 0.2, (x, y, z))
+    for k in range(10):
+        a = 2 * math.pi * k / 10
+        p.ball("#FF5AA0" if k % 2 == 0 else "#FFFFFF", 0.34, (math.cos(a) * 0.46, math.sin(a) * 0.46, 1.22))
+    p.ball("#FFF6F0", 1.06, (0, 0, 1.78))
+    for x, z, size, col in [(-0.55, 1.9, 0.5, "#FF8CC3"), (0.55, 1.9, 0.5, "#FF8CC3"), (-0.6, 1.62, 0.4, "#B784FF"),
+                            (0.6, 1.62, 0.4, "#B784FF"), (-0.45, 2.15, 0.36, "#6FC7FF"), (0.45, 2.15, 0.36, "#6FC7FF")]:
+        p.ball(col, size, (x, 0.12, z))
+    p.cone("#E8213B", 0.36, 0.02, 0.75, (0, 0.08, 2.58))
+    p.torus("#FFFFFF", 0.3, 0.05, (0, 0.08, 2.42))
+    p.torus("#FFFFFF", 0.17, 0.045, (0, 0.08, 2.68))
+    p.ball("#FFD24A", 0.22, (0, 0.08, 2.98))
+    p.face((0, 0, 1.78), 0.53, up=0.0)
+    p.ball("#E8213B", 0.22, (0, -0.53, 1.72))
 
 
 PIECES = [("PartyCake", piece_party_cake), ("CakeDigger", piece_cake_digger), ("MallowStack", piece_mallow_stack),
@@ -480,7 +500,7 @@ PIECES = [("PartyCake", piece_party_cake), ("CakeDigger", piece_cake_digger), ("
           ("PilotTaffy", piece_pilot_taffy), ("TaffyJet", piece_taffy_jet), ("Pumpkin", piece_pumpkin),
           ("GhostGumdrop", piece_ghost_gumdrop), ("DonutStack", piece_donut_stack), ("GlazeBot", piece_glaze_bot),
           ("Sandcastle", piece_sandcastle), ("BeachBall", piece_beach_ball), ("CupcakeKnight", piece_cupcake_knight),
-          ("SugarKing", piece_sugar_king), ("Gumball", piece_gumball)]
+          ("SugarKing", piece_sugar_king), ("Gumball", piece_gumball), ("CandyClown", piece_candy_clown)]
 
 
 def build_pieces():
@@ -492,9 +512,7 @@ def build_pieces():
     bpy.context.scene.collection.objects.link(root)
     for i, (key, fn) in enumerate(PIECES):
         p = Pet(key)
-        fn(p)
-        if key in LIMBS:
-            p.limbs(*LIMBS[key])
+        fn(p)  # (no arms / feet since 2026-12-22: see LIMBS_OFF)
         p.build(root, ((i % 13) * 2.4, 0, -(i // 13) * 2.4), prefix="Piece_", scale=SCALE)
     print("built", len(root.children), "pieces")
     return root

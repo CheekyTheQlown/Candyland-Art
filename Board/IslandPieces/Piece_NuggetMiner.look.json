@@ -7,14 +7,14 @@
       "material": "IP_2B1E24_SmoothPlastic_0",
       "pos": [
         -0.0,
-        0.8167,
-        -0.2607
+        0.8135,
+        -0.2653
       ],
       "roblox": "SmoothPlastic",
       "size": [
         0.2745,
-        0.157,
-        0.0384
+        0.1635,
+        0.0477
       ],
       "transparency": 0.0
     },
@@ -74,13 +74,13 @@
       "doubleSided": false,
       "material": "IP_C8824A_SmoothPlastic_0",
       "pos": [
-        0.05,
+        -0.0,
         0.6075,
         -0.0
       ],
       "roblox": "SmoothPlastic",
       "size": [
-        0.65,
+        0.55,
         1.015,
         0.55
       ],
@@ -108,9 +108,9 @@
       "doubleSided": false,
       "material": "IP_FFC846_SmoothPlastic_0",
       "pos": [
-        -0.34,
-        0.475,
-        -0.125
+        -0.31,
+        0.18,
+        -0.16
       ],
       "roblox": "SmoothPlastic",
       "size": [

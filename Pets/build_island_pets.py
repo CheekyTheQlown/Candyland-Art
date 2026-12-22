@@ -99,7 +99,8 @@ class Pet:
                           for k in range(seg)])
         for a, b in zip(rings, rings[1:]):
             for k in range(seg):
-                bm.faces.new((a[k], b[k], b[(k + 1) % seg], a[(k + 1) % seg]))
+                # wound so the faces point OUT (2026-12-22: was inside-out; Roblox draws one side, so tubes showed their inner wall)
+                bm.faces.new((a[k], a[(k + 1) % seg], b[(k + 1) % seg], b[k]))
         for p in (pts[0], pts[-1]):
             self.ball(col, 2 * r, p[:], **kw)
 
@@ -136,6 +137,7 @@ class Pet:
         for i, ((col, rob, tr), bm) in enumerate(sorted(self.groups.items(), key=lambda kv: kv[0])):
             me = bpy.data.meshes.new("%s_%d" % (self.key, i + 1))
             bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=1e-5)
+            bmesh.ops.recalc_face_normals(bm, faces=bm.faces)  # every face points out (Roblox draws one side only)
             if scale != 1.0:
                 bmesh.ops.scale(bm, vec=(scale, scale, scale), verts=bm.verts)
             bm.to_mesh(me)

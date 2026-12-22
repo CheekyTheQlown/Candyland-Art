@@ -7,14 +7,14 @@
       "material": "IP_2B1E24_SmoothPlastic_0",
       "pos": [
         -0.0,
-        0.6432,
-        -0.1788
+        0.6416,
+        -0.1835
       ],
       "roblox": "SmoothPlastic",
       "size": [
         0.2097,
-        0.1187,
-        0.0388
+        0.1218,
+        0.0483
       ],
       "transparency": 0.0
     },
@@ -53,23 +53,6 @@
       "transparency": 0.0
     },
     "Sandcastle_4": {
-      "color": "#C8AC72",
-      "doubleSided": false,
-      "material": "IP_C8AC72_SmoothPlastic_0",
-      "pos": [
-        0.0,
-        0.11,
-        -0.295
-      ],
-      "roblox": "SmoothPlastic",
-      "size": [
-        0.35,
-        0.085,
-        0.2
-      ],
-      "transparency": 0.0
-    },
-    "Sandcastle_5": {
       "color": "#E7B46A",
       "doubleSided": false,
       "material": "IP_E7B46A_SmoothPlastic_0",
@@ -86,7 +69,7 @@
       ],
       "transparency": 0.0
     },
-    "Sandcastle_6": {
+    "Sandcastle_5": {
       "color": "#F5D28C",
       "doubleSided": false,
       "material": "IP_F5D28C_SmoothPlastic_0",
@@ -97,13 +80,13 @@
       ],
       "roblox": "SmoothPlastic",
       "size": [
-        1.0703,
+        0.92,
         0.95,
         0.92
       ],
       "transparency": 0.0
     },
-    "Sandcastle_7": {
+    "Sandcastle_6": {
       "color": "#FF9EC4",
       "doubleSided": false,
       "material": "IP_FF9EC4_SmoothPlastic_0",
@@ -120,7 +103,7 @@
       ],
       "transparency": 0.0
     },
-    "Sandcastle_8": {
+    "Sandcastle_7": {
       "color": "#FFB0C8",
       "doubleSided": false,
       "material": "IP_FFB0C8_SmoothPlastic_0",
@@ -137,7 +120,7 @@
       ],
       "transparency": 0.0
     },
-    "Sandcastle_9": {
+    "Sandcastle_8": {
       "color": "#FFF6F0",
       "doubleSided": false,
       "material": "IP_FFF6F0_SmoothPlastic_0",

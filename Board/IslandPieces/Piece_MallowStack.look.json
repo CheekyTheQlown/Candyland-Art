@@ -7,35 +7,18 @@
       "material": "IP_2B1E24_SmoothPlastic_0",
       "pos": [
         -0.0,
-        0.5599,
-        -0.2717
+        0.5578,
+        -0.278
       ],
       "roblox": "SmoothPlastic",
       "size": [
         0.2796,
-        0.1582,
-        0.0518
+        0.1624,
+        0.0644
       ],
       "transparency": 0.0
     },
     "MallowStack_2": {
-      "color": "#D1CEC8",
-      "doubleSided": false,
-      "material": "IP_D1CEC8_SmoothPlastic_0",
-      "pos": [
-        0.0,
-        0.11,
-        -0.32
-      ],
-      "roblox": "SmoothPlastic",
-      "size": [
-        0.35,
-        0.085,
-        0.2
-      ],
-      "transparency": 0.0
-    },
-    "MallowStack_3": {
       "color": "#FF9EC4",
       "doubleSided": false,
       "material": "IP_FF9EC4_SmoothPlastic_0",
@@ -52,7 +35,7 @@
       ],
       "transparency": 0.0
     },
-    "MallowStack_4": {
+    "MallowStack_3": {
       "color": "#FFB0CF",
       "doubleSided": false,
       "material": "IP_FFB0CF_SmoothPlastic_0",
@@ -69,7 +52,7 @@
       ],
       "transparency": 0.0
     },
-    "MallowStack_5": {
+    "MallowStack_4": {
       "color": "#FFF6F0",
       "doubleSided": false,
       "material": "IP_FFF6F0_SmoothPlastic_0",
@@ -86,7 +69,7 @@
       ],
       "transparency": 0.0
     },
-    "MallowStack_6": {
+    "MallowStack_5": {
       "color": "#FFFCF5",
       "doubleSided": false,
       "material": "IP_FFFCF5_SmoothPlastic_0",

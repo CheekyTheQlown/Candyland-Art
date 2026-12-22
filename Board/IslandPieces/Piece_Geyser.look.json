@@ -7,14 +7,14 @@
       "material": "IP_2B1E24_SmoothPlastic_0",
       "pos": [
         -0.0,
-        0.5171,
-        -0.2178
+        0.5151,
+        -0.2231
       ],
       "roblox": "SmoothPlastic",
       "size": [
         0.2346,
-        0.1327,
-        0.0391
+        0.1366,
+        0.0496
       ],
       "transparency": 0.0
     },
@@ -36,23 +36,6 @@
       "transparency": 0.0
     },
     "Geyser_3": {
-      "color": "#72B4D1",
-      "doubleSided": false,
-      "material": "IP_72B4D1_SmoothPlastic_0",
-      "pos": [
-        0.0,
-        0.11,
-        -0.395
-      ],
-      "roblox": "SmoothPlastic",
-      "size": [
-        0.35,
-        0.085,
-        0.2
-      ],
-      "transparency": 0.0
-    },
-    "Geyser_4": {
       "color": "#8CDCFF",
       "doubleSided": false,
       "material": "IP_8CDCFF_SmoothPlastic_0",
@@ -63,13 +46,13 @@
       ],
       "roblox": "SmoothPlastic",
       "size": [
-        0.6628,
+        0.5,
         0.8,
         0.5
       ],
       "transparency": 0.0
     },
-    "Geyser_5": {
+    "Geyser_4": {
       "color": "#BEF0FF",
       "doubleSided": false,
       "material": "IP_BEF0FF_Glass_30",
@@ -86,7 +69,7 @@
       ],
       "transparency": 0.3
     },
-    "Geyser_6": {
+    "Geyser_5": {
       "color": "#FF9EC4",
       "doubleSided": false,
       "material": "IP_FF9EC4_SmoothPlastic_0",
@@ -103,7 +86,7 @@
       ],
       "transparency": 0.0
     },
-    "Geyser_7": {
+    "Geyser_6": {
       "color": "#FFF6F0",
       "doubleSided": false,
       "material": "IP_FFF6F0_SmoothPlastic_0",
@@ -120,7 +103,7 @@
       ],
       "transparency": 0.0
     },
-    "Geyser_8": {
+    "Geyser_7": {
       "color": "#FFFFFF",
       "doubleSided": false,
       "material": "IP_FFFFFF_SmoothPlastic_0",

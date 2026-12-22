@@ -7,35 +7,18 @@
       "material": "IP_2B1E24_SmoothPlastic_0",
       "pos": [
         -0.0,
-        0.4269,
-        -0.2717
+        0.4248,
+        -0.278
       ],
       "roblox": "SmoothPlastic",
       "size": [
         0.2796,
-        0.1582,
-        0.0518
+        0.1624,
+        0.0644
       ],
       "transparency": 0.0
     },
     "SodaBottle_2": {
-      "color": "#62B47A",
-      "doubleSided": false,
-      "material": "IP_62B47A_SmoothPlastic_0",
-      "pos": [
-        0.0,
-        0.11,
-        -0.295
-      ],
-      "roblox": "SmoothPlastic",
-      "size": [
-        0.35,
-        0.085,
-        0.2
-      ],
-      "transparency": 0.0
-    },
-    "SodaBottle_3": {
       "color": "#64C878",
       "doubleSided": false,
       "material": "IP_64C878_SmoothPlastic_0",
@@ -52,7 +35,7 @@
       ],
       "transparency": 0.0
     },
-    "SodaBottle_4": {
+    "SodaBottle_3": {
       "color": "#78DC96",
       "doubleSided": false,
       "material": "IP_78DC96_Glass_30",
@@ -69,24 +52,7 @@
       ],
       "transparency": 0.3
     },
-    "SodaBottle_5": {
-      "color": "#78DC96",
-      "doubleSided": false,
-      "material": "IP_78DC96_SmoothPlastic_0",
-      "pos": [
-        -0.0,
-        0.34,
-        -0.02
-      ],
-      "roblox": "SmoothPlastic",
-      "size": [
-        0.7759,
-        0.1839,
-        0.09
-      ],
-      "transparency": 0.0
-    },
-    "SodaBottle_6": {
+    "SodaBottle_4": {
       "color": "#E8213B",
       "doubleSided": false,
       "material": "IP_E8213B_SmoothPlastic_0",
@@ -103,7 +69,7 @@
       ],
       "transparency": 0.0
     },
-    "SodaBottle_7": {
+    "SodaBottle_5": {
       "color": "#FF9EC4",
       "doubleSided": false,
       "material": "IP_FF9EC4_SmoothPlastic_0",
@@ -120,7 +86,7 @@
       ],
       "transparency": 0.0
     },
-    "SodaBottle_8": {
+    "SodaBottle_6": {
       "color": "#FFF6F0",
       "doubleSided": false,
       "material": "IP_FFF6F0_SmoothPlastic_0",
@@ -137,7 +103,7 @@
       ],
       "transparency": 0.0
     },
-    "SodaBottle_9": {
+    "SodaBottle_7": {
       "color": "#FFFFFF",
       "doubleSided": false,
       "material": "IP_FFFFFF_SmoothPlastic_0",

@@ -24,14 +24,14 @@
       "material": "IP_7FF5FF_Neon_0",
       "pos": [
         -0.0,
-        0.7922,
-        -0.2242
+        0.79,
+        -0.2283
       ],
       "roblox": "Neon",
       "size": [
         0.235,
-        0.1332,
-        0.0282
+        0.1374,
+        0.0364
       ],
       "transparency": 0.0
     },
@@ -46,7 +46,7 @@
       ],
       "roblox": "SmoothPlastic",
       "size": [
-        0.97,
+        0.85,
         1.175,
         0.85
       ],
@@ -91,15 +91,15 @@
       "doubleSided": false,
       "material": "IP_FF8CC3_SmoothPlastic_0",
       "pos": [
-        -0.425,
-        0.16,
-        -0.125
+        -0.36,
+        0.14,
+        -0.15
       ],
       "roblox": "SmoothPlastic",
       "size": [
-        0.1,
-        0.15,
-        0.1
+        0.2,
+        0.0666,
+        0.2
       ],
       "transparency": 0.0
     },

@@ -7,14 +7,14 @@
       "material": "IP_2B1E24_SmoothPlastic_0",
       "pos": [
         0.0,
-        0.3859,
-        -0.3648
+        0.3815,
+        -0.3736
       ],
       "roblox": "SmoothPlastic",
       "size": [
         0.4143,
-        0.2364,
-        0.0772
+        0.2452,
+        0.0858
       ],
       "transparency": 0.0
     },
@@ -53,23 +53,6 @@
       "transparency": 0.0
     },
     "Pumpkin_4": {
-      "color": "#D17220",
-      "doubleSided": false,
-      "material": "IP_D17220_SmoothPlastic_0",
-      "pos": [
-        0.0,
-        0.11,
-        -0.2668
-      ],
-      "roblox": "SmoothPlastic",
-      "size": [
-        0.35,
-        0.085,
-        0.2
-      ],
-      "transparency": 0.0
-    },
-    "Pumpkin_5": {
       "color": "#FF8C28",
       "doubleSided": false,
       "material": "IP_FF8C28_SmoothPlastic_0",
@@ -80,13 +63,13 @@
       ],
       "roblox": "SmoothPlastic",
       "size": [
-        1.0153,
+        0.805,
         0.625,
         0.7541
       ],
       "transparency": 0.0
     },
-    "Pumpkin_6": {
+    "Pumpkin_5": {
       "color": "#FF9EC4",
       "doubleSided": false,
       "material": "IP_FF9EC4_SmoothPlastic_0",
@@ -103,7 +86,7 @@
       ],
       "transparency": 0.0
     },
-    "Pumpkin_7": {
+    "Pumpkin_6": {
       "color": "#FFF6F0",
       "doubleSided": false,
       "material": "IP_FFF6F0_SmoothPlastic_0",

@@ -7,31 +7,14 @@
       "material": "IP_2B1E24_SmoothPlastic_0",
       "pos": [
         -0.0,
-        0.2494,
-        -0.2806
+        0.2471,
+        -0.2852
       ],
       "roblox": "SmoothPlastic",
       "size": [
         0.31,
-        0.1752,
-        0.0372
-      ],
-      "transparency": 0.0
-    },
-    "AppleTower_10": {
-      "color": "#FFF6F0",
-      "doubleSided": false,
-      "material": "IP_FFF6F0_SmoothPlastic_0",
-      "pos": [
-        -0.0043,
-        0.2824,
-        -0.2955
-      ],
-      "roblox": "SmoothPlastic",
-      "size": [
-        0.2798,
-        0.0752,
-        0.0341
+        0.1798,
+        0.0465
       ],
       "transparency": 0.0
     },
@@ -70,23 +53,6 @@
       "transparency": 0.0
     },
     "AppleTower_4": {
-      "color": "#D1728B",
-      "doubleSided": false,
-      "material": "IP_D1728B_SmoothPlastic_0",
-      "pos": [
-        0.0,
-        0.11,
-        -0.295
-      ],
-      "roblox": "SmoothPlastic",
-      "size": [
-        0.35,
-        0.085,
-        0.2
-      ],
-      "transparency": 0.0
-    },
-    "AppleTower_5": {
       "color": "#E7C48F",
       "doubleSided": false,
       "material": "IP_E7C48F_SmoothPlastic_0",
@@ -103,7 +69,7 @@
       ],
       "transparency": 0.0
     },
-    "AppleTower_6": {
+    "AppleTower_5": {
       "color": "#EB2D3C",
       "doubleSided": false,
       "material": "IP_EB2D3C_SmoothPlastic_0",
@@ -120,7 +86,7 @@
       ],
       "transparency": 0.0
     },
-    "AppleTower_7": {
+    "AppleTower_6": {
       "color": "#FF8CAA",
       "doubleSided": false,
       "material": "IP_FF8CAA_SmoothPlastic_0",
@@ -131,13 +97,13 @@
       ],
       "roblox": "SmoothPlastic",
       "size": [
-        0.7659,
+        0.55,
         1.125,
         0.55
       ],
       "transparency": 0.0
     },
-    "AppleTower_8": {
+    "AppleTower_7": {
       "color": "#FF9EC4",
       "doubleSided": false,
       "material": "IP_FF9EC4_SmoothPlastic_0",
@@ -154,7 +120,7 @@
       ],
       "transparency": 0.0
     },
-    "AppleTower_9": {
+    "AppleTower_8": {
       "color": "#FFB4C8",
       "doubleSided": false,
       "material": "IP_FFB4C8_SmoothPlastic_0",
@@ -168,6 +134,23 @@
         0.45,
         0.375,
         0.45
+      ],
+      "transparency": 0.0
+    },
+    "AppleTower_9": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.0043,
+        0.2824,
+        -0.2955
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.2798,
+        0.0752,
+        0.0341
       ],
       "transparency": 0.0
     }

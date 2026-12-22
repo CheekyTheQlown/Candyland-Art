@@ -7,35 +7,18 @@
       "material": "IP_2B1E24_SmoothPlastic_0",
       "pos": [
         -0.0,
-        0.4982,
-        -0.2764
+        0.497,
+        -0.2837
       ],
       "roblox": "SmoothPlastic",
       "size": [
         0.3245,
-        0.1842,
-        0.1028
+        0.1866,
+        0.1173
       ],
       "transparency": 0.0
     },
     "GhostGumdrop_2": {
-      "color": "#936AD1",
-      "doubleSided": false,
-      "material": "IP_936AD1_SmoothPlastic_0",
-      "pos": [
-        0.0,
-        0.11,
-        -0.3998
-      ],
-      "roblox": "SmoothPlastic",
-      "size": [
-        0.35,
-        0.085,
-        0.2
-      ],
-      "transparency": 0.0
-    },
-    "GhostGumdrop_3": {
       "color": "#9A5ADC",
       "doubleSided": false,
       "material": "IP_9A5ADC_SmoothPlastic_0",
@@ -52,7 +35,7 @@
       ],
       "transparency": 0.0
     },
-    "GhostGumdrop_4": {
+    "GhostGumdrop_3": {
       "color": "#B482FF",
       "doubleSided": false,
       "material": "IP_B482FF_Glass_35",
@@ -69,24 +52,7 @@
       ],
       "transparency": 0.35
     },
-    "GhostGumdrop_5": {
-      "color": "#B482FF",
-      "doubleSided": false,
-      "material": "IP_B482FF_SmoothPlastic_0",
-      "pos": [
-        -0.0,
-        0.34,
-        -0.02
-      ],
-      "roblox": "SmoothPlastic",
-      "size": [
-        0.8409,
-        0.1839,
-        0.09
-      ],
-      "transparency": 0.0
-    },
-    "GhostGumdrop_6": {
+    "GhostGumdrop_4": {
       "color": "#DCC8FF",
       "doubleSided": false,
       "material": "IP_DCC8FF_Neon_0",
@@ -103,7 +69,7 @@
       ],
       "transparency": 0.0
     },
-    "GhostGumdrop_7": {
+    "GhostGumdrop_5": {
       "color": "#FF9EC4",
       "doubleSided": false,
       "material": "IP_FF9EC4_SmoothPlastic_0",
@@ -120,7 +86,7 @@
       ],
       "transparency": 0.0
     },
-    "GhostGumdrop_8": {
+    "GhostGumdrop_6": {
       "color": "#FFF6F0",
       "doubleSided": false,
       "material": "IP_FFF6F0_SmoothPlastic_0",
@@ -137,7 +103,7 @@
       ],
       "transparency": 0.0
     },
-    "GhostGumdrop_9": {
+    "GhostGumdrop_7": {
       "color": "#FFFFFF",
       "doubleSided": false,
       "material": "IP_FFFFFF_SmoothPlastic_0",

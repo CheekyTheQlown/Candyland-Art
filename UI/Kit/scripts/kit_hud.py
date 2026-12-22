@@ -2,7 +2,7 @@
 # Needs gimp_ui_kit.py loaded, and kit_howto.py's part above "build everything" (save, asset, cell).
 #   UI_Icons_HUD (Icons/): 1024 x 1024, 256-px cells (names in UIAssets.HudIcon):
 #     row 0: the 2 x 2 menu buttons (hard candy + sticker): Unlocks (pink gift), Achievements (gold
-#            cupcake), View (blue eye), Options (purple cookie gear)
+#            cupcake), View (blue eye), Options (purple: a candy machine gear, 2026-12-22)
 #     row 1: Lollipop, Star, TurnArrow (mint, points left), Badge (gold coin, the number goes on top)
 #     row 2: Gumball (the machine, for the big action), Sparkle (white: tint it), Home (back to the
 #            lobby), Lock
@@ -48,18 +48,30 @@ CUPCAKE = [
     (("circ", -2, -44, 3), "White"),
 ]
 def gear_shapes():
-    teeth = []
-    for i in range(8):
+    """Options: a machine gear made of hard candy (2026-12-22, PenguinoDolphino: the cookie didn't read as
+    options; "more industrial but keeping the candy theme"): 8 square teeth, a peppermint swirl, a bolt hole."""
+    out = []
+    for i in range(8):  # the teeth: trapezoids, wide at the rim
         a = i * math.pi / 4
-        teeth.append((("circ", math.cos(a) * 28, math.sin(a) * 28, 10), "Cookie"))
-    return teeth + [
-        (("circ", 0, 0, 29), "Cookie"),
-        (("circ", 0, 0, 10), "#7443A7"),
-        (("circ", -16, -8, 4), "Choc"),
-        (("circ", 14, 12, 4), "Choc"),
-        (("circ", 8, -18, 3), "Choc"),
-        (("circ", -10, 18, 3), "Choc"),
+        c, s_ = math.cos(a), math.sin(a)
+        pts = []
+        for r, half in ((22, 9.5), (40, 7.0), (40, -7.0), (22, -9.5)):
+            pts += [c * r - s_ * half, s_ * r + c * half]
+        out.append((("poly", pts), "#E9E4F2"))
+    out.append((("circ", 0, 0, 31), "#E9E4F2"))             # the gear's body (white sugar)
+    for i in range(0, 16, 2):                                # peppermint: 8 thin red wedges
+        a0, a1 = i * math.pi / 8, (i + 1) * math.pi / 8
+        pts = [0, 0]
+        for k in range(5):
+            a = a0 + (a1 - a0) * k / 4
+            pts += [math.cos(a) * 25, math.sin(a) * 25]
+        out.append((("poly", pts), "Red"))
+    out += [
+        (("circ", 0, 0, 12), "#BFB6D3"),                     # the hub
+        (("circ", 0, 0, 7), "#5B2E8C"),                      # the bolt hole
+        (("ell", -24, -30, 22, 11), "White", 70.0),          # shine
     ]
+    return out
 EYE = [
     (("ell", -34, -20, 68, 40), "Icing"),
     (("circ", 0, 0, 15), "#3C78EB"),
@@ -94,7 +106,7 @@ def hud_sheet():
     x, y = cell(0); hud_button("Button Unlocks", x, y, "Pink", GIFT)
     x, y = cell(1); hud_button("Button Achievements", x, y, "Gold", CUPCAKE, dy=-4)
     x, y = cell(2); hud_button("Button View", x, y, "Blue", EYE, k=2.2)
-    x, y = cell(3); hud_button("Button Options", x, y, "Purple", gear_shapes(), k=2.1)
+    x, y = cell(3); hud_button("Button Options", x, y, "Purple", gear_shapes(), k=1.95, dy=-8)
     x, y = cell(4); sticker("Lollipop", scaled(LOLLIPOP, 2.9, x + 128, y + 95), border=14, outline=9)
     x, y = cell(5)
     sticker("Star", [(("poly", star_pts(x + 128, y + 134, 112, 50)), "Gold"),

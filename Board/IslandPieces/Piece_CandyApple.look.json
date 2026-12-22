@@ -7,14 +7,14 @@
       "material": "IP_2B1E24_SmoothPlastic_0",
       "pos": [
         0.0,
-        0.4467,
-        -0.353
+        0.442,
+        -0.3613
       ],
       "roblox": "SmoothPlastic",
       "size": [
         0.3794,
-        0.2172,
-        0.0558
+        0.2265,
+        0.0723
       ],
       "transparency": 0.0
     },
@@ -36,23 +36,6 @@
       "transparency": 0.0
     },
     "CandyApple_3": {
-      "color": "#C02431",
-      "doubleSided": false,
-      "material": "IP_C02431_SmoothPlastic_0",
-      "pos": [
-        0.0,
-        0.11,
-        -0.1673
-      ],
-      "roblox": "SmoothPlastic",
-      "size": [
-        0.35,
-        0.085,
-        0.2
-      ],
-      "transparency": 0.0
-    },
-    "CandyApple_4": {
       "color": "#E7C48F",
       "doubleSided": false,
       "material": "IP_E7C48F_SmoothPlastic_0",
@@ -69,7 +52,7 @@
       ],
       "transparency": 0.0
     },
-    "CandyApple_5": {
+    "CandyApple_4": {
       "color": "#EB2D3C",
       "doubleSided": false,
       "material": "IP_EB2D3C_SmoothPlastic_0",
@@ -80,13 +63,13 @@
       ],
       "roblox": "SmoothPlastic",
       "size": [
-        0.9528,
+        0.75,
         0.7275,
         0.75
       ],
       "transparency": 0.0
     },
-    "CandyApple_6": {
+    "CandyApple_5": {
       "color": "#FF9EC4",
       "doubleSided": false,
       "material": "IP_FF9EC4_SmoothPlastic_0",
@@ -103,7 +86,7 @@
       ],
       "transparency": 0.0
     },
-    "CandyApple_7": {
+    "CandyApple_6": {
       "color": "#FFDC6E",
       "doubleSided": false,
       "material": "IP_FFDC6E_SmoothPlastic_0",
@@ -120,7 +103,7 @@
       ],
       "transparency": 0.0
     },
-    "CandyApple_8": {
+    "CandyApple_7": {
       "color": "#FFF6F0",
       "doubleSided": false,
       "material": "IP_FFF6F0_SmoothPlastic_0",
@@ -137,7 +120,7 @@
       ],
       "transparency": 0.0
     },
-    "CandyApple_9": {
+    "CandyApple_8": {
       "color": "#FFFFFF",
       "doubleSided": false,
       "material": "IP_FFFFFF_SmoothPlastic_0",

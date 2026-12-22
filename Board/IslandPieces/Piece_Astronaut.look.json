@@ -18,37 +18,20 @@
       ],
       "transparency": 0.1
     },
-    "Astronaut_10": {
-      "color": "#FFFFFF",
-      "doubleSided": false,
-      "material": "IP_FFFFFF_SmoothPlastic_0",
-      "pos": [
-        -0.0,
-        0.675,
-        -0.0
-      ],
-      "roblox": "SmoothPlastic",
-      "size": [
-        0.685,
-        1.15,
-        0.6
-      ],
-      "transparency": 0.0
-    },
     "Astronaut_2": {
       "color": "#7FF5FF",
       "doubleSided": false,
       "material": "IP_7FF5FF_Neon_0",
       "pos": [
         -0.0,
-        0.9318,
-        -0.3185
+        0.929,
+        -0.3213
       ],
       "roblox": "Neon",
       "size": [
         0.2104,
-        0.1197,
-        0.0297
+        0.1252,
+        0.0299
       ],
       "transparency": 0.0
     },
@@ -87,23 +70,6 @@
       "transparency": 0.0
     },
     "Astronaut_5": {
-      "color": "#D1D1D1",
-      "doubleSided": false,
-      "material": "IP_D1D1D1_SmoothPlastic_0",
-      "pos": [
-        0.0,
-        0.11,
-        -0.1946
-      ],
-      "roblox": "SmoothPlastic",
-      "size": [
-        0.35,
-        0.085,
-        0.2
-      ],
-      "transparency": 0.0
-    },
-    "Astronaut_6": {
       "color": "#E8213B",
       "doubleSided": false,
       "material": "IP_E8213B_Neon_0",
@@ -120,7 +86,7 @@
       ],
       "transparency": 0.0
     },
-    "Astronaut_7": {
+    "Astronaut_6": {
       "color": "#E8213B",
       "doubleSided": false,
       "material": "IP_E8213B_SmoothPlastic_0",
@@ -137,7 +103,7 @@
       ],
       "transparency": 0.0
     },
-    "Astronaut_8": {
+    "Astronaut_7": {
       "color": "#FFE65A",
       "doubleSided": false,
       "material": "IP_FFE65A_SmoothPlastic_0",
@@ -154,7 +120,7 @@
       ],
       "transparency": 0.0
     },
-    "Astronaut_9": {
+    "Astronaut_8": {
       "color": "#FFF6F0",
       "doubleSided": false,
       "material": "IP_FFF6F0_SmoothPlastic_0",
@@ -168,6 +134,23 @@
         0.1974,
         0.0532,
         0.0271
+      ],
+      "transparency": 0.0
+    },
+    "Astronaut_9": {
+      "color": "#FFFFFF",
+      "doubleSided": false,
+      "material": "IP_FFFFFF_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.675,
+        -0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.6,
+        1.15,
+        0.6
       ],
       "transparency": 0.0
     }

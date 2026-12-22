@@ -7,35 +7,18 @@
       "material": "IP_2B1E24_SmoothPlastic_0",
       "pos": [
         -0.0,
-        0.3919,
-        -0.3312
+        0.3849,
+        -0.3317
       ],
       "roblox": "SmoothPlastic",
       "size": [
         0.3592,
-        0.2071,
-        0.1037
+        0.2213,
+        0.1027
       ],
       "transparency": 0.0
     },
     "DonutStack_10": {
-      "color": "#FFD24A",
-      "doubleSided": false,
-      "material": "IP_FFD24A_SmoothPlastic_0",
-      "pos": [
-        -0.0287,
-        0.79,
-        -0.0454
-      ],
-      "roblox": "SmoothPlastic",
-      "size": [
-        0.5046,
-        0.02,
-        0.4476
-      ],
-      "transparency": 0.0
-    },
-    "DonutStack_11": {
       "color": "#FFF1DC",
       "doubleSided": false,
       "material": "IP_FFF1DC_SmoothPlastic_0",
@@ -52,7 +35,7 @@
       ],
       "transparency": 0.0
     },
-    "DonutStack_12": {
+    "DonutStack_11": {
       "color": "#FFF6F0",
       "doubleSided": false,
       "material": "IP_FFF6F0_SmoothPlastic_0",
@@ -121,23 +104,6 @@
       "transparency": 0.0
     },
     "DonutStack_5": {
-      "color": "#B48352",
-      "doubleSided": false,
-      "material": "IP_B48352_SmoothPlastic_0",
-      "pos": [
-        0.0,
-        0.11,
-        -0.3819
-      ],
-      "roblox": "SmoothPlastic",
-      "size": [
-        0.35,
-        0.085,
-        0.2
-      ],
-      "transparency": 0.0
-    },
-    "DonutStack_6": {
       "color": "#DCA064",
       "doubleSided": false,
       "material": "IP_DCA064_SmoothPlastic_0",
@@ -148,13 +114,13 @@
       ],
       "roblox": "SmoothPlastic",
       "size": [
-        0.9234,
+        0.85,
         0.7986,
         0.85
       ],
       "transparency": 0.0
     },
-    "DonutStack_7": {
+    "DonutStack_6": {
       "color": "#E8213B",
       "doubleSided": false,
       "material": "IP_E8213B_SmoothPlastic_0",
@@ -171,7 +137,7 @@
       ],
       "transparency": 0.0
     },
-    "DonutStack_8": {
+    "DonutStack_7": {
       "color": "#FF8CC3",
       "doubleSided": false,
       "material": "IP_FF8CC3_SmoothPlastic_0",
@@ -188,7 +154,7 @@
       ],
       "transparency": 0.0
     },
-    "DonutStack_9": {
+    "DonutStack_8": {
       "color": "#FF9EC4",
       "doubleSided": false,
       "material": "IP_FF9EC4_SmoothPlastic_0",
@@ -202,6 +168,23 @@
         0.5512,
         0.0396,
         0.0798
+      ],
+      "transparency": 0.0
+    },
+    "DonutStack_9": {
+      "color": "#FFD24A",
+      "doubleSided": false,
+      "material": "IP_FFD24A_SmoothPlastic_0",
+      "pos": [
+        -0.0287,
+        0.79,
+        -0.0454
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.5046,
+        0.02,
+        0.4476
       ],
       "transparency": 0.0
     }
