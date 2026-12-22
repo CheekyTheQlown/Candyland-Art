@@ -6,15 +6,15 @@
       "doubleSided": false,
       "material": "IP_2B1E24_SmoothPlastic_0",
       "pos": [
-        -0.0,
-        0.4468,
-        -0.3464
+        0.0,
+        0.4467,
+        -0.353
       ],
       "roblox": "SmoothPlastic",
       "size": [
-        0.3254,
-        0.1636,
-        0.076
+        0.3794,
+        0.2172,
+        0.0558
       ],
       "transparency": 0.0
     },
@@ -36,6 +36,23 @@
       "transparency": 0.0
     },
     "CandyApple_3": {
+      "color": "#C02431",
+      "doubleSided": false,
+      "material": "IP_C02431_SmoothPlastic_0",
+      "pos": [
+        0.0,
+        0.11,
+        -0.1673
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.35,
+        0.085,
+        0.2
+      ],
+      "transparency": 0.0
+    },
+    "CandyApple_4": {
       "color": "#E7C48F",
       "doubleSided": false,
       "material": "IP_E7C48F_SmoothPlastic_0",
@@ -52,7 +69,7 @@
       ],
       "transparency": 0.0
     },
-    "CandyApple_4": {
+    "CandyApple_5": {
       "color": "#EB2D3C",
       "doubleSided": false,
       "material": "IP_EB2D3C_SmoothPlastic_0",
@@ -63,30 +80,30 @@
       ],
       "roblox": "SmoothPlastic",
       "size": [
-        0.75,
+        0.9528,
         0.7275,
         0.75
       ],
       "transparency": 0.0
     },
-    "CandyApple_5": {
+    "CandyApple_6": {
       "color": "#FF9EC4",
       "doubleSided": false,
       "material": "IP_FF9EC4_SmoothPlastic_0",
       "pos": [
         -0.0,
-        0.4124,
-        -0.2976
+        0.3861,
+        -0.2688
       ],
       "roblox": "SmoothPlastic",
       "size": [
-        0.4526,
-        0.0494,
-        0.038
+        0.5873,
+        0.0576,
+        0.0661
       ],
       "transparency": 0.0
     },
-    "CandyApple_6": {
+    "CandyApple_7": {
       "color": "#FFDC6E",
       "doubleSided": false,
       "material": "IP_FFDC6E_SmoothPlastic_0",
@@ -103,24 +120,24 @@
       ],
       "transparency": 0.0
     },
-    "CandyApple_7": {
+    "CandyApple_8": {
       "color": "#FFF6F0",
       "doubleSided": false,
       "material": "IP_FFF6F0_SmoothPlastic_0",
       "pos": [
-        -0.0152,
-        0.5039,
-        -0.3692
+        -0.0052,
+        0.488,
+        -0.3637
       ],
       "roblox": "SmoothPlastic",
       "size": [
-        0.2798,
-        0.0304,
-        0.0304
+        0.3665,
+        0.0976,
+        0.0586
       ],
       "transparency": 0.0
     },
-    "CandyApple_8": {
+    "CandyApple_9": {
       "color": "#FFFFFF",
       "doubleSided": false,
       "material": "IP_FFFFFF_SmoothPlastic_0",

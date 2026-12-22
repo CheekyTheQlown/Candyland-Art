@@ -14,6 +14,118 @@ exec(open(r"C:/Users/Thursday/Documents/Projects/Candyland-Art/Pets/build_island
 PETS_LIBRARY_ONLY = False
 SCALE = 0.5
 
+# FACES ON THE SURFACE (2026-12-22, PenguinoDolphino: "The faces on the characters are either too far away or hiding inside the
+# mesh. You may add more shapes..."). The pets' face() puts the features on a sphere of radius r round c: on a cylinder that sphere
+# curves inward (the face sinks inside), on a squashed body it floats off. Here every eye, shine, cheek and smile point is placed by a
+# ray fired from in front at the body built so far (see-through parts skipped), and turned to face along the surface there. The face
+# is also bigger and reads from the board camera: tall oval eyes with a big and a small shine, a wider smile, round pink cheeks.
+from mathutils.bvhtree import BVHTree
+FACE = {"eye_x": 0.36, "eye": (0.28, 0.12, 0.4), "eye_up": 0.12, "shine": 0.11, "shine2": 0.055, "cheek_x": 0.66,
+        "cheek": (0.27, 0.07, 0.16), "cheek_up": -0.12, "smile_w": 0.22, "smile_up": -0.2, "smile_bend": 0.1, "smile_r": 0.045}
+
+
+def _turn_to(n, upv):  # Euler degrees that turn a front-facing (-Y) shape to face along n, its top toward upv
+    y = -n.normalized()
+    z = (upv - y * upv.dot(y)).normalized()
+    x = y.cross(z)
+    m = Matrix((x, y, z)).transposed()
+    return tuple(math.degrees(a) for a in m.to_euler())
+
+
+def surface_face(self, c, r, look=(0, -1, 0), smile=1.0, cheeks=True, eye=1.0, up=0.12, ink=None, ink_rob="SmoothPlastic"):
+    ink = ink or DARK  # (ink: eyes + smile color; a robot's screen gets glowing light ones)
+    c, f = Vector(c), Vector(look).normalized()
+    side = f.cross(Vector((0, 0, 1))).normalized() * -1
+    upv = side.cross(f).normalized() * -1
+    trees = []
+    for (col, rob, tr), bm in self.groups.items():
+        if tr <= 0.5:  # (light glass is the body; the Astronaut's clear helmet is not)
+            bm.normal_update()
+            trees.append(BVHTree.FromBMesh(bm))
+    def hit(x, z):  # the body's surface in front of face point (x, z) (units of r): point and outward normal
+        aim = c + side * x * r + upv * z * r
+        best = None
+        for t in trees:
+            h = t.ray_cast(aim + f * 5.0, -f, 10.0)
+            if h[0] is not None and (best is None or h[3] < best[3]):
+                best = h
+        if best is None:  # (no body there: the old sphere spot)
+            d = (f + side * x + upv * z).normalized()
+            return c + d * r, d
+        n = best[1].normalized()
+        if n.dot(f) < 0:
+            n = -n
+        return best[0], n
+    F = FACE
+    for sgn in (-1, 1):
+        p, n = hit(F["eye_x"] * sgn, up + F["eye_up"] - 0.12)
+        size = tuple(v * r * eye for v in F["eye"])
+        self.ball(ink, size, (p + n * size[1] * 0.15)[:], rot=_turn_to(n, upv), rob=ink_rob)
+        for k, (dx, dz, sz) in enumerate(((0.05, 0.09, F["shine"]), (-0.05, -0.07, F["shine2"]))):
+            q, m = hit(F["eye_x"] * sgn + dx * eye, up + F["eye_up"] - 0.12 + dz * eye)
+            self.ball(WHITE, sz * r * eye, (q + m * size[1] * 0.55)[:])
+        if cheeks:
+            q, m = hit(F["cheek_x"] * sgn, up + F["cheek_up"] - 0.12)
+            self.ball(CHEEK, tuple(v * r for v in F["cheek"]), (q + m * F["cheek"][1] * r * 0.2)[:], rot=_turn_to(m, upv))
+    pts = []
+    for i in range(13):
+        t = -1 + 2 * i / 12
+        q, m = hit(F["smile_w"] * t * smile, up + F["smile_up"] - 0.12 + F["smile_bend"] * t * t)
+        pts.append((q + m * F["smile_r"] * r * 0.4)[:])
+    self.tube(ink, pts, F["smile_r"] * r, rob=ink_rob)
+
+
+
+def _trees(self):
+    out = []
+    for (col, rob, tr), bm in self.groups.items():
+        if tr <= 0.5:
+            bm.normal_update()
+            out.append(BVHTree.FromBMesh(bm))
+    return out
+
+
+def _ray(trees, origin, direction):
+    best = None
+    for t in trees:
+        h = t.ray_cast(Vector(origin), Vector(direction), 20.0)
+        if h[0] is not None and (best is None or h[3] < best[3]):
+            best = h
+    return best
+
+
+def _darker(hexc, k=0.82):
+    h = hexc.lstrip("#")
+    return "#" + "".join("%02X" % int(int(h[i:i + 2], 16) * k) for i in (0, 2, 4))
+
+
+# ARMS AND FEET for the characters that are only a body ("add more shapes to the mesh to increase their look"): two little arms
+# hanging from the body's sides at height arm_z (found by rays from the left and right), and two feet peeking out in front of the
+# body on the base (a ray from the front finds where the body's front is). Built after the face. LIMBS: key -> (color, arm_z, size)
+def limbs(self, col, arm_z, k=1.0, arms=True, feet=True, feet_col=None):
+    trees = _trees(self)
+    if arms:
+        for sgn in (-1, 1):
+            h = _ray(trees, (sgn * 6.0, 0, arm_z), (-sgn, 0, 0))
+            x = h[0].x if h else sgn * 0.5
+            self.ball(col, (0.2 * k, 0.18 * k, 0.44 * k), (x + sgn * 0.06 * k, -0.04, arm_z - 0.12 * k), rot=(0, -sgn * 38, 0))
+    if feet:
+        h = _ray(trees, (0, -6.0, 0.3), (0, 1, 0))
+        y = h[0].y if h else -0.4
+        for sgn in (-1, 1):
+            self.ball(feet_col or _darker(col), (0.3 * k, 0.4 * k, 0.17 * k), (sgn * 0.2 * k, y - 0.04, 0.22))
+
+
+Pet.face = surface_face
+Pet.limbs = limbs
+LIMBS = {
+    "PartyCake": ("#FFF1DC", 0.5), "MallowStack": ("#FFFCF5", 0.9), "FarmerMallow": ("#FFFCF5", 1.15), "Truffle": ("#6E3C1E", 1.0),
+    "BeanConductor": ("#FF6E96", 1.0), "SodaBottle": ("#78DC96", 0.8), "Geyser": ("#8CDCFF", 0.95), "PuddingCup": ("#D2E6FF", 0.75),
+    "Cone": ("#E7B46A", 0.85, 0.85), "CandyApple": ("#EB2D3C", 0.8), "AppleTower": ("#FF8CAA", 0.5), "PilotTaffy": ("#FFAAC8", 0.95), "Astronaut": ("#FFFFFF", 1.05),
+    "GhostGumdrop": ("#B482FF", 0.8), "DonutStack": ("#DCA064", 0.75), "Sandcastle": ("#F5D28C", 0.45), "BeachBall": ("#FFFFFF", 0.8),
+    "Pumpkin": ("#FF8C28", 0.7),
+}
+
 
 def base(p, col, r=0.78):
     p.cone(col, r, r, 0.14, (0, 0, 0.07))
@@ -98,7 +210,7 @@ def piece_nugget_miner(p):
 def piece_bean_conductor(p):
     base(p, "#FF6E96")
     p.ball("#FF6E96", (1.2, 1.1, 2.0), (0, 0, 1.1), rob="Glass", tr=0.15)
-    p.ball("#FFFFFF", (0.3, 0.1, 0.5), (-0.3, -0.5, 1.45), rot=(0, 20, 0))
+    p.ball("#FFFFFF", (0.22, 0.1, 0.36), (-0.36, -0.44, 1.8), rot=(0, 20, 0))
     p.cone("#285AB4", 0.5, 0.46, 0.34, (0, 0, 2.15))
     p.cone("#FFD24A", 0.51, 0.51, 0.08, (0, 0, 2.02))
     p.ball("#285AB4", (0.8, 0.5, 0.1), (0, -0.35, 2.0), rot=(-10, 0, 0))
@@ -176,14 +288,18 @@ def piece_cone(p):
     p.face((0, 0, 1.75), 0.66, up=0.05)
 
 
-def piece_astronaut(p):
+def piece_astronaut(p):  # (2026-12-22: a white helmet with a dark visor and a glowing face; was a face behind clear glass)
     base(p, "#B9C3D2")
-    p.ball("#FFE65A", (0.95, 0.95, 2.2), (0, 0, 1.25))
-    p.ball("#FFFFFF", (1.0, 1.0, 0.7), (0, 0, 0.6))
-    p.ball("#BDF0FF", 1.25, (0, 0, 1.95), rob="Glass", tr=0.6)
-    p.torus("#B9C3D2", 0.52, 0.08, (0, 0, 1.45))
+    p.ball("#FFE65A", (0.95, 0.95, 1.6), (0, 0, 0.95))
+    p.ball("#FFFFFF", (1.0, 1.0, 0.7), (0, 0, 0.55))
+    p.ball("#FFFFFF", 1.2, (0, 0, 1.9))
+    p.torus("#B9C3D2", 0.5, 0.09, (0, 0, 1.38))
+    p.ball("#28282F", (0.9, 0.5, 0.66), (0, -0.4, 1.92), rob="Glass", tr=0.1)
+    p.ball("#BDF0FF", (0.18, 0.06, 0.1), (-0.22, -0.63, 2.1))
+    p.cone("#B9C3D2", 0.03, 0.03, 0.3, (0.35, 0, 2.55))
+    p.ball("#E8213B", 0.12, (0.35, 0, 2.72), rob="Neon")
     p.ball("#E8213B", (0.2, 0.1, 0.2), (0.25, -0.5, 0.75))
-    p.face((0, 0, 1.95), 0.47, up=0.0)
+    p.face((0, 0, 1.9), 0.42, up=0.0, cheeks=False, ink="#7FF5FF", ink_rob="Neon")
 
 
 def piece_candy_apple(p):
@@ -202,10 +318,11 @@ def piece_apple_tower(p):
         z = 0.15 + i * 0.75
         p.box(col, (w, w, 0.75), (0, 0, z + 0.375))
         for x in (-0.25, 0.0, 0.25):
-            p.box("#BEF0FF", (0.12 * w, 0.02, 0.22), (x * w, -w / 2 - 0.005, z + 0.5))
+            if i > 0:  # (the bottom floor's front is the face)
+                p.box("#BEF0FF", (0.12 * w, 0.02, 0.22), (x * w, -w / 2 - 0.005, z + 0.5))
     p.ball("#EB2D3C", 0.6, (0, 0, 2.62))
     p.cone("#E7C48F", 0.04, 0.04, 0.3, (0, 0, 2.98))
-    p.face((0, -0.55, 0.5), 0.55, up=0.0, smile=0.9)
+    p.face((0, -0.55, 0.55), 0.62, up=0.0, smile=0.9)
 
 
 def piece_pilot_taffy(p):
@@ -229,7 +346,7 @@ def piece_taffy_jet(p):
     p.box("#FF96B4", (0.08, 0.4, 0.6), (0, 0.85, 1.3))
     p.box("#FF96B4", (0.8, 0.3, 0.06), (0, 0.85, 1.05))
     p.ball("#82BEFF", (0.4, 0.5, 0.3), (0, -0.4, 1.3), rob="Glass", tr=0.2)
-    p.face((0, -0.65, 1.0), 0.33, up=0.05)
+    p.face((0, -0.7, 1.0), 0.42, up=0.05)
 
 
 def piece_pumpkin(p):
@@ -279,7 +396,7 @@ def piece_glaze_bot(p):
     p.ball("#FF8CC3", (0.2, 0.2, 0.3), (0.85, -0.25, 0.32))
     p.cone("#8C9BB4", 0.03, 0.03, 0.4, (0, 0, 2.15))
     p.ball("#FFD24A", 0.16, (0, 0, 2.38), rob="Neon")
-    p.face((0, -0.02, 1.6), 0.47, up=0.05, cheeks=False)
+    p.face((0, -0.02, 1.6), 0.47, up=0.05, cheeks=False, ink="#7FF5FF", ink_rob="Neon")
 
 
 def piece_sandcastle(p):
@@ -341,6 +458,20 @@ def piece_sugar_king(p):
     p.face((0, 0, 2.05), 0.5, up=0.0)
 
 
+# THE DEFAULT PIECE (2026-12-22, PenguinoDolphino: "Remove the pawn with a smiley gumball, and it mimics the player's color"): a glossy
+# gumball with the smiley, arms and feet, on a cream base. Everything in TINT (the gumball and its arms) is recolored by the game to
+# the player's seat color (the parts get the SeatTint attribute on import; board Pieces + Common.PieceLooks do the coloring).
+TINT = "#FF3C78"
+
+
+def piece_gumball(p):
+    base(p, "#FFF1DC")
+    p.ball(TINT, 1.5, (0, 0, 0.98))
+    p.ball("#FFFFFF", (0.3, 0.12, 0.2), (-0.36, -0.58, 1.38), rot=(0, 30, 0))
+    p.face((0, 0, 0.98), 0.75, up=0.05)
+    p.limbs(TINT, 0.85, feet_col="#FFF1DC")
+
+
 PIECES = [("PartyCake", piece_party_cake), ("CakeDigger", piece_cake_digger), ("MallowStack", piece_mallow_stack),
           ("FarmerMallow", piece_farmer_mallow), ("Truffle", piece_truffle), ("NuggetMiner", piece_nugget_miner),
           ("BeanConductor", piece_bean_conductor), ("JellyEngine", piece_jelly_engine), ("SodaBottle", piece_soda_bottle),
@@ -349,7 +480,7 @@ PIECES = [("PartyCake", piece_party_cake), ("CakeDigger", piece_cake_digger), ("
           ("PilotTaffy", piece_pilot_taffy), ("TaffyJet", piece_taffy_jet), ("Pumpkin", piece_pumpkin),
           ("GhostGumdrop", piece_ghost_gumdrop), ("DonutStack", piece_donut_stack), ("GlazeBot", piece_glaze_bot),
           ("Sandcastle", piece_sandcastle), ("BeachBall", piece_beach_ball), ("CupcakeKnight", piece_cupcake_knight),
-          ("SugarKing", piece_sugar_king)]
+          ("SugarKing", piece_sugar_king), ("Gumball", piece_gumball)]
 
 
 def build_pieces():
@@ -362,6 +493,8 @@ def build_pieces():
     for i, (key, fn) in enumerate(PIECES):
         p = Pet(key)
         fn(p)
+        if key in LIMBS:
+            p.limbs(*LIMBS[key])
         p.build(root, ((i % 13) * 2.4, 0, -(i // 13) * 2.4), prefix="Piece_", scale=SCALE)
     print("built", len(root.children), "pieces")
     return root

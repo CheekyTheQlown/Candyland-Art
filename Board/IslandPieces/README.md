@@ -32,3 +32,8 @@ Each stands on a closed disc (solid underside). To change one: rebuild, export i
 | Piece_SugarKing | 103767157372216 |
 | Piece_TaffyJet | 105495311820533 |
 | Piece_Truffle | 124078804114921 |
+| Piece_Gumball | 70411039677939 |
+
+2026-12-22: faces ray-cast onto the surface (`surface_face`), arms and feet on 17 pieces (`limbs`), Astronaut visor face;
+all re-uploaded as new versions. Piece_Gumball (Smiley Gumball, the default piece): parts colored FF3C78 get the
+attribute `SeatTint` at import and take the seat color.

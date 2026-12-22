@@ -7,14 +7,31 @@
       "material": "IP_2B1E24_SmoothPlastic_0",
       "pos": [
         -0.0,
-        0.2342,
-        -0.526
+        0.2494,
+        -0.2806
       ],
       "roblox": "SmoothPlastic",
       "size": [
-        0.2357,
-        0.1058,
-        0.055
+        0.31,
+        0.1752,
+        0.0372
+      ],
+      "transparency": 0.0
+    },
+    "AppleTower_10": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "IP_FFF6F0_SmoothPlastic_0",
+      "pos": [
+        -0.0043,
+        0.2824,
+        -0.2955
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.2798,
+        0.0752,
+        0.0341
       ],
       "transparency": 0.0
     },
@@ -41,18 +58,35 @@
       "material": "IP_BEF0FF_SmoothPlastic_0",
       "pos": [
         -0.0,
-        0.7,
-        -0.2275
+        0.8875,
+        -0.2025
       ],
       "roblox": "SmoothPlastic",
       "size": [
-        0.341,
-        0.86,
-        0.11
+        0.279,
+        0.485,
+        0.06
       ],
       "transparency": 0.0
     },
     "AppleTower_4": {
+      "color": "#D1728B",
+      "doubleSided": false,
+      "material": "IP_D1728B_SmoothPlastic_0",
+      "pos": [
+        0.0,
+        0.11,
+        -0.295
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.35,
+        0.085,
+        0.2
+      ],
+      "transparency": 0.0
+    },
+    "AppleTower_5": {
       "color": "#E7C48F",
       "doubleSided": false,
       "material": "IP_E7C48F_SmoothPlastic_0",
@@ -69,7 +103,7 @@
       ],
       "transparency": 0.0
     },
-    "AppleTower_5": {
+    "AppleTower_6": {
       "color": "#EB2D3C",
       "doubleSided": false,
       "material": "IP_EB2D3C_SmoothPlastic_0",
@@ -86,7 +120,7 @@
       ],
       "transparency": 0.0
     },
-    "AppleTower_6": {
+    "AppleTower_7": {
       "color": "#FF8CAA",
       "doubleSided": false,
       "material": "IP_FF8CAA_SmoothPlastic_0",
@@ -97,30 +131,30 @@
       ],
       "roblox": "SmoothPlastic",
       "size": [
-        0.55,
+        0.7659,
         1.125,
         0.55
       ],
       "transparency": 0.0
     },
-    "AppleTower_7": {
+    "AppleTower_8": {
       "color": "#FF9EC4",
       "doubleSided": false,
       "material": "IP_FF9EC4_SmoothPlastic_0",
       "pos": [
         -0.0,
-        0.2155,
-        -0.4904
+        0.2006,
+        -0.2793
       ],
       "roblox": "SmoothPlastic",
       "size": [
-        0.3276,
-        0.0358,
-        0.0275
+        0.4929,
+        0.0496,
+        0.0217
       ],
       "transparency": 0.0
     },
-    "AppleTower_8": {
+    "AppleTower_9": {
       "color": "#FFB4C8",
       "doubleSided": false,
       "material": "IP_FFB4C8_SmoothPlastic_0",
@@ -134,23 +168,6 @@
         0.45,
         0.375,
         0.45
-      ],
-      "transparency": 0.0
-    },
-    "AppleTower_9": {
-      "color": "#FFF6F0",
-      "doubleSided": false,
-      "material": "IP_FFF6F0_SmoothPlastic_0",
-      "pos": [
-        -0.011,
-        0.2693,
-        -0.5425
-      ],
-      "roblox": "SmoothPlastic",
-      "size": [
-        0.2027,
-        0.022,
-        0.022
       ],
       "transparency": 0.0
     }

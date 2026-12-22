@@ -7,14 +7,14 @@
       "material": "IP_2B1E24_SmoothPlastic_0",
       "pos": [
         -0.0,
-        0.8636,
-        -0.3008
+        0.8635,
+        -0.3055
       ],
       "roblox": "SmoothPlastic",
       "size": [
-        0.2826,
-        0.142,
-        0.066
+        0.3294,
+        0.1885,
+        0.0474
       ],
       "transparency": 0.0
     },
@@ -36,6 +36,23 @@
       "transparency": 0.0
     },
     "Cone_3": {
+      "color": "#BD9356",
+      "doubleSided": false,
+      "material": "IP_BD9356_SmoothPlastic_0",
+      "pos": [
+        0.0,
+        0.11,
+        -0.1263
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.2975,
+        0.0723,
+        0.17
+      ],
+      "transparency": 0.0
+    },
+    "Cone_4": {
       "color": "#C8964E",
       "doubleSided": false,
       "material": "IP_C8964E_SmoothPlastic_0",
@@ -52,7 +69,7 @@
       ],
       "transparency": 0.0
     },
-    "Cone_4": {
+    "Cone_5": {
       "color": "#E7B46A",
       "doubleSided": false,
       "material": "IP_E7B46A_SmoothPlastic_0",
@@ -69,7 +86,7 @@
       ],
       "transparency": 0.0
     },
-    "Cone_5": {
+    "Cone_6": {
       "color": "#E8213B",
       "doubleSided": false,
       "material": "IP_E8213B_SmoothPlastic_0",
@@ -86,7 +103,7 @@
       ],
       "transparency": 0.0
     },
-    "Cone_6": {
+    "Cone_7": {
       "color": "#FF96B4",
       "doubleSided": false,
       "material": "IP_FF96B4_SmoothPlastic_0",
@@ -103,37 +120,37 @@
       ],
       "transparency": 0.0
     },
-    "Cone_7": {
+    "Cone_8": {
       "color": "#FF9EC4",
       "doubleSided": false,
       "material": "IP_FF9EC4_SmoothPlastic_0",
       "pos": [
         -0.0,
-        0.8336,
-        -0.2585
+        0.8107,
+        -0.2294
       ],
       "roblox": "SmoothPlastic",
       "size": [
-        0.3931,
-        0.0429,
-        0.033
+        0.51,
+        0.0495,
+        0.0573
       ],
       "transparency": 0.0
     },
-    "Cone_8": {
+    "Cone_9": {
       "color": "#FFF6F0",
       "doubleSided": false,
       "material": "IP_FFF6F0_SmoothPlastic_0",
       "pos": [
-        -0.0132,
-        0.9131,
-        -0.3206
+        -0.0045,
+        0.8993,
+        -0.3145
       ],
       "roblox": "SmoothPlastic",
       "size": [
-        0.243,
-        0.0264,
-        0.0264
+        0.3182,
+        0.0853,
+        0.051
       ],
       "transparency": 0.0
     }

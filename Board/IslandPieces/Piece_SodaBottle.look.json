@@ -7,18 +7,35 @@
       "material": "IP_2B1E24_SmoothPlastic_0",
       "pos": [
         -0.0,
-        0.4339,
-        -0.2555
+        0.4269,
+        -0.2717
       ],
       "roblox": "SmoothPlastic",
       "size": [
-        0.24,
-        0.1078,
-        0.056
+        0.2796,
+        0.1582,
+        0.0518
       ],
       "transparency": 0.0
     },
     "SodaBottle_2": {
+      "color": "#62B47A",
+      "doubleSided": false,
+      "material": "IP_62B47A_SmoothPlastic_0",
+      "pos": [
+        0.0,
+        0.11,
+        -0.295
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.35,
+        0.085,
+        0.2
+      ],
+      "transparency": 0.0
+    },
+    "SodaBottle_3": {
       "color": "#64C878",
       "doubleSided": false,
       "material": "IP_64C878_SmoothPlastic_0",
@@ -35,7 +52,7 @@
       ],
       "transparency": 0.0
     },
-    "SodaBottle_3": {
+    "SodaBottle_4": {
       "color": "#78DC96",
       "doubleSided": false,
       "material": "IP_78DC96_Glass_30",
@@ -52,7 +69,24 @@
       ],
       "transparency": 0.3
     },
-    "SodaBottle_4": {
+    "SodaBottle_5": {
+      "color": "#78DC96",
+      "doubleSided": false,
+      "material": "IP_78DC96_SmoothPlastic_0",
+      "pos": [
+        -0.0,
+        0.34,
+        -0.02
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.7759,
+        0.1839,
+        0.09
+      ],
+      "transparency": 0.0
+    },
+    "SodaBottle_6": {
       "color": "#E8213B",
       "doubleSided": false,
       "material": "IP_E8213B_SmoothPlastic_0",
@@ -69,41 +103,41 @@
       ],
       "transparency": 0.0
     },
-    "SodaBottle_5": {
+    "SodaBottle_7": {
       "color": "#FF9EC4",
       "doubleSided": false,
       "material": "IP_FF9EC4_SmoothPlastic_0",
       "pos": [
         -0.0,
-        0.4149,
-        -0.2193
+        0.3828,
+        -0.2118
       ],
       "roblox": "SmoothPlastic",
       "size": [
-        0.3335,
-        0.0364,
-        0.028
+        0.433,
+        0.0448,
+        0.0491
       ],
       "transparency": 0.0
     },
-    "SodaBottle_6": {
+    "SodaBottle_8": {
       "color": "#FFF6F0",
       "doubleSided": false,
       "material": "IP_FFF6F0_SmoothPlastic_0",
       "pos": [
-        -0.0112,
-        0.4696,
-        -0.2723
+        -0.0038,
+        0.4566,
+        -0.2767
       ],
       "roblox": "SmoothPlastic",
       "size": [
-        0.2064,
-        0.0224,
-        0.0224
+        0.2701,
+        0.0679,
+        0.0424
       ],
       "transparency": 0.0
     },
-    "SodaBottle_7": {
+    "SodaBottle_9": {
       "color": "#FFFFFF",
       "doubleSided": false,
       "material": "IP_FFFFFF_SmoothPlastic_0",
