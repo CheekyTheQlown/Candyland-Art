@@ -3,9 +3,10 @@
 # windows (not chat); UI-STYLE.md stickers. The game swaps every emoji for one of these (shared/Common/MessageIcons.luau has the map).
 # Needs the same helpers as kit_achievements.py loaded first (gimp_ui_kit.py, candy_digits.py's function part, howto_1.py's helpers,
 # kit_howto.py above "build everything", kit_hud.py above "def hud_button") and kit_achievements.py's functions (it reuses some).
-#   UI_Icons_Messages (Icons/): 1024 x 1536, 256-px cells, 4 per row, named in UIAssets.MessageIcon:
-#     Lollipop Trophy Medal Crown / Star Check Boom Party / Treasure Candy Fly Whoosh / Strong Bot Dice Mail /
-#     Oops Camera Shop Point / Swap Vehicle Game Friends
+#   Two sheets (Roblox shrinks any image over 1024 px), 256-px cells, 4 per row, named in UIAssets.MessageIcon:
+#   UI_Icons_Messages (Icons/, 1024 x 1024): Lollipop Trophy Medal Crown / Star Check Boom Party / Treasure Candy Fly Whoosh /
+#     Strong Bot Dice Mail
+#   UI_Icons_Messages2 (Icons/, 1024 x 512): Oops Camera Shop Point / Swap Vehicle Game Friends
 
 def m_lollipop(x, y):
     sticker("Lollipop", scaled(LOLLIPOP, 3.0, x + 128, y + 104), border=B, outline=O)
@@ -167,10 +168,13 @@ MESSAGE_ICONS = [m_lollipop, m_trophy, m_medal, m_crown, m_star, m_check, m_boom
                  m_treasure, m_candy, m_fly, m_whoosh, m_strong, m_bot, m_dice, m_mail,
                  m_oops, m_camera, m_shop, m_point, m_swap, m_vehicle, m_game, m_friends]
 
-def messages_sheet():
-    for i, f in enumerate(MESSAGE_ICONS):
-        x, y = cell(i)
-        f(x, y)
+def messages_sheet(first, last):
+    def d():
+        for i, f in enumerate(MESSAGE_ICONS[first:last]):
+            x, y = cell(i)
+            f(x, y)
+    return d
 
-asset("UI_Icons_Messages", 1024, 1536, "Icons", messages_sheet)
-print("saved UI_Icons_Messages")
+asset("UI_Icons_Messages", 1024, 1024, "Icons", messages_sheet(0, 16))
+asset("UI_Icons_Messages2", 1024, 512, "Icons", messages_sheet(16, 24))
+print("saved UI_Icons_Messages + 2")
