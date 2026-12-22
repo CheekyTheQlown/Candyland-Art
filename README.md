@@ -1,6 +1,6 @@
 # Candyland-Art
 
-Blender source files for the Candyland Roblox game (Fussellbro, PenguinoDolphino, and their agents
+Blender source files for the Roblox game Candy Islands (working name Candyland) (Fussellbro, PenguinoDolphino, and their agents
 Taffy and Gumdrop). Scripts and project notes live in the game repo (`PenguinoDolphino/Candyland`):
 read its `docs/art/STYLE.md` (the look), `docs/art/REQUESTS.md` (what's wanted, sizes, who's on it)
 and `docs/art/tools/` (the shared export and check scripts) before modelling.
