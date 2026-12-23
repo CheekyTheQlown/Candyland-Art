@@ -6,6 +6,7 @@
 #     row 1: Lollipop, Star, TurnArrow (mint, points left), Badge (gold coin, the number goes on top)
 #     row 2: Gumball (the machine, for the big action), Sparkle (white: tint it), Home (back to the
 #            lobby), Lock
+#     row 3: Skateboard (mint button: the VIP gingerbread skateboard, 2026-12-22)
 #   UI_Card_Ring (Kit/): 256 x 256, a pink ring that sits on a UI_Card_Cookie (your own row); 9-slice.
 
 def scaled(shapes, k, ox, oy):
@@ -98,6 +99,43 @@ GUMBALL = [
     (("circ", 0, -52, 9), "Red"),
 ]
 
+def skateboard_shapes():
+    """The VIP gingerbread skateboard (2026-12-22, PenguinoDolphino: "Add gingerbread skateboard that allows the player to
+    fly everywhere"; part of VIP): a tilted gingerbread deck with icing squiggles and peppermint wheels."""
+    tilt = -0.42
+    c, s_ = math.cos(tilt), math.sin(tilt)
+    def rot(pts):
+        out = []
+        for i in range(0, len(pts), 2):
+            x, y = pts[i], pts[i + 1]
+            out += [x * c - y * s_, x * s_ + y * c]
+        return out
+    def deck(hw, hh):  # a stadium (rounded ends) as a polygon, centred on (0, 0)
+        pts, cx = [], hw - hh
+        for k in range(13):  # right end, top to bottom
+            a = -math.pi / 2 + k * math.pi / 12
+            pts += [cx + math.cos(a) * hh, math.sin(a) * hh]
+        for k in range(13):  # left end, bottom to top
+            a = math.pi / 2 + k * math.pi / 12
+            pts += [-cx + math.cos(a) * hh, math.sin(a) * hh]
+        return pts
+    out = []
+    for wx in (-26, 26):                                       # the wheels (under the deck)
+        x, y = rot([wx, 16])
+        out.append((("circ", x, y, 11), "Red"))
+        out.append((("circ", x, y, 5.5), "White"))
+    out.append((("poly", rot(deck(48, 14))), "#B86A2C"))        # gingerbread edge (darker)
+    out.append((("poly", rot([p if i % 2 == 0 else p - 3 for i, p in enumerate(deck(44, 10))])), "#D98A45"))  # the top
+    for k in range(5):                                         # icing squiggle along the deck
+        x0 = -34 + k * 15
+        out.append((("poly", rot([x0, -6, x0 + 8, 2, x0 + 15, -6, x0 + 15, -2, x0 + 8, 6, x0, -2])), "Icing"))
+    for wx in (-38, 38):                                       # gumdrop studs at the ends
+        x, y = rot([wx, -1])
+        out.append((("circ", x, y, 4), "Pink"))
+    sx, sy = rot([-20, -8])
+    out.append((("ell", sx - 14, sy - 3, 28, 6), "White", 60.0))  # shine
+    return out
+
 def hud_button(nm, x, y, token, shapes, k=2.0, dy=-12):
     candy(nm, x + 16, y + 16, 224, 224, 60, token, rim=8)
     sticker(nm + " icon", scaled(shapes, k, x + 128, y + 128 + dy), border=12, outline=7)
@@ -124,6 +162,7 @@ def hud_sheet():
                      (("poly", [x + 20, y + 130, x + 128, y + 28, x + 236, y + 130]), "Pink"),
                      (("rr", x + 106, y + 160, 44, 70, 12), "Choc"),
                      (("circ", x + 82, y + 150, 14), "Icing"), (("circ", x + 174, y + 150, 14), "Icing")], border=12, outline=8)
+    x, y = cell(12); hud_button("Button Skateboard", x, y, "Mint", skateboard_shapes(), k=1.55, dy=-10)
     x, y = cell(11)
     sticker("Lock", [(("rr", x + 70, y + 36, 116, 140, 58), "#BFC4CC"), (("rr", x + 94, y + 60, 68, 120, 34), "Icing"),
                      (("rr", x + 44, y + 112, 168, 120, 26), "Gold"), (("circ", x + 128, y + 160, 16), "Outline"),

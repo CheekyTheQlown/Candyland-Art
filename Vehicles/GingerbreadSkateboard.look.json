@@ -1,0 +1,192 @@
+{
+  "model": "GingerbreadSkateboard",
+  "parts": {
+    "GingerbreadSkateboard_Deck": {
+      "color": "#B8733A",
+      "doubleSided": false,
+      "material": "Gingerbread",
+      "pos": [
+        -0.0,
+        0.8006,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.24,
+        0.5204,
+        3.996
+      ],
+      "transparency": 0.0
+    },
+    "GingerbreadSkateboard_GumdropsGreen": {
+      "color": "#4BE36B",
+      "doubleSided": false,
+      "material": "Gummy_Green",
+      "pos": [
+        -0.3,
+        0.8413,
+        0.0
+      ],
+      "roblox": "Glass",
+      "size": [
+        0.256,
+        0.2194,
+        3.5259
+      ],
+      "transparency": 0.25
+    },
+    "GingerbreadSkateboard_GumdropsRed": {
+      "color": "#FF2E4D",
+      "doubleSided": false,
+      "material": "Gummy_Red",
+      "pos": [
+        0.3,
+        0.8413,
+        0.0
+      ],
+      "roblox": "Glass",
+      "size": [
+        0.256,
+        0.2194,
+        3.5259
+      ],
+      "transparency": 0.25
+    },
+    "GingerbreadSkateboard_GumdropsYellow": {
+      "color": "#FFD000",
+      "doubleSided": false,
+      "material": "Gummy_Yellow",
+      "pos": [
+        -0.0,
+        0.9362,
+        0.0
+      ],
+      "roblox": "Glass",
+      "size": [
+        0.256,
+        0.2308,
+        3.8245
+      ],
+      "transparency": 0.25
+    },
+    "GingerbreadSkateboard_Icing": {
+      "color": "#FFF6F0",
+      "doubleSided": false,
+      "material": "Icing_White",
+      "pos": [
+        -0.0,
+        0.8568,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.1975,
+        0.3826,
+        3.95
+      ],
+      "transparency": 0.0
+    },
+    "GingerbreadSkateboard_SprinklesBlue": {
+      "color": "#3FA9FF",
+      "doubleSided": false,
+      "material": "Candy_Blue",
+      "pos": [
+        0.0052,
+        0.72,
+        -0.0201
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.8997,
+        0.0346,
+        2.472
+      ],
+      "transparency": 0.0
+    },
+    "GingerbreadSkateboard_SprinklesMint": {
+      "color": "#5BE7C4",
+      "doubleSided": false,
+      "material": "Candy_Mint",
+      "pos": [
+        -0.0024,
+        0.72,
+        0.0716
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.9721,
+        0.0346,
+        2.318
+      ],
+      "transparency": 0.0
+    },
+    "GingerbreadSkateboard_SprinklesPinkHot": {
+      "color": "#FF4FA3",
+      "doubleSided": false,
+      "material": "Candy_PinkHot",
+      "pos": [
+        -0.0312,
+        0.72,
+        -0.2181
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        0.9155,
+        0.0346,
+        2.1518
+      ],
+      "transparency": 0.0
+    },
+    "GingerbreadSkateboard_Trucks": {
+      "color": "#FFC21A",
+      "doubleSided": false,
+      "material": "Candy_Gold",
+      "pos": [
+        -0.0,
+        0.359,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.28,
+        0.362,
+        2.82
+      ],
+      "transparency": 0.0
+    },
+    "GingerbreadSkateboard_WheelStripes": {
+      "color": "#FF3B5C",
+      "doubleSided": true,
+      "material": "Candy_Red",
+      "pos": [
+        -0.0,
+        0.21,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.244,
+        0.42,
+        2.78
+      ],
+      "transparency": 0.0
+    },
+    "GingerbreadSkateboard_Wheels": {
+      "color": "#FFF6F0",
+      "doubleSided": true,
+      "material": "Icing_White",
+      "pos": [
+        -0.0,
+        0.21,
+        0.0
+      ],
+      "roblox": "SmoothPlastic",
+      "size": [
+        1.264,
+        0.42,
+        2.78
+      ],
+      "transparency": 0.0
+    }
+  }
+}
