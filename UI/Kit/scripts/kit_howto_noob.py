@@ -367,32 +367,71 @@ STEP_AT = [(0, 0), (512, 0), (0, 512)]
 PIC = (512, 512)
 GROUND = 512 * 0.66
 
+def mini_mallow(n, cx, cy, w=46, gold=False, a=0.0):
+    """A small marshmallow seen from the side (a soft rounded block), centred on (cx, cy), turned by a."""
+    h = w * 0.78
+    pts = [v for xy in _rot(_rr_pts(cx - w / 2, cy - h / 2, w, h, w * 0.28), a, cx, cy) for v in xy]
+    sticker(n, [(("poly", pts), "Gold" if gold else "White")], border=4, outline=4)
+    shape_fill(n + " shine", [("rr", cx - w * 0.32, cy - h * 0.3, w * 0.16, h * 0.5, w * 0.08)], "White" if gold else "#FFE3F0", 70)
+
+def mallow_stack(n, cx, by, k, w=46):
+    """k marshmallows stacked up, the bottom one sitting on y = by."""
+    h = w * 0.78
+    for i in range(k):
+        mini_mallow("%s %d" % (n, i), cx + (6 if i % 2 else -4), by - h / 2 - i * (h - 4), w, gold=(i == k - 1 and k > 3))
+
+def flame(n, cx, by, s=1.0):
+    sticker(n, [(("poly", [cx - 34 * s, by, cx - 30 * s, by - 50 * s, cx - 12 * s, by - 34 * s, cx, by - 86 * s, cx + 14 * s, by - 40 * s,
+                           cx + 28 * s, by - 60 * s, cx + 34 * s, by]), "#FF8A3C")], border=4, outline=4)
+    shape_fill(n + " core", [("poly", [cx - 16 * s, by - 2, cx - 8 * s, by - 34 * s, cx + 2 * s, by - 52 * s, cx + 12 * s, by - 30 * s, cx + 18 * s, by - 2])], "Gold")
+
+def campfire(n, cx, by, s=1.0, ring="Red"):
+    flame(n + " flame", cx, by - 14 * s, s)
+    sticker(n + " logs", [(("poly", rot_poly(cx, by - 10 * s, [(-50, -7), (50, -7), (50, 7), (-50, 7)], 0.25, s)), "#8A5A44"),
+                          (("poly", rot_poly(cx, by - 10 * s, [(-50, -7), (50, -7), (50, 7), (-50, 7)], -0.25, s)), "#8A5A44")], border=3, outline=3)
+    for i in range(5):
+        sticker("%s stone %d" % (n, i), [(("circ", cx + (i - 2) * 24 * s, by - 2 * s, 11 * s), ring)], border=3, outline=3)
+
+def little_barn(n, cx, by, w, h, roof="Red"):
+    """The open barn over a campfire, seen from the field: two posts, a back wall, a gable roof."""
+    sticker(n + " back", [(("rect", cx - w / 2 + 10, by - h, w - 20, h), "#FFC2CF")], border=0, outline=4)
+    for sx in (-1, 1):
+        sticker("%s post %d" % (n, sx), [(("rr", cx + sx * (w / 2 - 6) - 9, by - h, 18, h, 4), "#FFF0F6")], border=4, outline=4)
+    sticker(n + " roof", [(("poly", [cx - w / 2 - 34, by - h + 6, cx, by - h - w * 0.42, cx + w / 2 + 34, by - h + 6]), roof)], border=6, outline=4)
+    shape_fill(n + " roof trim", [("poly", [cx - w / 2 - 20, by - h - 2, cx, by - h - w * 0.36, cx + w / 2 + 20, by - h - 2, cx + w / 2 + 6, by - h - 2,
+                                             cx, by - h - w * 0.3, cx - w / 2 - 6, by - h - 2])], "White", 70)
+
 def marshmallow_noob():
-    x, y = STEP_AT[0]   # 1) run alongside the tractor's bins
+    x, y = STEP_AT[0]   # 1) the tractor's bin pops marshmallows out: run over them and they stack on your head
     scene("Step 1", x, y)
-    shape_fill("Step 1 hitch", [("rr", x + 170, y + 290, 70, 12, 6)], "Outline")
-    mm_tractor("Step 1 tractor", x + 120, y + 330, 0.72)
-    mm_bin("Step 1 bin", x + 230, y + 330, 200)
-    noob("Step 1 noob", x + 330, y + 480, 1.7, "run", "grin", facing=-1)
-    motion("Step 1 run lines", x + 410, y + 370, length=60)
-    arrow("Step 1 run arrow", x + 300, y + 110, x + 110, y + 110, t=22, hw=30, hl=36, border=7)
-    x, y = STEP_AT[1]   # 2) take a bite, then tap fast to chew
+    mm_bin("Step 1 bin", x + 22, y + 300, 170)
+    arc_arrow("Step 1 pop", x + 110, y + 170, x + 300, y + 420, 150, "Pink", dots=5)
+    mini_mallow("Step 1 popped", x + 260, y + 92, 40, a=0.5)
+    mini_mallow("Step 1 loose", x + 300, y + 448, 48)
+    A = noob("Step 1 noob", x + 410, y + 480, 1.55, "run", "grin", facing=-1)
+    mallow_stack("Step 1 stack", A["head_top"][0] + 8, A["head_top"][1] - 2, 3, 40)
+    motion("Step 1 run lines", x + 458, y + 360, length=40, gap=20)
+    x, y = STEP_AT[1]   # 2) bring the stack home to your campfire under your barn: roasted = points
     scene("Step 2", x, y)
-    mm_marshmallow("Step 2 marshmallow", x + 160, y + 450, 210, bite=True)
-    noob("Step 2 noob", x + 370, y + 470, 1.9, "point", "o", facing=-1)
-    for i, (sx, sy, r) in enumerate([(x + 270, y + 180, 20), (x + 300, y + 240, 14)]):
-        sparkle("Step 2 crumb %d" % i, sx, sy, r, "Icing")
-    plus("Step 2 tap fast", "x5", x + 400, y + 110, 96)
-    x, y = STEP_AT[2]   # 3) dodge the tractor and the angry chickens
+    little_barn("Step 2 barn", x + 175, y + 430, 200, 150)
+    campfire("Step 2 fire", x + 175, y + 430, 0.95)
+    A = noob("Step 2 noob", x + 390, y + 480, 1.55, "carry", "grin", facing=-1)
+    mallow_stack("Step 2 stack", A["head_top"][0], A["head_top"][1] - 4, 4, 40)
+    arrow("Step 2 home", x + 330, y + 470, x + 260, y + 470, "Mint", t=18, hw=26, hl=30, border=6)
+    plus("Step 2 points", "+4", x + 410, y + 90, 92)
+    x, y = STEP_AT[2]   # 3) the tractor, a chicken or the stampede knocks you over: your stack spills for anyone to grab
     scene("Step 3", x, y)
-    mm_chicken("Step 3 chicken", x + 350, y + 460, 1.05)
-    motion("Step 3 charge lines", x + 430, y + 330, length=60)
-    noob("Step 3 noob", x + 120, y + 330, 1.7, "jump", "o")
-    motion("Step 3 jump lines", x + 90, y + 350, n_lines=3, length=50, gap=24, vertical=True)
-    no_badge("Step 3 no", x + 420, y + 110)
+    mm_chicken("Step 3 chicken", x + 400, y + 470, 0.85)
+    motion("Step 3 charge lines", x + 455, y + 340, length=45, gap=22)
+    noob("Step 3 noob", x + 210, y + 470, 1.45, "fall", "dizzy", tilt=-1.1)
+    burst("Step 3 hit", x + 285, y + 400, 34, "Red")
+    for i, (mx, my, a) in enumerate([(x + 90, y + 150, -0.5), (x + 180, y + 95, 0.3), (x + 280, y + 150, 0.8), (x + 60, y + 260, 1.2)]):
+        mini_mallow("Step 3 spill %d" % i, mx, my, 40, gold=(i == 1), a=a)
+    no_badge("Step 3 no", x + 430, y + 100)
     x, y = PIC
     picture_disc("Picture", x, y, "Pink")
-    mm_marshmallow("Picture marshmallow", x + 128, y + 190, 130)
+    flame("Picture flame", x + 128, y + 222, 1.0)
+    mallow_stack("Picture stack", x + 128, y + 150, 3, 50)
 
 def cocoa_noob():
     x, y = STEP_AT[0]   # 1) stand on a shadow to catch the falling nugget
@@ -529,31 +568,74 @@ def donut_noob():
     picture_disc("Picture", x, y, "Blue")
     donut("Picture donut", x + 128, y + 128, 80)
 
+# Butterscotch Swipe's loot and seagull (the "Mix" retheme, PenguinoDolphino 2026-12-23: beach toys and sunhats, seagulls swoop)
+def sand_bucket(n, cx, by, w):
+    h = w * 0.85
+    sticker(n, [(("poly", [cx - w / 2, by - h, cx + w / 2, by - h, cx + w * 0.4, by, cx - w * 0.4, by]), "#FF78B4"),
+                (("rr", cx - w * 0.55, by - h - w * 0.08, w * 1.1, w * 0.16, w * 0.08), "Icing"),
+                (("ell", cx - w * 0.42, by - h - w * 0.06, w * 0.84, w * 0.14), "#F0D080"),
+                (("poly", [cx + w * 0.15, by - h - w * 0.05, cx + w * 0.28, by - h - w * 0.05, cx + w * 0.52, by - h - w * 0.75, cx + w * 0.4, by - h - w * 0.78]), "Gold"),
+                (("rr", cx + w * 0.3, by - h - w * 1.05, w * 0.32, w * 0.34, w * 0.1), "Gold")], border=5, outline=4)
+
+def sunhat(n, cx, by, w):
+    sticker(n, [(("ell", cx - w / 2, by - w * 0.22, w, w * 0.3), "#F0D080"),
+                (("ell", cx - w * 0.27, by - w * 0.52, w * 0.54, w * 0.5), "#F0D080"),
+                (("rr", cx - w * 0.27, by - w * 0.22, w * 0.54, w * 0.1, w * 0.05), "Pink"),
+                (("circ", cx + w * 0.3, by - w * 0.18, w * 0.07), "Pink")], border=5, outline=4)
+
+def gold_duck(n, cx, by, w):
+    sticker(n, [(("ell", cx - w / 2, by - w * 0.6, w, w * 0.6), "Gold"),
+                (("poly", [cx + w * 0.3, by - w * 0.45, cx + w * 0.62, by - w * 0.75, cx + w * 0.5, by - w * 0.3]), "Gold"),
+                (("circ", cx - w * 0.22, by - w * 0.78, w * 0.26), "Gold"),
+                (("poly", [cx - w * 0.44, by - w * 0.82, cx - w * 0.72, by - w * 0.74, cx - w * 0.44, by - w * 0.66]), "#FF8C28"),
+                (("circ", cx - w * 0.28, by - w * 0.86, w * 0.045), "Outline"),
+                (("ell", cx - w * 0.1, by - w * 0.5, w * 0.4, w * 0.18), shade("Gold")["Light"])], border=5, outline=4)
+    sparkle(n + " sparkle", cx + w * 0.55, by - w * 0.95, max(10, w * 0.12))
+
+def seagull(n, cx, cy, s=1.0, dive=False):
+    """A cartoon seagull facing left; dive: nose down, wings swept back."""
+    a = -0.6 if dive else 0.0
+    def R(pts):
+        return [v for xy in _rot(pts, a, cx, cy) for v in xy]
+    W, G, O = "White", "#96A0AF", "#FF8C28"
+    body = [(cx - 50 * s, cy - 10 * s), (cx - 20 * s, cy - 26 * s), (cx + 40 * s, cy - 18 * s), (cx + 80 * s, cy - 8 * s),
+            (cx + 40 * s, cy + 16 * s), (cx - 20 * s, cy + 20 * s), (cx - 50 * s, cy + 8 * s)]
+    head = [(cx - 78 * s, cy - 22 * s), (cx - 58 * s, cy - 40 * s), (cx - 36 * s, cy - 34 * s), (cx - 30 * s, cy - 8 * s), (cx - 60 * s, cy - 2 * s)]
+    beak = [(cx - 76 * s, cy - 20 * s), (cx - 106 * s, cy - 14 * s), (cx - 74 * s, cy - 8 * s)]
+    if dive:
+        wing = [(cx - 10 * s, cy - 16 * s), (cx + 50 * s, cy - 60 * s), (cx + 110 * s, cy - 50 * s), (cx + 40 * s, cy - 10 * s)]
+    else:
+        wing = [(cx - 14 * s, cy - 16 * s), (cx + 20 * s, cy - 90 * s), (cx + 70 * s, cy - 96 * s), (cx + 40 * s, cy - 14 * s)]
+    sticker(n, [(("poly", R(wing)), G), (("poly", R(body)), W), (("poly", R(head)), W), (("poly", R(beak)), O),
+                (("poly", R([(cx - 56 * s, cy - 28 * s), (cx - 50 * s, cy - 31 * s), (cx - 47 * s, cy - 25 * s), (cx - 53 * s, cy - 22 * s)])), "Outline")],
+            border=6, outline=4)
+
 def caramel_noob():
     def rider(n, cx, cy, s):
         copter(n, cx, cy, s)
         noob(n + " pilot", cx - 24 * s, cy + 58 * s + 74 * s * 1.3, s * 1.3, only=("head",), face="grin")
-    x, y = STEP_AT[0]   # 1) drop early: the hook only grabs at the bottom
+    x, y = STEP_AT[0]   # 1) drop early: the hook only grabs at the bottom (a sunhat off a beach-goer's head)
     sea_window("Step 1", x, y, sea="#E8B46A", deep="#B97A3A")
-    rider("Step 1 copter", x + 180, y + 40, 0.9)
-    cable("Step 1 cable", x + 180, y + 150, y + 380)
-    hook("Step 1 hook", x + 180, y + 404, 1.3, "Gold")
-    chest("Step 1 chest", x + 180, y + 492, 110)
-    arrow("Step 1 drop arrow", x + 380, y + 160, x + 380, y + 420, t=22, hw=30, hl=36, border=7)
-    sparkle("Step 1 grab sparkle", x + 260, y + 420, 20)
-    x, y = STEP_AT[1]   # 2) coins +1, bags +3, chests +5
+    A = noob("Step 1 beach-goer", x + 180, y + 500, 1.25, "carry", "o")
+    rider("Step 1 copter", x + 180, y + 30, 0.85)
+    cable("Step 1 cable", x + 180, y + 135, y + 300)
+    hook("Step 1 hook", x + 180, y + 324, 1.2, "Gold")
+    sunhat("Step 1 sunhat", A["head_top"][0], A["head_top"][1] + 6, 130)
+    arrow("Step 1 drop arrow", x + 390, y + 140, x + 390, y + 380, t=22, hw=30, hl=36, border=7)
+    sparkle("Step 1 grab sparkle", x + 262, y + 330, 20)
+    x, y = STEP_AT[1]   # 2) buckets +1, sunhats +3, golden ducks +5
     scene("Step 2", x, y)
-    coin("Step 2 coin", x + 96, y + 290, 52)
-    bag("Step 2 bag", x + 256, y + 340, 110)
-    chest("Step 2 chest", x + 416, y + 340, 130)
+    sand_bucket("Step 2 bucket", x + 96, y + 340, 84)
+    sunhat("Step 2 sunhat", x + 256, y + 340, 140)
+    gold_duck("Step 2 duck", x + 416, y + 340, 130)
     for i, (cx, s) in enumerate([(x + 96, "+1"), (x + 256, "+3"), (x + 416, "+5")]):
         plus("Step 2 points %d" % i, s, cx, y + 430, 84)
-    x, y = STEP_AT[2]   # 3) fly out of the red rings: the lifeguards' beach balls stun you
+    x, y = STEP_AT[2]   # 3) fly out of the red rings: swooping seagulls stun you
     sea_window("Step 3", x, y, sea="#E8B46A", deep="#B97A3A")
     ring = layer("Step 3 red ring"); sel(("ell", x + 60, y + 380, 280, 90)); sel(("ell", x + 82, y + 392, 236, 66), "sub")
     fill(ring, "Red"); none()
-    beach_ball("Step 3 beach ball", x + 200, y + 260, 44)
-    motion("Step 3 fall lines", x + 170, y + 130, n_lines=3, length=60, gap=30, vertical=True)
+    seagull("Step 3 seagull", x + 200, y + 250, 1.0, dive=True)
+    motion("Step 3 swoop lines", x + 250, y + 110, n_lines=3, length=60, gap=30, vertical=True)
     rider("Step 3 copter", x + 380, y + 120, 0.65)
     arrow("Step 3 fly away arrow", x + 290, y + 330, x + 450, y + 330, t=20, hw=28, hl=34, border=7)
     x, y = PIC
@@ -617,63 +699,200 @@ def springs_noob():
     bubble("Picture bubble", x + 110, y + 140, 70)
     bubble("Picture gold bubble", x + 178, y + 86, 38, gold=True)
 
+# ---- gumball guns (Tundra's minigame since 2026-12-23: Gumball Go-Round, then Gummy Worm Battle) ----
+def gumball_gun(n, cx, cy, s=1.0, a=0.0, c="Red"):
+    """A candy-cane gumball gun on a round base at (cx, cy), the barrel pointing at angle a (0 = right, radians, + = down)."""
+    sticker(n + " base", [(("circ", cx, cy, 30 * s), c)], border=5, outline=4)
+    barrel = [(0, -15), (104, -15), (104, 15), (0, 15)]
+    sticker(n + " barrel", [(("poly", rot_poly(cx, cy, barrel, a, s)), "White"),
+                            (("poly", rot_poly(cx, cy, [(98, -21), (118, -21), (118, 21), (98, 21)], a, s)), "Gold")], border=5, outline=4)
+    for k in range(3):
+        x0 = 14 + k * 28
+        shape_fill("%s stripe %d" % (n, k), [("poly", rot_poly(cx, cy, [(x0, -15), (x0 + 13, -15), (x0 + 5, 15), (x0 - 8, 15)], a, s))], "Red")
+    shape_fill(n + " shine", [("ell", cx - 18 * s, cy - 20 * s, 18 * s, 10 * s)], "White", 70)
+
+def gumball(n, cx, cy, r=16, c="Pink", trail=True):
+    if trail:
+        motion(n + " trail", cx - r * 4.2, cy - r * 0.9, n_lines=2, length=r * 2.6, gap=r * 1.1)
+    sticker(n, [(("circ", cx, cy, r), c)], border=4, outline=4)
+    shape_fill(n + " shine", [("ell", cx - r * 0.55, cy - r * 0.6, r * 0.5, r * 0.3)], "White", 80)
+
+def snowman(n, cx, by, s=1.0):
+    sticker(n, [(("circ", cx, by - 40 * s, 42 * s), "White"), (("circ", cx, by - 104 * s, 32 * s), "White"), (("circ", cx, by - 152 * s, 24 * s), "White"),
+                (("rr", cx - 28 * s, by - 180 * s, 56 * s, 10 * s, 4 * s), "Outline"), (("rr", cx - 18 * s, by - 214 * s, 36 * s, 38 * s, 6 * s), "Outline")], border=5, outline=4)
+    shape_fill(n + " scarf", [("rr", cx - 30 * s, by - 132 * s, 60 * s, 13 * s, 6 * s), ("rr", cx + 10 * s, by - 128 * s, 13 * s, 36 * s, 6 * s)], "Red")
+    shape_fill(n + " nose", [("poly", [cx - 2 * s, by - 158 * s, cx + 30 * s, by - 150 * s, cx - 2 * s, by - 144 * s])], "#FF8A3D")
+    shape_fill(n + " eyes", [("circ", cx - 9 * s, by - 160 * s, 4 * s), ("circ", cx + 9 * s, by - 160 * s, 4 * s)], "Outline")
+    shape_fill(n + " buttons", [("circ", cx, by - 112 * s, 4 * s), ("circ", cx, by - 96 * s, 4 * s)], "Outline")
+
+def bell(n, cx, cy, s=1.0):
+    body = [cx - 10 * s, cy - 44 * s, cx + 10 * s, cy - 44 * s, cx + 30 * s, cy - 18 * s, cx + 36 * s, cy + 18 * s, cx + 48 * s, cy + 30 * s,
+            cx - 48 * s, cy + 30 * s, cx - 36 * s, cy + 18 * s, cx - 30 * s, cy - 18 * s]
+    sticker(n, [(("poly", body), "Gold"), (("circ", cx, cy + 36 * s, 11 * s), "Red"),
+                (("poly", [cx, cy - 46 * s, cx - 30 * s, cy - 66 * s, cx - 30 * s, cy - 40 * s]), "Red"),
+                (("poly", [cx, cy - 46 * s, cx + 30 * s, cy - 66 * s, cx + 30 * s, cy - 40 * s]), "Red")], border=5, outline=4)
+    shape_fill(n + " shine", [("ell", cx - 22 * s, cy - 24 * s, 12 * s, 30 * s)], "White", 70)
+    sparkle(n + " sparkle", cx + 48 * s, cy - 40 * s, 14 * s, "Icing")
+
+def carousel(n, cx, by, w=300, guns=True):
+    """The merry-go-round seen from the side: striped canopy, pole, a pink deck; little guns pointing out."""
+    h = w * 0.62
+    shape_fill(n + " pole", [("rr", cx - w * 0.04, by - h, w * 0.08, h - w * 0.06, 6)], "Gold")
+    stripes = []
+    for k in range(6):
+        x0 = cx - w / 2 + k * w / 6
+        stripes.append((("poly", [cx, by - h - w * 0.2, x0, by - h + w * 0.04, x0 + w / 6, by - h + w * 0.04]), "Pink" if k % 2 == 0 else "Icing"))
+    sticker(n + " canopy", stripes, border=5, outline=4)
+    sticker(n + " top", [(("circ", cx, by - h - w * 0.2, w * 0.05), "Gold")], border=3, outline=3)
+    sticker(n + " deck", [(("ell", cx - w / 2, by - w * 0.1, w, w * 0.2), "Pink"), (("rr", cx - w / 2, by - w * 0.04, w, w * 0.06, 8), "Icing")], border=5, outline=4)
+    if guns:
+        gumball_gun(n + " gun left", cx - w * 0.34, by - w * 0.14, w / 520, math.pi + 0.15)
+        gumball_gun(n + " gun right", cx + w * 0.34, by - w * 0.14, w / 520, -0.15, "Blue")
+
+# ---- Gummy Worm Battle (2026-12-23: replaced Gumball Go-Round, whose spinning made PenguinoDolphino dizzy; "option 3 (slide rails);
+# gummy worm battle theme") ----
+def rail_cart(n, cx, by, w=360, c="Pink"):
+    """A candy-cane rail across the picture at by, and a little cart on it at cx."""
+    sticker(n + " rail", [(("rr", cx - w / 2, by - 10, w, 20, 10), "White")], border=4, outline=4)
+    stripes = []
+    for k in range(int(w / 40)):
+        x0 = cx - w / 2 + 14 + k * 40
+        stripes.append(("poly", [x0, by - 10, x0 + 16, by - 10, x0 + 8, by + 10, x0 - 8, by + 10]))
+    shape_fill(n + " stripes", stripes, "Red")
+    sticker(n + " cart", [(("rr", cx - 56, by - 52, 112, 40, 10), c), (("circ", cx - 34, by - 8, 14), "Outline"), (("circ", cx + 34, by - 8, 14), "Outline")], border=5, outline=4)
+
+def parachute(n, cx, cy, w, c="Green"):
+    """A gumdrop parachute: a dome with a sugar rim, two strings down to (cx, cy + w * 0.55)."""
+    pts = []
+    for k in range(13):
+        t = math.pi * k / 12
+        pts += [cx - math.cos(t) * w / 2, cy - math.sin(t) * w * 0.42]
+    hang = cy + w * 0.55
+    shape_fill(n + " strings", [("poly", [cx - w * 0.42, cy, cx - w * 0.42 + 5, cy, cx + 3, hang, cx - 3, hang]),
+                                ("poly", [cx + w * 0.42 - 5, cy, cx + w * 0.42, cy, cx + 3, hang, cx - 3, hang])], "Outline")
+    sticker(n, [(("poly", pts), c), (("rr", cx - w / 2 - 4, cy - 8, w + 8, 16, 8), "Icing")], border=5, outline=4)
+    shape_fill(n + " shine", [("ell", cx - w * 0.3, cy - w * 0.32, w * 0.16, w * 0.1)], "White", 70)
+
+def para_worm(n, cx, by, s=1.0):
+    worm(n + " worm", cx, by, 3, 20 * s)
+    parachute(n + " chute", cx, by - 70 * s - 60 * s - 30 * s, 130 * s)
+
+def balloon_worm(n, cx, by, s=1.0):
+    top = by - 3 * 18 * s * 1.25 - 10 * s
+    shape_fill(n + " string", [("rr", cx - 2, top - 60 * s, 4, 60 * s, 2)], "Outline")
+    sticker(n + " balloon", [(("ell", cx - 34 * s, top - 140 * s, 68 * s, 84 * s), "Red"),
+                             (("poly", [cx, top - 58 * s, cx - 10 * s, top - 46 * s, cx + 10 * s, top - 46 * s]), "Red")], border=5, outline=4)
+    shape_fill(n + " balloon shine", [("ell", cx - 20 * s, top - 126 * s, 14 * s, 22 * s)], "White", 70)
+    worm(n + " worm", cx, by, 3, 18 * s, gold=True)
+
+def crawler(n, x0, x1, by, r=22):
+    """A big gummy worm crawling along the ground toward the left (its head at x0)."""
+    tail(n, x0, x1, by, r)
+    shape_fill(n + " eyes", [("circ", x0 - r * 0.35, by - r * 1.15, r * 0.15), ("circ", x0 + r * 0.25, by - r * 1.15, r * 0.15)], "Outline")
+
 def tundra_noob():
     sky = ("#FFD9EC", "#E6F6FF")
-    choc = "#5A3428"
-    x, y = STEP_AT[0]   # 1) jump on a worm while it's up
-    scene("Step 1", x, y, sky=sky, ground=choc)
-    hole("Step 1 hole", x + 256, y + 450, 160)
-    worm("Step 1 worm", x + 256, y + 450, 4, 26)
-    noob("Step 1 noob", x + 256, y + 230, 1.5, "jump", "grin")
-    arrow("Step 1 stomp arrow", x + 420, y + 80, x + 420, y + 260, t=22, hw=30, hl=36, border=7)
-    ok_badge("Step 1 ok", x + 90, y + 110)
-    x, y = STEP_AT[1]   # 2) gold worms count triple
-    scene("Step 2", x, y, sky=sky, ground=choc)
-    hole("Step 2 hole 1", x + 140, y + 430, 140)
-    worm("Step 2 worm", x + 140, y + 430, 4, 24)
-    hole("Step 2 hole 2", x + 372, y + 430, 140)
-    worm("Step 2 gold worm", x + 372, y + 430, 4, 24, gold=True)
-    plus("Step 2 one", "+1", x + 140, y + 80, 84)
-    plus("Step 2 three", "+3", x + 372, y + 80, 84)
-    x, y = STEP_AT[2]   # 3) jump over the Queen's tail
-    scene("Step 3", x, y, sky=sky, ground=choc)
-    tail("Step 3 tail", x + 40, x + 480, y + 470, 22)
-    motion("Step 3 sweep lines", x + 40, y + 370, length=60)
-    noob("Step 3 noob", x + 256, y + 330, 1.6, "jump", "grin")
-    motion("Step 3 hop lines", x + 220, y + 350, n_lines=3, length=50, gap=26, vertical=True)
-    ok_badge("Step 3 ok", x + 430, y + 110)
+    dirt = "#8A5A3C"
+    x, y = STEP_AT[0]   # 1) slide your gumball gun along the rail
+    scene("Step 1", x, y, sky=sky, ground=dirt)
+    rail_cart("Step 1 rail", x + 256, y + 440, 420)
+    noob("Step 1 noob", x + 256, y + 400, 0.95, "stand", "grin")
+    gumball_gun("Step 1 gun", x + 256, y + 350, 0.85, -math.pi / 2 + 0.25)
+    arrow("Step 1 left", x + 180, y + 120, x + 50, y + 120, "Mint", t=20, hw=30, hl=36, border=7)
+    arrow("Step 1 right", x + 332, y + 120, x + 462, y + 120, "Mint", t=20, hw=30, hl=36, border=7)
+    x, y = STEP_AT[1]   # 2) parachute worms +1, crawlers +2, golden balloon worms +5
+    scene("Step 2", x, y, sky=sky, ground=dirt)
+    para_worm("Step 2 para", x + 96, y + 330, 0.85)
+    crawler("Step 2 crawler", x + 200, x + 330, y + 470, 20)
+    balloon_worm("Step 2 balloon", x + 420, y + 330, 0.9)
+    plus("Step 2 one", "+1", x + 96, y + 400, 70)
+    plus("Step 2 two", "+2", x + 265, y + 380, 70)
+    plus("Step 2 five", "+5", x + 420, y + 400, 70)
+    x, y = STEP_AT[2]   # 3) hold fire and lead the movers
+    scene("Step 3", x, y, sky=sky, ground=dirt)
+    rail_cart("Step 3 rail", x + 150, y + 470, 260, "Blue")
+    gumball_gun("Step 3 gun", x + 150, y + 412, 0.8, -0.8)
+    gumball("Step 3 shot one", x + 250, y + 260, 13, "Pink", trail=False)
+    gumball("Step 3 shot two", x + 300, y + 205, 13, "Blue", trail=False)
+    gumball("Step 3 shot three", x + 350, y + 150, 13, "Gold", trail=False)
+    para_worm("Step 3 para", x + 420, y + 230, 0.7)
     x, y = PIC
     picture_disc("Picture", x, y, "Purple")
-    worm("Picture worm", x + 128, y + 220, 4, 30)
+    gumball_gun("Picture gun", x + 96, y + 150, 1.0, -0.45)
+    gumball("Picture gumball", x + 196, y + 82, 20, "Pink", trail=False)
+
+# ---- Zero-G Station (2026-12-23: replaced Launch Pad Scramble; PenguinoDolphino picked "Zero-G Space Station") ----
+CABIN = ("#FFF0F7", "#EEE4FF")
+CABIN_FLOOR = "#E8B47A"
+
+def porthole(n, cx, cy, r):
+    sticker(n, [(("circ", cx, cy, r), "Pink"), (("circ", cx, cy, r * 0.78), "#1E1840")], border=4, outline=4)
+    for k, (dx, dy) in enumerate([(-0.3, -0.25), (0.25, -0.35), (0.35, 0.2), (-0.15, 0.3), (0.0, -0.02)]):
+        shape_fill("%s star %d" % (n, k), [("circ", cx + dx * r, cy + dy * r, r * 0.05)], "White")
+
+def gold_star(n, cx, cy, r):
+    sticker(n, [(("poly", star_pts(cx, cy, r, r * 0.45)), "Gold")], border=5, outline=4)
+    shape_fill(n + " shine", [("ell", cx - r * 0.3, cy - r * 0.35, r * 0.25, r * 0.15)], "White", 70)
+
+def cherries(n, cx, cy, s=1.0):
+    shape_fill(n + " stems", [("poly", [cx - 18 * s, cy - 6 * s, cx - 13 * s, cy - 6 * s, cx + 4 * s, cy - 52 * s, cx - 1 * s, cy - 52 * s]),
+                              ("poly", [cx + 18 * s, cy - 6 * s, cx + 23 * s, cy - 6 * s, cx + 4 * s, cy - 52 * s, cx - 1 * s, cy - 52 * s])], "#4FA63C")
+    sticker(n, [(("circ", cx - 18 * s, cy, 22 * s), "Red"), (("circ", cx + 22 * s, cy + 6 * s, 22 * s), "Red")], border=5, outline=4)
+    shape_fill(n + " shine", [("ell", cx - 30 * s, cy - 12 * s, 9 * s, 6 * s), ("ell", cx + 10 * s, cy - 6 * s, 9 * s, 6 * s)], "White", 70)
+
+def gold_banana(n, cx, cy, s=1.0):
+    pts = []
+    for k in range(9):   # the outer curve
+        t = math.pi * (0.15 + 0.7 * k / 8)
+        pts += [cx - math.cos(t) * 64 * s, cy + math.sin(t) * 54 * s - 30 * s]
+    for k in range(9):   # the inner curve, back
+        t = math.pi * (0.85 - 0.7 * k / 8)
+        pts += [cx - math.cos(t) * 54 * s, cy + math.sin(t) * 16 * s - 30 * s]
+    sticker(n, [(("poly", pts), "Gold")], border=5, outline=4)
+    sparkle(n + " sparkle", cx + 52 * s, cy - 34 * s, 14 * s, "Icing")
+
+def jet_puff(n, cx, cy, s=1.0):
+    sticker(n, [(("circ", cx, cy, 22 * s), "Icing"), (("circ", cx - 26 * s, cy + 14 * s, 16 * s), "Icing"), (("circ", cx - 46 * s, cy + 26 * s, 11 * s), "Icing")], border=4, outline=3)
+
+def airlock_door(n, cx, cy, w, h):
+    sticker(n + " frame", [(("rr", cx - w / 2 - 14, cy - h / 2 - 14, w + 28, h + 28, 12), "Gold"), (("rr", cx - w / 2, cy - h / 2, w, h, 8), "#1E1840")], border=5, outline=4)
+    stripes = []
+    for k in range(5):
+        y0 = cy - h / 2 - 14 + k * (h + 28) / 5
+        stripes.append(("poly", [cx - w / 2 - 14, y0, cx - w / 2, y0 + 10, cx - w / 2, y0 + 24, cx - w / 2 - 14, y0 + 14]))
+    shape_fill(n + " stripes", stripes, "Outline")
+    for k, (dx, dy) in enumerate([(-0.2, -0.3), (0.15, 0.1), (-0.1, 0.32)]):
+        shape_fill("%s star %d" % (n, k), [("circ", cx + dx * w, cy + dy * h, 4)], "White")
+    sticker(n + " light", [(("circ", cx, cy - h / 2 - 34, 16), "Red")], border=4, outline=4)
 
 def sundae_noob():
-    sky = ("#FFE3F0", "#E6F6FF")
-    floor = "#EDE6F4"
-    x, y = STEP_AT[0]   # 1) be on a lit pad at lift-off
-    scene("Step 1", x, y, sky=sky, ground=floor)
-    pad("Step 1 lit pad", x + 140, y + 440, 190, lit=True)
-    noob("Step 1 noob", x + 140, y + 444, 1.6, "cheer", "grin")
-    ok_badge("Step 1 ok", x + 140, y + 90)
-    pad("Step 1 dark pad", x + 380, y + 440, 190)
-    no_badge("Step 1 no", x + 380, y + 330)
-    x, y = STEP_AT[1]   # 2) the lights shuffle: watch them
-    scene("Step 2", x, y, sky=sky, ground=floor)
-    for i, (px, lit) in enumerate([(x + 90, True), (x + 256, False), (x + 422, False)]):
-        pad("Step 2 pad %d" % i, px, y + 450, 130, lit=lit)
-    noob("Step 2 noob", x + 256, y + 452, 1.3, "stand", "o")
-    arc_arrow("Step 2 shuffle", x + 90, y + 400, x + 410, y + 400, 300, "Gold", dots=7)
-    x, y = STEP_AT[2]   # 3) brighter pads are worth more
-    scene("Step 3", x, y, sky=sky, ground=floor)
-    pad("Step 3 dim pad", x + 130, y + 450, 170, lit=True)
-    pad("Step 3 bright pad", x + 380, y + 450, 170, lit=True, bright=True)
-    plus("Step 3 one", "+1", x + 130, y + 340, 80)
-    noob("Step 3 noob", x + 380, y + 330, 1.4, "jump", "grin")
-    motion("Step 3 lift lines", x + 330, y + 360, n_lines=3, length=60, gap=50, vertical=True)
-    plus("Step 3 three", "+3", x + 380, y + 80, 80)
+    x, y = STEP_AT[0]   # 1) float and fly with the jetpack
+    scene("Step 1", x, y, sky=CABIN, ground=CABIN_FLOOR, gy=0.84)
+    porthole("Step 1 porthole", x + 400, y + 120, 64)
+    jet_puff("Step 1 puff", x + 200, y + 372, 1.2)
+    noob("Step 1 noob", x + 260, y + 370, 1.4, "jump", "grin", tilt=0.45)
+    motion("Step 1 lines", x + 60, y + 190, n_lines=3, length=60, gap=30)
+    arrow("Step 1 up", x + 400, y + 380, x + 400, y + 250, "Mint", t=20, hw=28, hl=34, border=7)
+    x, y = STEP_AT[1]   # 2) stars +1, cherries +3, golden bananas +5
+    scene("Step 2", x, y, sky=CABIN, ground=CABIN_FLOOR, gy=0.84)
+    gold_star("Step 2 star", x + 96, y + 240, 56)
+    cherries("Step 2 cherries", x + 256, y + 260, 1.2)
+    gold_banana("Step 2 banana", x + 416, y + 250, 1.0)
+    plus("Step 2 one", "+1", x + 96, y + 380, 76)
+    plus("Step 2 three", "+3", x + 256, y + 380, 76)
+    plus("Step 2 five", "+5", x + 416, y + 380, 76)
+    x, y = STEP_AT[2]   # 3) the alarm: fly away from the open airlock
+    scene("Step 3", x, y, sky=("#FFD6DE", "#FFE9EE"), ground=CABIN_FLOOR, gy=0.84)
+    airlock_door("Step 3 airlock", x + 430, y + 250, 110, 220)
+    for k in range(3):
+        motion("Step 3 suck %d" % k, x + 230, y + 170 + k * 70, n_lines=1, length=110, gap=0)
+    noob("Step 3 noob", x + 170, y + 380, 1.25, "run", "o", facing=-1, tilt=0.2)
+    arrow("Step 3 away", x + 150, y + 110, x + 30, y + 110, "Mint", t=20, hw=28, hl=34, border=7)
+    sticker("Step 3 alarm glow", [(("circ", x + 430, y + 106, 8), "Icing")], border=0, outline=0)
     x, y = PIC
-    picture_disc("Picture", x, y, "Gold")
-    pad("Picture pad", x + 128, y + 180, 150, lit=True, bright=True)
-    arrow("Picture lift", x + 128, y + 160, x + 128, y + 50, "Pink", t=26, hw=34, hl=40, border=6)
+    picture_disc("Picture", x, y, "Purple")
+    porthole("Picture porthole", x + 128, y + 128, 92)
+    gold_star("Picture star", x + 128, y + 128, 50)
 
 def city_noob():
     x, y = STEP_AT[0]   # 1) cross to the other sidewalk
@@ -726,33 +945,69 @@ def manor_noob():
     picture_disc("Picture", x, y, "Purple")
     ghost("Picture ghost", x + 118, y + 140, 0.95)
 
+def throne(n, cx, by, s=1.0):
+    sticker(n, [(("rr", cx - 50 * s, by - 160 * s, 24 * s, 160 * s, 6), "Gold"),
+                (("rr", cx - 50 * s, by - 72 * s, 100 * s, 28 * s, 6), "Gold"),
+                (("rr", cx - 40 * s, by - 94 * s, 84 * s, 26 * s, 10), "Pink"),
+                (("rr", cx + 34 * s, by - 46 * s, 16 * s, 46 * s, 4), "Gold"),
+                (("rr", cx - 50 * s, by - 46 * s, 16 * s, 46 * s, 4), "Gold"),
+                (("circ", cx - 38 * s, by - 170 * s, 15 * s), "Red")], border=4, outline=4)
+
+def ramp(n, x0, y0, x1, y1, t=30, c="Pink"):
+    sticker(n, [(("poly", [x0, y0, x1, y1, x1, y1 + t, x0, y0 + t]), c)], border=4, outline=4)
+
+def cannonball(n, cx, cy, r, c="#FF6FA8"):
+    sticker(n, [(("circ", cx, cy, r), c)], border=5, outline=4)
+    shape_fill(n + " shine", [("ell", cx - r * 0.65, cy - r * 0.6, r * 0.45, r * 0.35)], "White", 50)
+
+def castle_wall(n, x, y, w, h, c="#FFF0F6"):
+    pts = [("rect", x, y, w, h), c]
+    merlons = [(("rect", x + i * w / 4 + 4, y - 26, w / 8, 28), "#FF6FA8") for i in range(4)]
+    sticker(n, [(("rect", x, y, w, h), c)] + merlons, border=4, outline=4)
+
+def drawbridge(n, hx, hy, length, a, t=22):
+    ex, ey = hx - length * math.cos(a), hy - length * math.sin(a)
+    nx, ny = math.sin(a) * t, -math.cos(a) * t
+    sticker(n, [(("poly", [hx, hy, ex, ey, ex - nx, ey - ny, hx - nx, hy - ny]), "#96603C")], border=4, outline=4)
+
+def caramel_pour(n, cx, top, by, w=34):
+    sticker(n, [(("rr", cx - w / 2, top, w, by - top, w / 2), "#D68C32"), (("ell", cx - w * 1.7, by - 14, w * 3.4, 30), "#D68C32")], border=4, outline=4)
+    shape_fill(n + " shine", [("rr", cx - w / 4, top + 10, w / 5, (by - top) * 0.6, 4)], "White", 40)
+
 def castle_noob():
     sky = ("#FFE3F0", "#E6F6FF")
     floor = "#E8DDF0"
-    x, y = STEP_AT[0]   # 1) walk into the crown to wear it: +1 every second
+    x, y = STEP_AT[0]   # 1) race up the castle to the throne: first one there is crowned
     scene("Step 1", x, y, sky=sky, ground=floor)
-    A = noob("Step 1 noob", x + 170, y + 470, 1.9, "cheer", "grin")
-    crown("Step 1 crown", A["head_top"][0], A["head_top"][1] - 4, 74)
-    clock("Step 1 clock", x + 390, y + 170, 56)
-    plus("Step 1 plus", "+1", x + 390, y + 320, 84)
-    x, y = STEP_AT[1]   # 2) touch the wearer to take it
-    scene("Step 2", x, y, sky=sky, ground=floor)
-    noob("Step 2 chaser", x + 140, y + 470, 1.6, "point", "grin")
-    A = noob("Step 2 wearer", x + 340, y + 470, 1.6, "stand", "o", facing=-1)
-    burst("Step 2 touch", x + 240, y + 330, 30, "Gold")
-    crown("Step 2 crown", x + 230, y + 130, 64)
-    arc_arrow("Step 2 crown jump", A["head_top"][0], A["head_top"][1] - 20, x + 150, y + 250, 90, "Gold", dots=5)
-    x, y = STEP_AT[2]   # 3) bowling balls knock you over and the crown rolls off
+    castle_wall("Step 1 keep", x + 300, y + 200, 212, 300)
+    ramp("Step 1 ramp", x + 20, y + 470, x + 330, y + 200, t=34)
+    throne("Step 1 throne", x + 430, y + 200, 0.75)
+    crown("Step 1 crown", x + 420, y + 50, 70)
+    noob("Step 1 noob", x + 170, y + 336, 1.35, "run", "grin", tilt=-0.25)
+    arrow("Step 1 up", x + 150, y + 470, x + 300, y + 340, "Mint", t=20, hw=28, hl=34, border=7)
+    x, y = STEP_AT[1]   # 2) the drawbridge lifts: off it, or into the moat
+    scene("Step 2", x, y, sky=sky, ground="#78C8FF", gy=0.72)
+    castle_wall("Step 2 gate", x + 380, y + 120, 132, 250)
+    drawbridge("Step 2 bridge", x + 380, y + 368, 230, 1.05)
+    noob("Step 2 noob", x + 170, y + 330, 1.25, "fall", "o", tilt=-1.0)
+    burst("Step 2 splash", x + 160, y + 420, 46, "#B8E4FF", "Icing")
+    motion("Step 2 fall lines", x + 230, y + 120, n_lines=3, length=50, gap=24, vertical=True)
+    no_badge("Step 2 no", x + 80, y + 90)
+    x, y = STEP_AT[2]   # 3) dodge the caramel and the rolling cannonballs
     scene("Step 3", x, y, sky=sky, ground=floor)
-    bowling_ball("Step 3 ball", x + 110, y + 420, 52)
-    motion("Step 3 roll lines", x + 10, y + 380, length=40)
-    noob("Step 3 noob", x + 300, y + 470, 1.6, "fall", "dizzy", tilt=1.2)
-    crown("Step 3 crown", x + 450, y + 300, 56)
-    motion("Step 3 crown lines", x + 380, y + 270, n_lines=2, length=30)
-    no_badge("Step 3 no", x + 100, y + 110)
+    sticker("Step 3 ceiling", [(("rect", x + 6, y + 30, 190, 50), "#FFF0F6"), (("rr", x + 70, y + 66, 44, 16, 4), "Outline")], border=4, outline=4)
+    caramel_pour("Step 3 caramel", x + 92, y + 78, y + 400, w=38)
+    sticker("Step 3 drop", [(("circ", x + 150, y + 200, 12), "#D68C32")], border=3, outline=3)
+    sticker("Step 3 drop 2", [(("circ", x + 40, y + 260, 9), "#D68C32")], border=3, outline=3)
+    ramp("Step 3 ramp", x + 170, y + 440, x + 512, y + 330, t=30)
+    cannonball("Step 3 ball", x + 430, y + 313, 38)
+    motion("Step 3 roll lines", x + 476, y + 270, n_lines=2, length=30)
+    noob("Step 3 noob", x + 270, y + 330, 1.25, "jump", "grin")
+    ok_badge("Step 3 ok", x + 430, y + 100)
     x, y = PIC
     picture_disc("Picture", x, y, "Purple")
-    crown("Picture crown", x + 128, y + 176, 150)
+    throne("Picture throne", x + 140, y + 210, 0.95)
+    crown("Picture crown", x + 128, y + 66, 84)
 
 SHEETS = {
     "Marshmallow": marshmallow_noob, "Cocoa": cocoa_noob, "Jellybean": jellybean_noob, "Taffy": taffy_noob,
